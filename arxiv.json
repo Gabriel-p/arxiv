@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-27T20:52:22.324959",
+  "fetched_at": "2026-11-28T19:43:01.592393",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -60,7 +60,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 6.5
+      "score": 6.0
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -112,7 +112,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 28.5
+      "score": 28.0
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
@@ -172,7 +172,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 6.5
+      "score": 6.0
     },
     {
       "id": "http://arxiv.org/abs/2611.15740v1",
@@ -233,7 +233,7 @@
           "name": "Nikola Vitas"
         }
       ],
-      "score": 0.8
+      "score": 0.3
     },
     {
       "id": "http://arxiv.org/abs/2611.08925v1",
@@ -282,7 +282,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 7.5
+      "score": 7.0
     },
     {
       "id": "http://arxiv.org/abs/2611.03172v1",
@@ -328,7 +328,7 @@
           "name": "Amaël Ellien"
         }
       ],
-      "score": 27.5
+      "score": 27.0
     }
   ]
 }
