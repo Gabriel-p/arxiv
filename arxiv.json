@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T19:43:01.592393",
+  "fetched_at": "2026-11-29T20:08:04.855628",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -60,7 +60,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 6.0
+      "score": 5.5
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -112,7 +112,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 28.0
+      "score": 27.5
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
@@ -172,68 +172,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 6.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.15740v1",
-      "title": "Euclid DR1 Legacy Science on Ultracool Dwarfs: Brown Dwarfs in the Blanco 1 Open Cluster",
-      "updated": "2026-11-11T17:20:53Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.15740v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.15740v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "A 35.6\\,deg$^2$ field of Euclid Data Release~1 that covers part of the corona and tidal tails of the young (100--130\\,Myr) nearby (234\\,pc) open cluster Blanco~1 is presented. We select 22 ultracool dwarfs from Euclid photometry and slitless spectra, and measure proper motions over a median baseline of 13\\,yr by combining Euclid astrometry with VIKING, KiDS and Rubin positions. Ten objects are comoving late-M and L dwarf candidates with membership probabilities of at least 0.5 under two field models. Nine of them are typed from their Euclid spectra, and the tenth is a candidate only if its colour-based type is adopted. Brown dwarf evolutionary models give masses of 0.03--0.06\\,$M_\\odot$ for the cluster age. The substellar population is about twice that predicted by a lognormal mass function scaled to the cluster's Gaia members. The remaining 12 objects are classified as late-M, L and T dwarfs with low probability of membership in the cluster. Using the Euclid sample to calibrate a search over 246\\,deg$^2$ of VIKING and KiDS photometry and motions, we identify 60 ultracool candidates, with about seven expected by chance. In the core region of Blanco 1 archival Subaru Hyper Suprime-Cam images and motions over 2011--2025 yield 35 candidates of types M7 or later, at least 20 of which are kinematic members at 95\\% confidence. These results extend the spectroscopic sequence of Blanco 1 into the L-type brown dwarfs and the list of candidate members over the outskirts and tidal tails of the cluster.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-11T17:20:53Z",
-      "arxiv:comment": "59 pages, 23 figures, submitted to The Astrophysical Journal",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "Eduardo L. Martín"
-        },
-        {
-          "name": "Ramarao Tata"
-        },
-        {
-          "name": "Marusa Zerjal"
-        },
-        {
-          "name": "Javier Olivares Romero"
-        },
-        {
-          "name": "Nafise Sedighi"
-        },
-        {
-          "name": "Styliani Tsilia"
-        },
-        {
-          "name": "Nicolas Lodieu"
-        },
-        {
-          "name": "Nikola Vitas"
-        }
-      ],
-      "score": 0.3
+      "score": 5.5
     },
     {
       "id": "http://arxiv.org/abs/2611.08925v1",
@@ -282,7 +221,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 7.0
+      "score": 6.5
     },
     {
       "id": "http://arxiv.org/abs/2611.03172v1",
@@ -328,7 +267,7 @@
           "name": "Amaël Ellien"
         }
       ],
-      "score": 27.0
+      "score": 26.5
     }
   ]
 }
