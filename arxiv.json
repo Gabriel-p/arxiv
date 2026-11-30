@@ -1,6 +1,164 @@
 {
-  "fetched_at": "2026-11-29T20:08:04.855628",
+  "fetched_at": "2026-11-30T07:06:01.918287",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2611.37446v1",
+      "title": "The embedded cluster RCW 108 I. An ALMA perspective on feedback-associated compact cores",
+      "updated": "2026-11-27T13:33:25Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2611.37446v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2611.37446v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "RCW 108 is a young embedded HII region and molecular cloud complex in the Ara OB1 association. Its central massive stellar population, including the O9-type source IRS 29, makes the region a suitable target for studying the compact dense-gas structures that form in the vicinity of massive stars. In this work, we use ALMA Band 6 data to investigate the compact continuum core population in RCW 108 and to examine whether its spatial distribution is consistent with feedback-associated compression.\n  We identify 33 compact cores in RCW 108 based on ALMA continuum observations. The majority of these cores are distributed along arc-like molecular structures around the central embedded stellar population. For all 14 cores above ${1.0}\\,M_\\odot$, we detect C$^{18}$O emission.\n  Several cores have low virial parameters and are consistent with being gravitationally bound or prone to collapse under the adopted assumptions. From the 233.0 GHz continuum emission, we estimate a total continuum core mass of $M_{\\rm total}={69.4}^{+{29.9}}_{-{21.3}}\\,M_{\\odot}$. The core mass function above ${1.0}\\,M_\\odot$ has a maximum-likelihood slope of $α_{\\rm CMF} = {1.79}^{+{0.26}}_{-{0.16}}$. Para-H$_2$CO line ratios indicate warm molecular gas, with kinetic temperatures of $\\approx$81-114 K for four cores, all located in the arc-like filaments.\n  The spatial coincidence between continuum cores, arc-like molecular gas, and the central massive stellar population is consistent with a scenario in which feedback from IRS 29 and the embedded cluster may have influenced the dense-gas morphology of RCW 108. The presence of cores with low virial parameters $α_{\\rm vir}$ and the warm molecular gas, indicative of local heating, are consistent with the possibility of ongoing or future star formation in the compact gas structures.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-11-27T13:33:25Z",
+      "arxiv:comment": "18 pages, 12 figures, accepted by A&A",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "F. Peißker"
+        },
+        {
+          "name": "N. Schneider"
+        },
+        {
+          "name": "S. Kabanovic"
+        },
+        {
+          "name": "S. Dannhauer"
+        },
+        {
+          "name": "Á. Sánchez-Monge"
+        },
+        {
+          "name": "R. Simon"
+        },
+        {
+          "name": "E. Bordier"
+        },
+        {
+          "name": "L. Labadie"
+        },
+        {
+          "name": "R. Grellmann"
+        },
+        {
+          "name": "C. Nagar"
+        },
+        {
+          "name": "P. Schilke"
+        },
+        {
+          "name": "M. Wiegand"
+        },
+        {
+          "name": "L. Großekathöfer"
+        },
+        {
+          "name": "N. Schmökel"
+        },
+        {
+          "name": "M. Melamed"
+        },
+        {
+          "name": "S. Pfalzner"
+        }
+      ],
+      "score": 3.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.35565v1",
+      "title": "First Discovery of a Hot Subdwarf B Variable Star in a Young Open Cluster",
+      "updated": "2026-11-26T05:20:34Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2611.35565v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2611.35565v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Hot subdwarf B (sdB) stars are core helium-burning objects on the extreme horizontal branch, yet their formation histories remain uncertain because field sdBs generally lack reliable ages. Cluster membership provides an independent age constraint, but observational constraints on sdB formation in young clusters remain limited. Here we report the first spectroscopically confirmed sdB star in a young open cluster (OC): G302 in NGC~2437. A systematic search of OCs using Gaia DR3 astrometry identifies G302 as a high-confidence member, supported by its consistent radial velocity (RV). Isochrone fitting yields a cluster age of $\\sim380$~Myr. Zwicky Transient Facility (ZTF) photometry reveals large-amplitude pulsations with a dominant period of $6.263$~min, while spectroscopy yields $T_{\\rm eff}=28\\,317\\pm708$~K and $\\log g=5.33\\pm0.10$. Using the cluster age as a constraint, we fit Modules for Experiments in Stellar Astrophysics (\\texttt{MESA}) models to the atmospheric parameters and estimate the progenitor mass of an sdB descended from an intermediate-mass star. In models where the envelope is stripped during the Hertzsprung gap, a $2.8$--$3.1\\,M_\\odot$ progenitor (best fit $2.9\\,M_\\odot$) ignites helium non-degenerately and evolves into a $0.41$--$0.45\\,M_\\odot$ sdB consistent with the observed parameters. The young cluster age, together with published binary population synthesis predictions, suggests that G302 most likely formed through the first stable Roche-lobe overflow (RLOF) channel. G302 provides an age-calibrated benchmark for testing sdB formation from intermediate-mass progenitors.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-11-26T05:20:34Z",
+      "arxiv:comment": "Accepted for publication in ApJL",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Huahui Yan"
+        },
+        {
+          "name": "Ruijie He"
+        },
+        {
+          "name": "David R. Miller"
+        },
+        {
+          "name": "Shunyi Lan"
+        },
+        {
+          "name": "Xiaodian Chen"
+        },
+        {
+          "name": "Yang Huang"
+        },
+        {
+          "name": "Jingkun Zhao"
+        },
+        {
+          "name": "Peter Nemeth"
+        },
+        {
+          "name": "Chuanjie Zheng"
+        },
+        {
+          "name": "Yongkang Sun"
+        },
+        {
+          "name": "Xiangcun Meng"
+        },
+        {
+          "name": "Chengyuan Li"
+        }
+      ],
+      "score": 11.4
+    },
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
       "title": "Integrated Study of NGC 1662, NGC 1778, NGC 2422, and NGC 2437 Open Clusters: from Stellar Parameters to Orbital Trajectories Utilizing Gaia DR3 Archive",
@@ -112,7 +270,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 27.5
+      "score": 27.0
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
@@ -221,53 +379,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 6.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.03172v1",
-      "title": "Statistical Modeling of Foreground Galactic Cirrus for Diffuse Halo Light Measurement",
-      "updated": "2026-11-02T14:09:46Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.03172v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.03172v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Galactic cirrus, the diffuse Milky Way starlight scattered by interstellar dust, has become a major source of systematic uncertainty in measurements of extragalactic diffuse emission at ultra-low surface brightness levels. Proper modeling and correction of this foreground is crucial to unlock the full potential of next-generation deep imaging surveys for studies of faint diffuse emission such as galactic stellar halos, ultra-diffuse galaxies, and intracluster light (ICL). We develop a statistical approach to reconstruct the 2D distribution of the Galactic cirrus while preserving the underlying diffuse extragalactic emission from stellar halos. We combine the broad dust morphology traced by far-infrared emission with multiscale structural information extracted from the optical images. The method synthesizes plausible cirrus structures through iteratively refining the foreground, the smooth diffuse light model, and the residual sky. The performance is assessed through injection--recovery experiments using Euclid VIS observations of the Abell 2390 cluster, which show substantial improvements in recovered stellar halo photometry, although residual biases depend on the local foreground structure and sky estimation. We apply the method to the central Abell 2390 field to correct for a prominent cirrus complex near its brightest cluster galaxy (BCG), revealing a smoother BCG+ICL distribution with a steeper outer light profile and reduced contamination in the integrated light. Our results demonstrate the potential of statistical modeling of Galactic cirrus to improve diffuse light photometry in deep wide-field imaging surveys.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.IM",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-02T14:09:46Z",
-      "arxiv:comment": "17 pages, 12 figures; submitted to A&A",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Qing Liu"
-        },
-        {
-          "name": "Henk Hoekstra"
-        },
-        {
-          "name": "Amaël Ellien"
-        }
-      ],
-      "score": 26.5
+      "score": 6.0
     }
   ]
 }
