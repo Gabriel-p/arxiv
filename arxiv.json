@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T07:06:01.918287",
+  "fetched_at": "2026-12-01T01:27:09.619806",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2611.37446v1",
@@ -84,7 +84,7 @@
           "name": "S. Pfalzner"
         }
       ],
-      "score": 3.0
+      "score": 2.5
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
@@ -218,7 +218,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 5.5
+      "score": 5.0
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -330,7 +330,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 5.5
+      "score": 5.0
     },
     {
       "id": "http://arxiv.org/abs/2611.08925v1",
