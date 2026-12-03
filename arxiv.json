@@ -1,6 +1,1688 @@
 {
-  "fetched_at": "2026-12-01T01:27:09.619806",
+  "fetched_at": "2026-12-03T14:44:43.769629",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.04173v1",
+      "title": "Homogeneous Analysis of the Most Distant Old Open Cluster Berkeley 29",
+      "updated": "2026-12-02T17:02:38Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.04173v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.04173v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        },
+        {
+          "@rel": "related",
+          "@href": "https://doi.org/10.1002/asna.70183",
+          "@title": "doi"
+        }
+      ],
+      "summary": "In this study, we investigate the remarkably distant open cluster Berkeley 29 and present a comprehensive astrophysical and kinematic analysis utilizing the high-precision \\textit{Gaia} DR3 database. By applying the five-dimensional \\textsc{UPMASK} clustering algorithm to the astrometric subspace, we isolate a high-purity sample of 135 stellar members ($P \\ge 0.75$) within a structural limiting radius of $r_{\\rm lim} = 8.25 \\pm 0.43\\,\\text{arcmin}$. The systemic proper motion of the cluster is tightly constrained to $(μ_α\\cosδ, μ_δ) = (0.166 \\pm 0.030, -1.050 \\pm 0.027)\\,\\text{mas\\,yr}^{-1}$. Through rigorous \\textsc{PARSEC} isochrone fits to the observed \\textit{Gaia} colour--magnitude diagram, the fundamental parameters of the system are determined, yielding a colour excess of $E(G_{\\rm BP}-G_{\\rm RP}) = 0.153 \\pm 0.046\\,\\text{mag}$, a sub-solar metallicity-aligned age of $t = 3300 \\pm 200\\,\\text{Myr}$, and an extreme heliocentric distance of $d = 14086 \\pm 588\\,\\text{pc}$. Three-dimensional backward orbital integration within the \\texttt{MWPotential2014} framework---anchored by a weighted mean heliocentric radial velocity of $\\langle V_r \\rangle = 25.49 \\pm 0.24\\,\\text{km\\,s}^{-1}$---reveals that Berkeley 29 traces a highly eccentric ($e = 0.247$) cross-boundary boxy orbit, achieving a remarkable maximum vertical extension of $Z_{\\rm max} = 2.22\\,\\text{kpc}$. Residing at an unprecedented present-day Galactocentric radius of $R_{\\rm gc} = 21.70\\,\\text{kpc}$, our findings confirm that Berkeley 29 exhibits prominent thick disc-like orbital dynamics, solidifying its status as one of the most remote surviving stellar aggregates at the absolute periphery of the Milky Way.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-02T17:02:38Z",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": {
+        "name": "Seliz Koç"
+      },
+      "arxiv:doi": "10.1002/asna.70183",
+      "score": 8.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.03738v1",
+      "title": "Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability",
+      "updated": "2026-12-02T12:31:48Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.03738v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.03738v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "The Gaia mission has transformed the study of Galactic star clusters. We use a broad range of Gaia DR4 data to showcase new science opportunities for open clusters (OCs), as laboratories of stellar evolution and tracers of disc structure, and for globular clusters (GCs), as fossil tracers of the Galaxy's halo assembly. We detected new clusters as astrometric overdensities and redetermined memberships with a modified pyUPMASK pipeline that includes photometric cleaning. From these memberships we derived mean astrometry and radial velocities, Bayesian isochrone ages, internal velocity fields, epoch-spectra time series, and population-level kinematics and chemistry. A search of the Galactic anticentre yielded 50 new OCs (39 re-detections and 11 reported for the first time), enabled by proper motions and parallaxes that are on average 3 and 2.5 times more concentrated than in DR3. For most OCs hosting white dwarfs, the new isochrone ages agree with cooling-sequence ages within 3σ. Velocity fields confirm previously ambiguous DR3 rotation and expansion patterns in two example clusters. Epoch BP/RP spectra reveal 89 Hα-variable sources, including a probable Be-star disc-decretion event. For 4119 OCs, we report a sign-alternating radial-velocity pattern across the ridges in the azimuthal velocity versus Galactocentric radius plane, in qualitative agreement with field stars and, to our knowledge, not previously reported for OCs; we also report a low-scatter metallicity gradient from 2199 clusters. For 131 GCs, radial-velocity membership numbers more than double and the variable-star census grows from about 3000 to nearly 70000. These gains follow from DR4's longer baseline and should reach OC and GC science broadly. [Abridged]",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-02T12:31:48Z",
+      "arxiv:comment": "accepted by A&A. published under Gaia DR4's Special Issue. 30 pages, 23 figures, including appendices. This paper contains tables that are made available only through the Gaia archive under performance verification",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Gaia Collaboration"
+        },
+        {
+          "name": "A. Castro-Ginard"
+        },
+        {
+          "name": "S. Moreira"
+        },
+        {
+          "name": "E. Poggio"
+        },
+        {
+          "name": "D. Almeida"
+        },
+        {
+          "name": "M. Weiler"
+        },
+        {
+          "name": "I. N. Kallimanis"
+        },
+        {
+          "name": "E. Pancino"
+        },
+        {
+          "name": "C. Soubiran"
+        },
+        {
+          "name": "R. Blomme"
+        },
+        {
+          "name": "M. A. Barstow"
+        },
+        {
+          "name": "F. Anders"
+        },
+        {
+          "name": "L. Balaguer-Núñez"
+        },
+        {
+          "name": "J. M. Carrasco"
+        },
+        {
+          "name": "L. Casamiquela"
+        },
+        {
+          "name": "C. Fabricius"
+        },
+        {
+          "name": "C. Jordi"
+        },
+        {
+          "name": "X. Luri"
+        },
+        {
+          "name": "E. Masana"
+        },
+        {
+          "name": "A. Moitinho"
+        },
+        {
+          "name": "A. Vallenari"
+        },
+        {
+          "name": "A. G. A. Brown"
+        },
+        {
+          "name": "J. Sahlmann"
+        },
+        {
+          "name": "J. H. J. de Bruijne"
+        },
+        {
+          "name": "T. Prusti"
+        },
+        {
+          "name": "F. Arenou"
+        },
+        {
+          "name": "C. Babusiaux"
+        },
+        {
+          "name": "J. Bakker"
+        },
+        {
+          "name": "A. Barbier"
+        },
+        {
+          "name": "M. Biermann"
+        },
+        {
+          "name": "O. L. Creevey"
+        },
+        {
+          "name": "C. Ducourant"
+        },
+        {
+          "name": "D. W. Evans"
+        },
+        {
+          "name": "L. Eyer"
+        },
+        {
+          "name": "S. A. Klioner"
+        },
+        {
+          "name": "U. Lammers"
+        },
+        {
+          "name": "L. Lindegren"
+        },
+        {
+          "name": "F. Mignard"
+        },
+        {
+          "name": "S. Randich"
+        },
+        {
+          "name": "P. Sartoretti"
+        },
+        {
+          "name": "R. Smiljanic"
+        },
+        {
+          "name": "P. Tanga"
+        },
+        {
+          "name": "D. Teyssier"
+        },
+        {
+          "name": "N. A. Walton"
+        },
+        {
+          "name": "C. Aerts"
+        },
+        {
+          "name": "C. A. L. Bailer-Jones"
+        },
+        {
+          "name": "U. Bastian"
+        },
+        {
+          "name": "M. Cropper"
+        },
+        {
+          "name": "R. Drimmel"
+        },
+        {
+          "name": "A. Hutton"
+        },
+        {
+          "name": "F. Jansen"
+        },
+        {
+          "name": "D. Katz"
+        },
+        {
+          "name": "M. G. Lattanzi"
+        },
+        {
+          "name": "C. Nicolas"
+        },
+        {
+          "name": "F. Thévenin"
+        },
+        {
+          "name": "F. van Leeuwen"
+        },
+        {
+          "name": "R. Andrae"
+        },
+        {
+          "name": "M. Audard"
+        },
+        {
+          "name": "J. Castañeda"
+        },
+        {
+          "name": "F. De Angeli"
+        },
+        {
+          "name": "M. Fouesneau"
+        },
+        {
+          "name": "Y. Frémat"
+        },
+        {
+          "name": "L. Galluccio"
+        },
+        {
+          "name": "A. Guerrier"
+        },
+        {
+          "name": "U. Heiter"
+        },
+        {
+          "name": "R. Messineo"
+        },
+        {
+          "name": "K. Nienartowicz"
+        },
+        {
+          "name": "F. Pailler"
+        },
+        {
+          "name": "P. Panuzzo"
+        },
+        {
+          "name": "W. Roux"
+        },
+        {
+          "name": "G. M. Seabroke"
+        },
+        {
+          "name": "R. Sordo"
+        },
+        {
+          "name": "G. Gracia-Abril"
+        },
+        {
+          "name": "A. Mora"
+        },
+        {
+          "name": "J. Portell"
+        },
+        {
+          "name": "M. Altmann"
+        },
+        {
+          "name": "K. Benson"
+        },
+        {
+          "name": "J. Berthier"
+        },
+        {
+          "name": "P. W. Burgess"
+        },
+        {
+          "name": "D. Busonero"
+        },
+        {
+          "name": "G. Busso"
+        },
+        {
+          "name": "H. Cánovas"
+        },
+        {
+          "name": "B. Carry"
+        },
+        {
+          "name": "A. Cellino"
+        },
+        {
+          "name": "N. Cheek"
+        },
+        {
+          "name": "G. Clementini"
+        },
+        {
+          "name": "Y. Damerdji"
+        },
+        {
+          "name": "M. Davidson"
+        },
+        {
+          "name": "P. de Teodoro"
+        },
+        {
+          "name": "L. Delchambre"
+        },
+        {
+          "name": "A. Dell'Oro"
+        },
+        {
+          "name": "E. Fraile Garcia"
+        },
+        {
+          "name": "D. Garabato"
+        },
+        {
+          "name": "P. García-Lario"
+        },
+        {
+          "name": "N. Garralda Torres"
+        },
+        {
+          "name": "P. Gavras"
+        },
+        {
+          "name": "R. Haigron"
+        },
+        {
+          "name": "N. C. Hambly"
+        },
+        {
+          "name": "D. L. Harrison"
+        },
+        {
+          "name": "D. Hatzidimitriou"
+        },
+        {
+          "name": "J. Hernández"
+        },
+        {
+          "name": "S. T. Hodgkin"
+        },
+        {
+          "name": "B. Holl"
+        },
+        {
+          "name": "S. Jamal"
+        },
+        {
+          "name": "G. Jevardat de Fombelle"
+        },
+        {
+          "name": "S. Jordan"
+        },
+        {
+          "name": "A. Krone-Martins"
+        },
+        {
+          "name": "A. C. Lanzafame"
+        },
+        {
+          "name": "A. Lobel"
+        },
+        {
+          "name": "W. Löffler"
+        },
+        {
+          "name": "A. Lorca"
+        },
+        {
+          "name": "O. Marchal"
+        },
+        {
+          "name": "P. M. Marrese"
+        },
+        {
+          "name": "P. Montegriffo"
+        },
+        {
+          "name": "K. Muinonen"
+        },
+        {
+          "name": "M. Nuñez Campos"
+        },
+        {
+          "name": "I. Oreshina-Slezak"
+        },
+        {
+          "name": "P. Osborne"
+        },
+        {
+          "name": "T. Pauwels"
+        },
+        {
+          "name": "A. Recio-Blanco"
+        },
+        {
+          "name": "M. Riello"
+        },
+        {
+          "name": "A. C. Robin"
+        },
+        {
+          "name": "T. Roegiers"
+        },
+        {
+          "name": "L. M. Sarro"
+        },
+        {
+          "name": "C. Siopis"
+        },
+        {
+          "name": "M. Smith"
+        },
+        {
+          "name": "A. Sozzetti"
+        },
+        {
+          "name": "E. Utrilla"
+        },
+        {
+          "name": "K. Weingrill"
+        },
+        {
+          "name": "H. Zhao"
+        },
+        {
+          "name": "U. Abbas"
+        },
+        {
+          "name": "P. Ábrahám"
+        },
+        {
+          "name": "A. Abreu Aramburu"
+        },
+        {
+          "name": "S. Ahmed"
+        },
+        {
+          "name": "V. S. Akhmetov"
+        },
+        {
+          "name": "B. Alessi"
+        },
+        {
+          "name": "G. Altavilla"
+        },
+        {
+          "name": "M. A. Álvarez"
+        },
+        {
+          "name": "R. I. Anderson"
+        },
+        {
+          "name": "E. Anglada Varela"
+        },
+        {
+          "name": "T. Antoja"
+        },
+        {
+          "name": "S. Baig"
+        },
+        {
+          "name": "D. Baines"
+        },
+        {
+          "name": "S. G. Baker"
+        },
+        {
+          "name": "Z. Balog"
+        },
+        {
+          "name": "C. Barache"
+        },
+        {
+          "name": "A. Barbieri"
+        },
+        {
+          "name": "S. Bartolomé"
+        },
+        {
+          "name": "D. Bashi"
+        },
+        {
+          "name": "J. -L. Bassilana"
+        },
+        {
+          "name": "N. Baudeau"
+        },
+        {
+          "name": "U. Becciani"
+        },
+        {
+          "name": "M. Bellazzini"
+        },
+        {
+          "name": "W. Beordo"
+        },
+        {
+          "name": "M. Bernet"
+        },
+        {
+          "name": "C. Bertolotto"
+        },
+        {
+          "name": "S. Bertone"
+        },
+        {
+          "name": "L. Bianchi"
+        },
+        {
+          "name": "A. Binnenfeld"
+        },
+        {
+          "name": "J. Bland-Hawthorn"
+        },
+        {
+          "name": "T. Boch"
+        },
+        {
+          "name": "C. Boeche"
+        },
+        {
+          "name": "F. Boix Duran"
+        },
+        {
+          "name": "A. Bombrun"
+        },
+        {
+          "name": "D. Bossini"
+        },
+        {
+          "name": "S. Bouquillon"
+        },
+        {
+          "name": "J. Braine"
+        },
+        {
+          "name": "L. Bramante"
+        },
+        {
+          "name": "E. Breedt"
+        },
+        {
+          "name": "N. Brouillet"
+        },
+        {
+          "name": "B. Bucciarelli"
+        },
+        {
+          "name": "A. G. Butkevich"
+        },
+        {
+          "name": "R. Buzzi"
+        },
+        {
+          "name": "I. Caballero"
+        },
+        {
+          "name": "D. Cabezas"
+        },
+        {
+          "name": "E. Caffau"
+        },
+        {
+          "name": "R. Cancelliere"
+        },
+        {
+          "name": "T. Cantat-Gaudin"
+        },
+        {
+          "name": "D. Capilla Guilarte"
+        },
+        {
+          "name": "R. Carballo"
+        },
+        {
+          "name": "M. I. Carnerero"
+        },
+        {
+          "name": "A. R. Casey"
+        },
+        {
+          "name": "M. Castellani"
+        },
+        {
+          "name": "V. Cesare"
+        },
+        {
+          "name": "S. Chamarthi"
+        },
+        {
+          "name": "P. Charlot"
+        },
+        {
+          "name": "C. Chaudet"
+        },
+        {
+          "name": "L. Chemin"
+        },
+        {
+          "name": "A. Chiavassa"
+        },
+        {
+          "name": "N. Chornay"
+        },
+        {
+          "name": "D. Chosson"
+        },
+        {
+          "name": "M. Chritin"
+        },
+        {
+          "name": "W. J. Cooper"
+        },
+        {
+          "name": "T. Cornez"
+        },
+        {
+          "name": "A. Couanon"
+        },
+        {
+          "name": "S. Cowell"
+        },
+        {
+          "name": "N. Cristi-Cambiaso"
+        },
+        {
+          "name": "M. Crosta"
+        },
+        {
+          "name": "C. Crowley"
+        },
+        {
+          "name": "M. Cruz Reyes"
+        },
+        {
+          "name": "C. Dafonte"
+        },
+        {
+          "name": "M. Dal Ponte"
+        },
+        {
+          "name": "M. David"
+        },
+        {
+          "name": "P. de Laverny"
+        },
+        {
+          "name": "R. De March"
+        },
+        {
+          "name": "J. De Ridder"
+        },
+        {
+          "name": "G. De Somma"
+        },
+        {
+          "name": "R. de Souza"
+        },
+        {
+          "name": "A. de Torres"
+        },
+        {
+          "name": "E. F. del Peloso"
+        },
+        {
+          "name": "M. Delbo"
+        },
+        {
+          "name": "A. Delgado"
+        },
+        {
+          "name": "J. -B. Delisle"
+        },
+        {
+          "name": "L. Denglos"
+        },
+        {
+          "name": "T. E. Dharmawardena"
+        },
+        {
+          "name": "F. Di Giacomo"
+        },
+        {
+          "name": "C. Diener"
+        },
+        {
+          "name": "E. Distefano"
+        },
+        {
+          "name": "C. Dolding"
+        },
+        {
+          "name": "I. Dolgakov"
+        },
+        {
+          "name": "K. Dsilva"
+        },
+        {
+          "name": "K. El-Badry"
+        },
+        {
+          "name": "H. Enke"
+        },
+        {
+          "name": "J. J. Escribano"
+        },
+        {
+          "name": "P. Esquej"
+        },
+        {
+          "name": "M. Fabrizio"
+        },
+        {
+          "name": "S. Faes"
+        },
+        {
+          "name": "S. Faigler"
+        },
+        {
+          "name": "M. Fatović"
+        },
+        {
+          "name": "G. Fedorets"
+        },
+        {
+          "name": "A. Fernandez Centeno"
+        },
+        {
+          "name": "J. Fernández-Hernández"
+        },
+        {
+          "name": "P. Fernique"
+        },
+        {
+          "name": "A. Fienga"
+        },
+        {
+          "name": "F. Figueras"
+        },
+        {
+          "name": "L. Filipello"
+        },
+        {
+          "name": "C. Fouron"
+        },
+        {
+          "name": "M. Gai"
+        },
+        {
+          "name": "N. Gaillard"
+        },
+        {
+          "name": "M. Galinier"
+        },
+        {
+          "name": "A. Garcia-Serrano"
+        },
+        {
+          "name": "A. Garofalo"
+        },
+        {
+          "name": "E. Gerlach"
+        },
+        {
+          "name": "R. Geyer"
+        },
+        {
+          "name": "P. Giacobbe"
+        },
+        {
+          "name": "G. Gilmore"
+        },
+        {
+          "name": "S. Girona"
+        },
+        {
+          "name": "G. Giuffrida"
+        },
+        {
+          "name": "A. Gomboc"
+        },
+        {
+          "name": "A. Gomez"
+        },
+        {
+          "name": "J. González-Núñez"
+        },
+        {
+          "name": "E. Gosset"
+        },
+        {
+          "name": "M. Granvik"
+        },
+        {
+          "name": "V. Gregori Barrera"
+        },
+        {
+          "name": "B. Grieger"
+        },
+        {
+          "name": "R. Guerra"
+        },
+        {
+          "name": "R. Gutiérrez-Sánchez"
+        },
+        {
+          "name": "S. Harnqvist"
+        },
+        {
+          "name": "M. Haywood"
+        },
+        {
+          "name": "A. Helmi"
+        },
+        {
+          "name": "S. L. Hidalgo"
+        },
+        {
+          "name": "T. Hilger"
+        },
+        {
+          "name": "D. Hobbs"
+        },
+        {
+          "name": "C. Hottier"
+        },
+        {
+          "name": "H. E. Huckle"
+        },
+        {
+          "name": "P. Huijse"
+        },
+        {
+          "name": "J. Hurtado Moreno"
+        },
+        {
+          "name": "M. Illingworth"
+        },
+        {
+          "name": "Ó. Jiménez-Arranz"
+        },
+        {
+          "name": "A. Jorissen"
+        },
+        {
+          "name": "J. Juaristi Campillo"
+        },
+        {
+          "name": "T. Juhasz"
+        },
+        {
+          "name": "Z. Kaczmarek"
+        },
+        {
+          "name": "P. Kervella"
+        },
+        {
+          "name": "S. Khanna"
+        },
+        {
+          "name": "G. Kordopatis"
+        },
+        {
+          "name": "A. J. Korn"
+        },
+        {
+          "name": "Á. Kóspál"
+        },
+        {
+          "name": "Z. Kostrzewa-Rutkowska"
+        },
+        {
+          "name": "K. Kruszyńska"
+        },
+        {
+          "name": "V. Lainey"
+        },
+        {
+          "name": "S. Lambert"
+        },
+        {
+          "name": "A. F. Lanza"
+        },
+        {
+          "name": "C. F. P. Laporte"
+        },
+        {
+          "name": "A. Latorre"
+        },
+        {
+          "name": "J. -F. Le Campion"
+        },
+        {
+          "name": "Y. Lebreton"
+        },
+        {
+          "name": "T. Lebzelter"
+        },
+        {
+          "name": "S. Leccia"
+        },
+        {
+          "name": "N. Leclerc"
+        },
+        {
+          "name": "I. Lecoeur-Taibi"
+        },
+        {
+          "name": "G. Lecoutre"
+        },
+        {
+          "name": "S. Liao"
+        },
+        {
+          "name": "L. Liberato"
+        },
+        {
+          "name": "E. Licata"
+        },
+        {
+          "name": "T. A. Lister"
+        },
+        {
+          "name": "Z. Liu"
+        },
+        {
+          "name": "J. López-Miralles"
+        },
+        {
+          "name": "C. Loup"
+        },
+        {
+          "name": "M. Madarász"
+        },
+        {
+          "name": "L. Mahy"
+        },
+        {
+          "name": "K. Makan"
+        },
+        {
+          "name": "H. Manche"
+        },
+        {
+          "name": "R. Manick"
+        },
+        {
+          "name": "R. G. Mann"
+        },
+        {
+          "name": "M. Manteiga"
+        },
+        {
+          "name": "C. P. Marcellino"
+        },
+        {
+          "name": "J. M. Marchant"
+        },
+        {
+          "name": "M. Marconi"
+        },
+        {
+          "name": "D. Marín Pina"
+        },
+        {
+          "name": "S. Marinoni"
+        },
+        {
+          "name": "D. J. Marshall"
+        },
+        {
+          "name": "J. Martín Lozano"
+        },
+        {
+          "name": "L. Martin Polo"
+        },
+        {
+          "name": "J. M. Martín-Fleitas"
+        },
+        {
+          "name": "G. Marton"
+        },
+        {
+          "name": "C. Mas"
+        },
+        {
+          "name": "D. Mascarenhas"
+        },
+        {
+          "name": "A. Masip"
+        },
+        {
+          "name": "S. Massalkhi"
+        },
+        {
+          "name": "T. Mazeh"
+        },
+        {
+          "name": "P. J. McMillan"
+        },
+        {
+          "name": "J. Meichsner"
+        },
+        {
+          "name": "J. Merc"
+        },
+        {
+          "name": "S. Messina"
+        },
+        {
+          "name": "Sz. Mészáros"
+        },
+        {
+          "name": "N. R. Millar"
+        },
+        {
+          "name": "A. Mints"
+        },
+        {
+          "name": "D. Mohamed"
+        },
+        {
+          "name": "A. Mohandasan"
+        },
+        {
+          "name": "D. Molina"
+        },
+        {
+          "name": "R. Molinaro"
+        },
+        {
+          "name": "L. Molnár"
+        },
+        {
+          "name": "G. Monari"
+        },
+        {
+          "name": "M. Monguió"
+        },
+        {
+          "name": "A. Montero"
+        },
+        {
+          "name": "L. Monti"
+        },
+        {
+          "name": "D. Morris"
+        },
+        {
+          "name": "N. Mowlavi"
+        },
+        {
+          "name": "R. Mudimadugula"
+        },
+        {
+          "name": "T. Muraveva"
+        },
+        {
+          "name": "C. Murphy"
+        },
+        {
+          "name": "I. Musella"
+        },
+        {
+          "name": "Z. Nagy"
+        },
+        {
+          "name": "N. Nardetto"
+        },
+        {
+          "name": "C. Navarrete"
+        },
+        {
+          "name": "B. O'Brien"
+        },
+        {
+          "name": "A. Ogden"
+        },
+        {
+          "name": "J. Oliveira"
+        },
+        {
+          "name": "C. Ordenovic"
+        },
+        {
+          "name": "O. Orenstein"
+        },
+        {
+          "name": "I. Ortiz de Landaluce"
+        },
+        {
+          "name": "C. Pagani"
+        },
+        {
+          "name": "I. Pagano"
+        },
+        {
+          "name": "J. Palacios Calatayud"
+        },
+        {
+          "name": "L. Palaversa"
+        },
+        {
+          "name": "P. A. Palicio"
+        },
+        {
+          "name": "L. Pallas-Quintela"
+        },
+        {
+          "name": "M. Pawlak"
+        },
+        {
+          "name": "S. Payne-Wardenaar"
+        },
+        {
+          "name": "S. Pearson"
+        },
+        {
+          "name": "A. Penttilä"
+        },
+        {
+          "name": "X. Pérez-Couto"
+        },
+        {
+          "name": "S. Perina"
+        },
+        {
+          "name": "J. Phillips"
+        },
+        {
+          "name": "M. Pinamonti"
+        },
+        {
+          "name": "F. -X. Pineau"
+        },
+        {
+          "name": "E. Plachy"
+        },
+        {
+          "name": "G. Plum"
+        },
+        {
+          "name": "A. Polidoro"
+        },
+        {
+          "name": "D. Pourbaix"
+        },
+        {
+          "name": "A. Prša"
+        },
+        {
+          "name": "L. Pulone"
+        },
+        {
+          "name": "M. Rainer"
+        },
+        {
+          "name": "C. M. Raiteri"
+        },
+        {
+          "name": "P. Ramos"
+        },
+        {
+          "name": "M. Ramos-Lerate"
+        },
+        {
+          "name": "M. Ratajczak"
+        },
+        {
+          "name": "P. Re Fiorentin"
+        },
+        {
+          "name": "C. Reylé"
+        },
+        {
+          "name": "L. Rimoldini"
+        },
+        {
+          "name": "C. Rios Diaz"
+        },
+        {
+          "name": "V. Ripepi"
+        },
+        {
+          "name": "A. Riva"
+        },
+        {
+          "name": "H. -W. Rix"
+        },
+        {
+          "name": "G. Rixon"
+        },
+        {
+          "name": "N. Robichon"
+        },
+        {
+          "name": "C. Robin"
+        },
+        {
+          "name": "M. Romero-Gómez"
+        },
+        {
+          "name": "N. Rowell"
+        },
+        {
+          "name": "D. Ruz Mieres"
+        },
+        {
+          "name": "K. A. Rybicki"
+        },
+        {
+          "name": "G. Sadowski"
+        },
+        {
+          "name": "A. Sáez Núñez"
+        },
+        {
+          "name": "A. Sagristà Sellés"
+        },
+        {
+          "name": "L. Sairam"
+        },
+        {
+          "name": "J. Saiz Santos"
+        },
+        {
+          "name": "V. Sanchez Gimenez"
+        },
+        {
+          "name": "N. Sanna"
+        },
+        {
+          "name": "T. Santana-Ros"
+        },
+        {
+          "name": "M. Sarasso"
+        },
+        {
+          "name": "M. Schölch"
+        },
+        {
+          "name": "M. Schultheis"
+        },
+        {
+          "name": "E. Sciacca"
+        },
+        {
+          "name": "D. Ségransan"
+        },
+        {
+          "name": "M. Semczuk"
+        },
+        {
+          "name": "E. Serpell"
+        },
+        {
+          "name": "S. Shahaf"
+        },
+        {
+          "name": "A. Siebert"
+        },
+        {
+          "name": "L. Siltala"
+        },
+        {
+          "name": "E. Slezak"
+        },
+        {
+          "name": "R. L. Smart"
+        },
+        {
+          "name": "O. N. Snaith"
+        },
+        {
+          "name": "E. Solano"
+        },
+        {
+          "name": "T. Soler-Terricabras"
+        },
+        {
+          "name": "F. Solitro"
+        },
+        {
+          "name": "D. Souami"
+        },
+        {
+          "name": "F. Spoto"
+        },
+        {
+          "name": "L. A. Squillante"
+        },
+        {
+          "name": "I. A. Steele"
+        },
+        {
+          "name": "H. Steidelmüller"
+        },
+        {
+          "name": "M. Stuhlinger"
+        },
+        {
+          "name": "L. Szabados"
+        },
+        {
+          "name": "M. Szilágyi"
+        },
+        {
+          "name": "F. Taris"
+        },
+        {
+          "name": "M. B. Taylor"
+        },
+        {
+          "name": "R. Teixeira"
+        },
+        {
+          "name": "T. Tepper-Garcia"
+        },
+        {
+          "name": "W. Thuillot"
+        },
+        {
+          "name": "L. Tolomei"
+        },
+        {
+          "name": "N. Tonello"
+        },
+        {
+          "name": "F. Torra"
+        },
+        {
+          "name": "G. Torralba Elipe"
+        },
+        {
+          "name": "M. Trabucchi"
+        },
+        {
+          "name": "E. Trentin"
+        },
+        {
+          "name": "M. Tsantaki"
+        },
+        {
+          "name": "C. Turon"
+        },
+        {
+          "name": "A. Ulla"
+        },
+        {
+          "name": "N. Unger"
+        },
+        {
+          "name": "M. van Leeuwen"
+        },
+        {
+          "name": "O. Vanel"
+        },
+        {
+          "name": "A. Vecchiato"
+        },
+        {
+          "name": "M. Dirk"
+        },
+        {
+          "name": "D. Vicente"
+        },
+        {
+          "name": "E. Villar"
+        },
+        {
+          "name": "S. Voutsinas"
+        },
+        {
+          "name": "M. Wicker"
+        },
+        {
+          "name": "Ł. Wyrzykowski"
+        },
+        {
+          "name": "A. Yoldas"
+        },
+        {
+          "name": "J. Zorec"
+        },
+        {
+          "name": "S. Zucker"
+        },
+        {
+          "name": "A. Župić"
+        }
+      ],
+      "score": 35.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.03333v1",
+      "title": "Internal Dynamics and Galactic Environment of the Intermediate-age Open Clusters NGC 2192 and Trumpler 12",
+      "updated": "2026-12-02T07:41:58Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.03333v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.03333v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "We present a Gaia DR3 analysis of the intermediate-age open clusters NGC~2192 and Trumpler~12, located in distinct Galactic environments. Our methodology integrates probabilistic membership determination, Bayesian Markov Chain Monte Carlo (MCMC) isochrone fitting, structural characterization, Gaia XP cross-validation, binary identification, and Galactic orbit integration to examine cluster properties and evolutionary histories. We identify 674 high-probability members in NGC~2192 and 2089 in Trumpler~12. Bayesian analysis yields ages of $\\log(t/{\\rm yr}) = 9.08^{+0.12}_{-0.12}$ for NGC~2192 and $8.98^{+0.19}_{-0.16}$ for Trumpler~12, with heliocentric distances of $3615^{+70}_{-90}$ pc and $2990^{+210}_{-200}$ pc, respectively. Gaia XP estimates of extinction, metallicity, and distance broadly agree with the MCMC results. Both clusters show distinct structural characteristics and binary fractions of $0.410\\pm0.019$ and $0.398\\pm0.011$, respectively. Their mass functions exhibit radial variations with flatter slopes toward the centers, consistent with mass segregation. Orbit integration indicates low-eccentricity disk orbits in different environments: NGC~2192 resides in the outer disk, while Trumpler~12 orbits near the solar neighborhood. Inferred birth radii are $11.91\\pm0.66$ kpc for NGC~2192 and $8.04\\pm0.23$ kpc for Trumpler~12; these depend on the adopted Galactic potential and should not be interpreted as direct measurements of radial migration. Both clusters have evolved over multiple relaxation times, showing that internal dynamics shaped their stellar distributions. These findings demonstrate how homogeneous Gaia data combined with Bayesian, structural, and orbital analyses elucidate the interplay between internal dynamical evolution and the Galactic environment.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-02T07:41:58Z",
+      "arxiv:comment": "28 pages, 13 figures, 6 table. Accepted for publication in The Astronomical Journal(AJ)",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "D. Bisht"
+        },
+        {
+          "name": "Ing-Guey Jiang"
+        },
+        {
+          "name": "Deniz Cennet Çınar"
+        },
+        {
+          "name": "Seval Taşdemir"
+        },
+        {
+          "name": "K. Belwal"
+        },
+        {
+          "name": "Selçuk Bilir"
+        },
+        {
+          "name": "Alok Durgapal"
+        },
+        {
+          "name": "A. Raj"
+        },
+        {
+          "name": "Mohit Singh Bisht"
+        }
+      ],
+      "score": 7.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.01006v1",
+      "title": "The Evolution of Photometric Variability of Pre-main and Main Sequence Stars with Gaia DR3",
+      "updated": "2026-12-01T05:31:13Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.01006v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.01006v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Photometric variability offers a window into magnetic activity of young stars. In this study, we use Gaia DR3 $G$-band photometry to measure the photometric variability in a large sample of diskless stars in young open clusters and star-forming regions, spanning stellar ages from $\\sim10^6$ to several $10^9$ yr and Gaia color indexes of $-0.5<(BP-RP)_0<3.5$. In Gaia DR3, the standard deviation in the multi-epoch $G$-band photometry provides an unbiased census of variability, which we forward model based on a Bayesian framework to separate intrinsic and instrumental contributions. The variability of early-type stars hotter than the Kraft Break at $(BP-RP)_0\\sim0.6$ (or more massive than $\\sim 1.3\\,M_\\odot$) is significantly lower than that of later-type stars, as expected because magnetic activity drops off with the disappearance of the outer convective envelope. Variability is high but declines with age for approximately G2--M3 stars ($0.75<(BP-RP)_0<2.5$). Stars later than M3 have lower initial variability but a shallower decline. Converting results to mass, variability declines only weakly below $\\sim 0.5\\,M_\\odot$, decreases rapidly between $\\sim 0.5\\,M_\\odot$ and $\\sim1.3\\,M_\\odot$, and declines rapidly during pre-main sequence evolution and remains low on the main sequence for stars more massive than $\\sim1.3\\,M_\\odot$. Additionally, the Gaia photometric variability may be used to identify disk-bearing accretors with up to 84\\% Class II recall. These results demonstrate the potential and limitations of photometric variability as an additional general probe for population-level stellar evolution studies and membership analyses.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.IM",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-01T05:31:13Z",
+      "arxiv:comment": "Accepted by ApJ",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Chenghui Zhao"
+        },
+        {
+          "name": "Gregory J. Herczeg"
+        },
+        {
+          "name": "Sean P. Matt"
+        },
+        {
+          "name": "Min Fang"
+        },
+        {
+          "name": "Nanyu Yao"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.40599v1",
+      "title": "Evolution of star clusters: Combined effects of initial substructures, primordial binary systems, and initial bulk rotation",
+      "updated": "2026-11-30T07:22:35Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2611.40599v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2611.40599v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Star clusters form with bulk rotation, primordial binary stars, and internal substructure that typically dissolves on a short dynamical timescale. We investigate how these three initial properties interact as clusters evolve and which have the greatest influence on observed cluster properties. We present a Fokker-Planck method for generating rotating, substructured initial conditions and use NBODY6++GPU to simulate clusters with varying degrees of rotation and substructure and different primordial binary fractions. We compare the results qualitatively with observations from the open cluster database of Pang et al. (2022, 2023). Stronger rotation slows the merging of substructures, delays mass segregation, and favors disk- or bar-like shapes in the inner regions of clusters. Rotation and substructure jointly shape early mass loss. In rotating clusters, fewer stars escape early when initial substructure is more pronounced. The primordial binary fraction has little effect on substructure survival, but a higher fraction accelerates mass segregation in clusters with weak initial substructure and contributes to greater late-time mass loss in rapidly rotating clusters. Clusters with both strong initial rotation and pronounced substructure retain long-lived subclusters, indicating that this combination favors the persistence of hierarchical structure.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-11-30T07:22:35Z",
+      "arxiv:comment": "14 pages, 2 Figures, 1 Table, Accepted for pubblication in A&A on 25/11/2026",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Vahid Amiri"
+        },
+        {
+          "name": "Francesco Flammini Dotti"
+        },
+        {
+          "name": "Peter Berczik"
+        },
+        {
+          "name": "Xiaoying Pang"
+        },
+        {
+          "name": "Manuel Arca Sedda"
+        },
+        {
+          "name": "Rainer Spurzem"
+        }
+      ],
+      "score": 4.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.39041v1",
+      "title": "Protostellar Jets in Star Cluster Formation and Evolution: II. Gas Density and Temperature Distributions",
+      "updated": "2026-11-28T18:59:35Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2611.39041v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2611.39041v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "As stars are formed, they launch bipolar jets that perturb the surrounding area, helping determine the distribution of gas within their natal molecular cloud. This protostellar jet feedback is ubiquitous in star-forming regions. We hypothesize that protostellar jet feedback impedes star formation by substantially increasing the fraction of low-density, high-temperature gas in star-forming clouds. We test this hypothesis by comparing collapsing spherical gas clouds with and without jets, simulated using the numerical framework torch. We examine the probability distribution functions (PDFs) of the volume density, column density, and temperature in these simulations. From the volume density PDF we find that protostellar jets drive gas towards lower densities regardless of the effects of radiative or stellar-wind feedback, while the low-density regime of the column density PDFs is less responsive to jet influence. We also find that the high-density power-law tail in the PDFs produced by self-gravity becomes steeper with the inclusion of jets during active star formation. Using a temperature-density phase diagram, we identify an increased proportion of hot, diffuse gas when jets are present. Our hypothesis is supported by these results, showing that protostellar jets can provide significant prompt feedback against star formation within dense, star-forming clumps.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-11-28T18:59:35Z",
+      "arxiv:comment": "12 pages, 5 figures, 1 table. Submitted to AAS Journals",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Fred W. Javier"
+        },
+        {
+          "name": "Sabrina M. Appel"
+        },
+        {
+          "name": "Mordecai-Mark Mac Low"
+        }
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.38559v1",
+      "title": "A 13CO and C18O Study of the Planck Cold Clump G148.04+0.11 - probing the initial conditions of star cluster formation",
+      "updated": "2026-11-28T06:08:10Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2611.38559v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2611.38559v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "We present new 13CO and C18O (J=1-0) mapping observations of the Planck Galactic Cold Clump G148.04+0.11, obtained with the Argus array on the Green Bank Telescope. Using the Astrodendro algorithm, we identify seven 13CO structures that separate into two kinematically distinct velocity groups, along with four denser C18O substructures associated with only three of the 13CO clumps. Adopting a distance of 1.327 (+/-0.042) kpc, we derive a total 13CO-traced mass of 651 Msol, with Astrodendro leaf structures accounting for 280 Msol(43%) of this total. A virial analysis of a compact and symmetric C18O core within one of these, labelled 'b2 (core)', yields a virial ratio of 2.6 +/-0.7, consistent with this core being marginally gravitationally bound. Comparison with 12CO data from the Exeter-FCRAO Galactic Plane Survey reveals a second, kinematically distinct velocity component along the line of sight, and we find no clear morphological correspondence between the 13CO/C18O structures and archival Herschel dust continuum or embedded-source catalogues. Together, these results suggest that G148.04+0.11 is a cold, quiescent cloud without current star formation, in which the densest clumps are close to gravitational boundedness while the lower-density structures are unbound and/or pressure confined.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-11-28T06:08:10Z",
+      "arxiv:comment": "Accepted for publication in AJ. 23 pages, 13 figures",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Larry K. Morgan"
+        },
+        {
+          "name": "David Eden"
+        },
+        {
+          "name": "Chi-Yan Law"
+        },
+        {
+          "name": "Jonathan C. Tan"
+        }
+      ],
+      "score": 0.5
+    },
     {
       "id": "http://arxiv.org/abs/2611.37446v1",
       "title": "The embedded cluster RCW 108 I. An ALMA perspective on feedback-associated compact cores",
@@ -84,7 +1766,7 @@
           "name": "S. Pfalzner"
         }
       ],
-      "score": 2.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
@@ -157,7 +1839,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 11.4
+      "score": 9.9
     },
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -218,7 +1900,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 5.0
+      "score": 3.5
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -270,7 +1952,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 27.0
+      "score": 25.5
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
@@ -330,56 +2012,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 5.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.08925v1",
-      "title": "Tidal Braking Does Not Dominate Open-Cluster Slow Rotators",
-      "updated": "2026-11-06T03:16:26Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.08925v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.08925v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Extended main-sequence turn-offs (eMSTOs) observed in open clusters younger than $2~\\mathrm{Gyr}$ are commonly attributed to a spread in stellar rotation rates. Tidal synchronization in close binary systems has been proposed as a possible mechanism for producing slowly rotating stars. To test this hypothesis, we measured the radial-velocity (RV) dispersions of slow-rotator samples associated with the eMSTOs of eight open clusters using ESO VLT/GIRAFFE and SALT/RSS spectroscopy. We extended the analysis to 40 open clusters using Gaia DR3 RV measurements. The observed cluster RV dispersions are generally substantially smaller than those predicted for binary populations dominated by close systems with orbital periods for which tidal synchronization is expected to be effective. In particular, all 40 clusters in the Gaia sample have RV dispersions below the prediction of the $P=10$ d binary-population model. These results suggest that close, tidally synchronized binaries are unlikely to be the dominant origin of slow-rotator populations in young and intermediate-age open clusters, although a contribution from undetected or wider binary systems cannot be excluded.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-06T03:16:26Z",
-      "arxiv:comment": "14 pages, 7 figures",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "Zixun Zhan"
-        },
-        {
-          "name": "Chenyu He"
-        },
-        {
-          "name": "Weijia Sun"
-        },
-        {
-          "name": "Chengyuan Li"
-        }
-      ],
-      "score": 6.0
+      "score": 4.0
     }
   ]
 }
