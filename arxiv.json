@@ -1,6 +1,280 @@
 {
-  "fetched_at": "2026-12-03T14:44:43.769629",
+  "fetched_at": "2026-12-04T13:16:14.810774",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.04802v1",
+      "title": "Gaia Data Release 4: The astrophysical parameters",
+      "updated": "2026-12-03T01:31:01Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.04802v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.04802v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Gaia Data Release 4 (GDR4) is based on the processing and analysis of 66 months of data. It provides a wealth of data products to the community that supports research across a vast range of astrophysical fields, from Solar System studies and exoplanet research, to stellar astrophysics and stellar population characterisation, Milky Way studies, and extragalactic astrophysics. In this work we describe the astrophysical parameter characterisation made available through the Gaia archive. We review the Astrophysical ParameterS Inference System (Apsis). We present the main new products from Apsis in GDR4 compared to Gaia Data Release 3. We then describe the contents of the 23 tables containing results from Apsis along with some guidance on best use. The astrophysical parameter tables provide two billion source classifications, which include probabilities and classifications of galaxies and quasars; several million redshifts of galaxies and quasars; up to one billion stellar atmospheric and evolution properties; several hundred million emission-line and activity indicators; and chemical abundances of several million stars. Characterisation of the interstellar medium is also provided through individual star-by-star extinction estimates in several passbands, a 2D total galactic extinction map, and a 3D diffuse interstellar band map. In addition several supporting tools and data are also made available to the user. We demonstrate some examples of scientific exploitation of the dataset related to stars, young stellar associations, stellar clusters in the Milky Way arms, and the diffuse interstellar band in the local environment.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.EP",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.HE",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.IM",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-03T01:31:01Z",
+      "arxiv:comment": "Gaia Data Release 4 catalogue description, A&A accepted, to appear in Gaia Data Release 4 Special Issue, 25 pages",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "O. L. Creevey"
+        },
+        {
+          "name": "R. Andrae"
+        },
+        {
+          "name": "N. Baudeau"
+        },
+        {
+          "name": "I. Bellas-Velidis"
+        },
+        {
+          "name": "L. Delchambre"
+        },
+        {
+          "name": "R. Drimmel"
+        },
+        {
+          "name": "M. Fouesneau"
+        },
+        {
+          "name": "Y. Frémat"
+        },
+        {
+          "name": "D. Garabato"
+        },
+        {
+          "name": "D. Hatzidimitriou"
+        },
+        {
+          "name": "U. Heiter"
+        },
+        {
+          "name": "S. Jamal"
+        },
+        {
+          "name": "A. C. Lanzafame"
+        },
+        {
+          "name": "E. Licata"
+        },
+        {
+          "name": "C. Ordenovic"
+        },
+        {
+          "name": "I. Oreshina-Slezak"
+        },
+        {
+          "name": "F. Pailler"
+        },
+        {
+          "name": "P. A. Palicio"
+        },
+        {
+          "name": "L. Pallas-Quintela"
+        },
+        {
+          "name": "A. Recio-Blanco"
+        },
+        {
+          "name": "C. Robin"
+        },
+        {
+          "name": "L. M. Sarro"
+        },
+        {
+          "name": "R. Sordo"
+        },
+        {
+          "name": "H. Zhao"
+        },
+        {
+          "name": "A. Abreu Aramburu"
+        },
+        {
+          "name": "M. A. Álvarez"
+        },
+        {
+          "name": "S. Baig"
+        },
+        {
+          "name": "C. A. L. Bailer-Jones"
+        },
+        {
+          "name": "J. Bakker"
+        },
+        {
+          "name": "A. Barbier"
+        },
+        {
+          "name": "J. Bl and-Hawthorn"
+        },
+        {
+          "name": "E. Bratsolis"
+        },
+        {
+          "name": "N. Brouillet"
+        },
+        {
+          "name": "R. Carballo"
+        },
+        {
+          "name": "L. Casamiquela"
+        },
+        {
+          "name": "A. Chiavassa"
+        },
+        {
+          "name": "W. J. Cooper"
+        },
+        {
+          "name": "N. Cristi-Cambiaso"
+        },
+        {
+          "name": "C. Dafonte"
+        },
+        {
+          "name": "P. de Laverny"
+        },
+        {
+          "name": "E. Denis"
+        },
+        {
+          "name": "T. E. Dharmawardena"
+        },
+        {
+          "name": "F. Di Giacomo"
+        },
+        {
+          "name": "M. Dirk"
+        },
+        {
+          "name": "P. García-Lario"
+        },
+        {
+          "name": "A. Gomez"
+        },
+        {
+          "name": "G. Kordopatis"
+        },
+        {
+          "name": "A. J. Korn"
+        },
+        {
+          "name": "Y. Lebreton"
+        },
+        {
+          "name": "E. Livanou"
+        },
+        {
+          "name": "A. Lobel"
+        },
+        {
+          "name": "A. Lorca"
+        },
+        {
+          "name": "M. Manteiga"
+        },
+        {
+          "name": "C. P. Marcellino"
+        },
+        {
+          "name": "D. J. Marshall"
+        },
+        {
+          "name": "Sz. Mészáros"
+        },
+        {
+          "name": "N. Nardetto"
+        },
+        {
+          "name": "C. Navarrete"
+        },
+        {
+          "name": "X. Pérez-Couto"
+        },
+        {
+          "name": "B. Pichon"
+        },
+        {
+          "name": "E. Poggio"
+        },
+        {
+          "name": "R. Santoveña"
+        },
+        {
+          "name": "M. Schultheis"
+        },
+        {
+          "name": "A. Silvelo"
+        },
+        {
+          "name": "R. L. Smart"
+        },
+        {
+          "name": "C. Soubiran"
+        },
+        {
+          "name": "E. Spitoni"
+        },
+        {
+          "name": "T. Tepper-García"
+        },
+        {
+          "name": "F. Thévenin"
+        },
+        {
+          "name": "G. Torralba Elipe"
+        },
+        {
+          "name": "E. Trentin"
+        },
+        {
+          "name": "A. Ulla"
+        },
+        {
+          "name": "E. Utrilla"
+        },
+        {
+          "name": "A. Vallenari"
+        },
+        {
+          "name": "J. Zorec"
+        }
+      ],
+      "score": 1.3
+    },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
       "title": "Homogeneous Analysis of the Most Distant Old Open Cluster Berkeley 29",
@@ -42,7 +316,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 8.0
+      "score": 7.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1429,7 +1703,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 35.5
+      "score": 35.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -1493,7 +1767,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 7.5
+      "score": 7.0
     },
     {
       "id": "http://arxiv.org/abs/2612.01006v1",
@@ -1549,7 +1823,7 @@
           "name": "Nanyu Yao"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2611.40599v1",
@@ -1598,7 +1872,7 @@
           "name": "Rainer Spurzem"
         }
       ],
-      "score": 4.5
+      "score": 4.0
     },
     {
       "id": "http://arxiv.org/abs/2611.39041v1",
@@ -1636,49 +1910,6 @@
         },
         {
           "name": "Mordecai-Mark Mac Low"
-        }
-      ],
-      "score": 1.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.38559v1",
-      "title": "A 13CO and C18O Study of the Planck Cold Clump G148.04+0.11 - probing the initial conditions of star cluster formation",
-      "updated": "2026-11-28T06:08:10Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.38559v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.38559v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "We present new 13CO and C18O (J=1-0) mapping observations of the Planck Galactic Cold Clump G148.04+0.11, obtained with the Argus array on the Green Bank Telescope. Using the Astrodendro algorithm, we identify seven 13CO structures that separate into two kinematically distinct velocity groups, along with four denser C18O substructures associated with only three of the 13CO clumps. Adopting a distance of 1.327 (+/-0.042) kpc, we derive a total 13CO-traced mass of 651 Msol, with Astrodendro leaf structures accounting for 280 Msol(43%) of this total. A virial analysis of a compact and symmetric C18O core within one of these, labelled 'b2 (core)', yields a virial ratio of 2.6 +/-0.7, consistent with this core being marginally gravitationally bound. Comparison with 12CO data from the Exeter-FCRAO Galactic Plane Survey reveals a second, kinematically distinct velocity component along the line of sight, and we find no clear morphological correspondence between the 13CO/C18O structures and archival Herschel dust continuum or embedded-source catalogues. Together, these results suggest that G148.04+0.11 is a cold, quiescent cloud without current star formation, in which the densest clumps are close to gravitational boundedness while the lower-density structures are unbound and/or pressure confined.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-11-28T06:08:10Z",
-      "arxiv:comment": "Accepted for publication in AJ. 23 pages, 13 figures",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Larry K. Morgan"
-        },
-        {
-          "name": "David Eden"
-        },
-        {
-          "name": "Chi-Yan Law"
-        },
-        {
-          "name": "Jonathan C. Tan"
         }
       ],
       "score": 0.5
@@ -1839,7 +2070,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 9.9
+      "score": 9.4
     },
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -1900,7 +2131,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 3.5
+      "score": 3.0
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -1952,7 +2183,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 25.5
+      "score": 25.0
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
@@ -2012,7 +2243,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 4.0
+      "score": 3.5
     }
   ]
 }
