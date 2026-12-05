@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T06:47:49.882055",
+  "fetched_at": "2026-12-05T20:04:42.699601",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.04802v1",
@@ -316,7 +316,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 7.0
+      "score": 6.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1703,7 +1703,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 35.0
+      "score": 34.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -1767,7 +1767,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 7.0
+      "score": 6.5
     },
     {
       "id": "http://arxiv.org/abs/2611.40599v1",
@@ -1816,92 +1816,7 @@
           "name": "Rainer Spurzem"
         }
       ],
-      "score": 4.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.37446v1",
-      "title": "The embedded cluster RCW 108 I. An ALMA perspective on feedback-associated compact cores",
-      "updated": "2026-11-27T13:33:25Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.37446v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.37446v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "RCW 108 is a young embedded HII region and molecular cloud complex in the Ara OB1 association. Its central massive stellar population, including the O9-type source IRS 29, makes the region a suitable target for studying the compact dense-gas structures that form in the vicinity of massive stars. In this work, we use ALMA Band 6 data to investigate the compact continuum core population in RCW 108 and to examine whether its spatial distribution is consistent with feedback-associated compression.\n  We identify 33 compact cores in RCW 108 based on ALMA continuum observations. The majority of these cores are distributed along arc-like molecular structures around the central embedded stellar population. For all 14 cores above ${1.0}\\,M_\\odot$, we detect C$^{18}$O emission.\n  Several cores have low virial parameters and are consistent with being gravitationally bound or prone to collapse under the adopted assumptions. From the 233.0 GHz continuum emission, we estimate a total continuum core mass of $M_{\\rm total}={69.4}^{+{29.9}}_{-{21.3}}\\,M_{\\odot}$. The core mass function above ${1.0}\\,M_\\odot$ has a maximum-likelihood slope of $α_{\\rm CMF} = {1.79}^{+{0.26}}_{-{0.16}}$. Para-H$_2$CO line ratios indicate warm molecular gas, with kinetic temperatures of $\\approx$81-114 K for four cores, all located in the arc-like filaments.\n  The spatial coincidence between continuum cores, arc-like molecular gas, and the central massive stellar population is consistent with a scenario in which feedback from IRS 29 and the embedded cluster may have influenced the dense-gas morphology of RCW 108. The presence of cores with low virial parameters $α_{\\rm vir}$ and the warm molecular gas, indicative of local heating, are consistent with the possibility of ongoing or future star formation in the compact gas structures.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-27T13:33:25Z",
-      "arxiv:comment": "18 pages, 12 figures, accepted by A&A",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "F. Peißker"
-        },
-        {
-          "name": "N. Schneider"
-        },
-        {
-          "name": "S. Kabanovic"
-        },
-        {
-          "name": "S. Dannhauer"
-        },
-        {
-          "name": "Á. Sánchez-Monge"
-        },
-        {
-          "name": "R. Simon"
-        },
-        {
-          "name": "E. Bordier"
-        },
-        {
-          "name": "L. Labadie"
-        },
-        {
-          "name": "R. Grellmann"
-        },
-        {
-          "name": "C. Nagar"
-        },
-        {
-          "name": "P. Schilke"
-        },
-        {
-          "name": "M. Wiegand"
-        },
-        {
-          "name": "L. Großekathöfer"
-        },
-        {
-          "name": "N. Schmökel"
-        },
-        {
-          "name": "M. Melamed"
-        },
-        {
-          "name": "S. Pfalzner"
-        }
-      ],
-      "score": 0.5
+      "score": 3.5
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
@@ -2035,7 +1950,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 3.0
+      "score": 2.5
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -2147,7 +2062,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 3.0
+      "score": 2.5
     }
   ]
 }
