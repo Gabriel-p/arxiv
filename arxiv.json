@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T13:16:14.810774",
+  "fetched_at": "2026-12-05T06:47:49.882055",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.04802v1",
@@ -273,7 +273,7 @@
           "name": "J. Zorec"
         }
       ],
-      "score": 1.3
+      "score": 0.8
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -316,7 +316,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 7.5
+      "score": 7.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1770,62 +1770,6 @@
       "score": 7.0
     },
     {
-      "id": "http://arxiv.org/abs/2612.01006v1",
-      "title": "The Evolution of Photometric Variability of Pre-main and Main Sequence Stars with Gaia DR3",
-      "updated": "2026-12-01T05:31:13Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.01006v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.01006v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Photometric variability offers a window into magnetic activity of young stars. In this study, we use Gaia DR3 $G$-band photometry to measure the photometric variability in a large sample of diskless stars in young open clusters and star-forming regions, spanning stellar ages from $\\sim10^6$ to several $10^9$ yr and Gaia color indexes of $-0.5<(BP-RP)_0<3.5$. In Gaia DR3, the standard deviation in the multi-epoch $G$-band photometry provides an unbiased census of variability, which we forward model based on a Bayesian framework to separate intrinsic and instrumental contributions. The variability of early-type stars hotter than the Kraft Break at $(BP-RP)_0\\sim0.6$ (or more massive than $\\sim 1.3\\,M_\\odot$) is significantly lower than that of later-type stars, as expected because magnetic activity drops off with the disappearance of the outer convective envelope. Variability is high but declines with age for approximately G2--M3 stars ($0.75<(BP-RP)_0<2.5$). Stars later than M3 have lower initial variability but a shallower decline. Converting results to mass, variability declines only weakly below $\\sim 0.5\\,M_\\odot$, decreases rapidly between $\\sim 0.5\\,M_\\odot$ and $\\sim1.3\\,M_\\odot$, and declines rapidly during pre-main sequence evolution and remains low on the main sequence for stars more massive than $\\sim1.3\\,M_\\odot$. Additionally, the Gaia photometric variability may be used to identify disk-bearing accretors with up to 84\\% Class II recall. These results demonstrate the potential and limitations of photometric variability as an additional general probe for population-level stellar evolution studies and membership analyses.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.IM",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-01T05:31:13Z",
-      "arxiv:comment": "Accepted by ApJ",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "Chenghui Zhao"
-        },
-        {
-          "name": "Gregory J. Herczeg"
-        },
-        {
-          "name": "Sean P. Matt"
-        },
-        {
-          "name": "Min Fang"
-        },
-        {
-          "name": "Nanyu Yao"
-        }
-      ],
-      "score": 0.5
-    },
-    {
       "id": "http://arxiv.org/abs/2611.40599v1",
       "title": "Evolution of star clusters: Combined effects of initial substructures, primordial binary systems, and initial bulk rotation",
       "updated": "2026-11-30T07:22:35Z",
@@ -1873,46 +1817,6 @@
         }
       ],
       "score": 4.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.39041v1",
-      "title": "Protostellar Jets in Star Cluster Formation and Evolution: II. Gas Density and Temperature Distributions",
-      "updated": "2026-11-28T18:59:35Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.39041v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.39041v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "As stars are formed, they launch bipolar jets that perturb the surrounding area, helping determine the distribution of gas within their natal molecular cloud. This protostellar jet feedback is ubiquitous in star-forming regions. We hypothesize that protostellar jet feedback impedes star formation by substantially increasing the fraction of low-density, high-temperature gas in star-forming clouds. We test this hypothesis by comparing collapsing spherical gas clouds with and without jets, simulated using the numerical framework torch. We examine the probability distribution functions (PDFs) of the volume density, column density, and temperature in these simulations. From the volume density PDF we find that protostellar jets drive gas towards lower densities regardless of the effects of radiative or stellar-wind feedback, while the low-density regime of the column density PDFs is less responsive to jet influence. We also find that the high-density power-law tail in the PDFs produced by self-gravity becomes steeper with the inclusion of jets during active star formation. Using a temperature-density phase diagram, we identify an increased proportion of hot, diffuse gas when jets are present. Our hypothesis is supported by these results, showing that protostellar jets can provide significant prompt feedback against star formation within dense, star-forming clumps.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-11-28T18:59:35Z",
-      "arxiv:comment": "12 pages, 5 figures, 1 table. Submitted to AAS Journals",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Fred W. Javier"
-        },
-        {
-          "name": "Sabrina M. Appel"
-        },
-        {
-          "name": "Mordecai-Mark Mac Low"
-        }
-      ],
-      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2611.37446v1",
@@ -1997,7 +1901,7 @@
           "name": "S. Pfalzner"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
@@ -2070,7 +1974,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 9.4
+      "score": 8.9
     },
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -2183,7 +2087,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 25.0
+      "score": 24.5
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
@@ -2243,7 +2147,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 3.5
+      "score": 3.0
     }
   ]
 }
