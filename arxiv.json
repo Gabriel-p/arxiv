@@ -1,279 +1,90 @@
 {
-  "fetched_at": "2026-12-06T20:03:29.579278",
+  "fetched_at": "2026-12-07T07:04:51.266157",
   "entries": [
     {
-      "id": "http://arxiv.org/abs/2612.04802v1",
-      "title": "Gaia Data Release 4: The astrophysical parameters",
-      "updated": "2026-12-03T01:31:01Z",
+      "id": "http://arxiv.org/abs/2612.07296v1",
+      "title": "Revisiting the nature of two giants with undepleted lithium abundances in the open cluster Trumpler 20",
+      "updated": "2026-12-04T11:11:32Z",
       "link": [
         {
-          "@href": "https://arxiv.org/abs/2612.04802v1",
+          "@href": "https://arxiv.org/abs/2612.07296v1",
           "@rel": "alternate",
           "@type": "text/html"
         },
         {
-          "@href": "https://arxiv.org/pdf/2612.04802v1",
+          "@href": "https://arxiv.org/pdf/2612.07296v1",
           "@rel": "related",
           "@type": "application/pdf",
           "@title": "pdf"
         }
       ],
-      "summary": "Gaia Data Release 4 (GDR4) is based on the processing and analysis of 66 months of data. It provides a wealth of data products to the community that supports research across a vast range of astrophysical fields, from Solar System studies and exoplanet research, to stellar astrophysics and stellar population characterisation, Milky Way studies, and extragalactic astrophysics. In this work we describe the astrophysical parameter characterisation made available through the Gaia archive. We review the Astrophysical ParameterS Inference System (Apsis). We present the main new products from Apsis in GDR4 compared to Gaia Data Release 3. We then describe the contents of the 23 tables containing results from Apsis along with some guidance on best use. The astrophysical parameter tables provide two billion source classifications, which include probabilities and classifications of galaxies and quasars; several million redshifts of galaxies and quasars; up to one billion stellar atmospheric and evolution properties; several hundred million emission-line and activity indicators; and chemical abundances of several million stars. Characterisation of the interstellar medium is also provided through individual star-by-star extinction estimates in several passbands, a 2D total galactic extinction map, and a 3D diffuse interstellar band map. In addition several supporting tools and data are also made available to the user. We demonstrate some examples of scientific exploitation of the dataset related to stars, young stellar associations, stellar clusters in the Milky Way arms, and the diffuse interstellar band in the local environment.",
+      "summary": "[abridged] A previous study of Li in 38 giants of Trumpler 20 found that most are Li-depleted with A(Li) <= 0.77 dex. Two giants stood out with A(Li) ~ 1.20-1.30 dex: one in the luminosity bump and one close to the red clump (RC). Our aim is to clarify the nature of these stars and understand why only 2 of 38 stars with a similar mass, composition, and evolutionary stage show a relatively high photospheric Li abundance. We performed a differential analysis of the giants with high Li against cluster stars of a similar evolutionary stage with depleted Li. We determined the abundances of C and N and the 12C/13C ratio to study their internal mixing history. We searched for signs of magnetic activity in the Ca H&K lines and of infrared excess in their spectral energy distributions. The giants with high Li show no signs of extra mixing. They have higher 12C/13C ratios than the Li-poor giants, but with values exceeding model predictions for the first dredge-up. All four stars show similarly weak to moderate chromospheric activity, suggesting that magnetic fields are likely not connected to the mixing differences. The abundance of Li in Li-depleted giants suggests stronger effects of rotation-induced mixing than their C/N and 12C/13C ratios. Since only Li-depleted stars have a clear infrared excess, their Li depletion may result from thermohaline mixing triggered by the accretion of planetary material. The C/N ratios of the giants near the RC suggest that they have not completed the 1st dredge-up and are still on the 1st ascent of the RGB. We suggest that the apparent dual clump in Tr20 is due to a mixture of 1st-ascent giants and some true RC giants. The high 12C/13C ratios in the stars with high Li require further dedicated modelling to be understood. An extension of our analysis to all giants in the cluster would make it a key benchmark for testing stellar evolution models.",
       "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.EP",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.HE",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.IM",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
         {
           "@term": "astro-ph.SR",
           "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
         }
       ],
-      "published": "2026-12-03T01:31:01Z",
-      "arxiv:comment": "Gaia Data Release 4 catalogue description, A&A accepted, to appear in Gaia Data Release 4 Special Issue, 25 pages",
+      "published": "2026-12-04T11:11:32Z",
+      "arxiv:comment": "Accepted for publication in A&A",
       "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
+        "@term": "astro-ph.SR"
       },
       "author": [
         {
-          "name": "O. L. Creevey"
+          "name": "R. Smiljanic"
         },
         {
-          "name": "R. Andrae"
+          "name": "S. Özdemir"
         },
         {
-          "name": "N. Baudeau"
+          "name": "J. E. Martínez Fernández"
         },
         {
-          "name": "I. Bellas-Velidis"
+          "name": "A. Drazdauskas"
         },
         {
-          "name": "L. Delchambre"
+          "name": "A. Frasca"
         },
         {
-          "name": "R. Drimmel"
+          "name": "Š. Mikolaitis"
         },
         {
-          "name": "M. Fouesneau"
+          "name": "M. Ambrosch"
         },
         {
-          "name": "Y. Frémat"
+          "name": "C. Viscasillas Vázquez"
         },
         {
-          "name": "D. Garabato"
+          "name": "B. Bale"
         },
         {
-          "name": "D. Hatzidimitriou"
+          "name": "B. Ćurjurić"
         },
         {
-          "name": "U. Heiter"
+          "name": "V. Bagdonas"
         },
         {
-          "name": "S. Jamal"
+          "name": "H. Ernandes"
         },
         {
-          "name": "A. C. Lanzafame"
+          "name": "G. Tautvaišienė"
         },
         {
-          "name": "E. Licata"
+          "name": "A. Bragaglia"
         },
         {
-          "name": "C. Ordenovic"
+          "name": "L. Magrini"
         },
         {
-          "name": "I. Oreshina-Slezak"
-        },
-        {
-          "name": "F. Pailler"
-        },
-        {
-          "name": "P. A. Palicio"
-        },
-        {
-          "name": "L. Pallas-Quintela"
-        },
-        {
-          "name": "A. Recio-Blanco"
-        },
-        {
-          "name": "C. Robin"
-        },
-        {
-          "name": "L. M. Sarro"
-        },
-        {
-          "name": "R. Sordo"
-        },
-        {
-          "name": "H. Zhao"
-        },
-        {
-          "name": "A. Abreu Aramburu"
-        },
-        {
-          "name": "M. A. Álvarez"
-        },
-        {
-          "name": "S. Baig"
-        },
-        {
-          "name": "C. A. L. Bailer-Jones"
-        },
-        {
-          "name": "J. Bakker"
-        },
-        {
-          "name": "A. Barbier"
-        },
-        {
-          "name": "J. Bl and-Hawthorn"
-        },
-        {
-          "name": "E. Bratsolis"
-        },
-        {
-          "name": "N. Brouillet"
-        },
-        {
-          "name": "R. Carballo"
-        },
-        {
-          "name": "L. Casamiquela"
-        },
-        {
-          "name": "A. Chiavassa"
-        },
-        {
-          "name": "W. J. Cooper"
-        },
-        {
-          "name": "N. Cristi-Cambiaso"
-        },
-        {
-          "name": "C. Dafonte"
-        },
-        {
-          "name": "P. de Laverny"
-        },
-        {
-          "name": "E. Denis"
-        },
-        {
-          "name": "T. E. Dharmawardena"
-        },
-        {
-          "name": "F. Di Giacomo"
-        },
-        {
-          "name": "M. Dirk"
-        },
-        {
-          "name": "P. García-Lario"
-        },
-        {
-          "name": "A. Gomez"
-        },
-        {
-          "name": "G. Kordopatis"
-        },
-        {
-          "name": "A. J. Korn"
-        },
-        {
-          "name": "Y. Lebreton"
-        },
-        {
-          "name": "E. Livanou"
-        },
-        {
-          "name": "A. Lobel"
-        },
-        {
-          "name": "A. Lorca"
-        },
-        {
-          "name": "M. Manteiga"
-        },
-        {
-          "name": "C. P. Marcellino"
-        },
-        {
-          "name": "D. J. Marshall"
-        },
-        {
-          "name": "Sz. Mészáros"
-        },
-        {
-          "name": "N. Nardetto"
-        },
-        {
-          "name": "C. Navarrete"
-        },
-        {
-          "name": "X. Pérez-Couto"
-        },
-        {
-          "name": "B. Pichon"
-        },
-        {
-          "name": "E. Poggio"
-        },
-        {
-          "name": "R. Santoveña"
-        },
-        {
-          "name": "M. Schultheis"
-        },
-        {
-          "name": "A. Silvelo"
-        },
-        {
-          "name": "R. L. Smart"
-        },
-        {
-          "name": "C. Soubiran"
-        },
-        {
-          "name": "E. Spitoni"
-        },
-        {
-          "name": "T. Tepper-García"
-        },
-        {
-          "name": "F. Thévenin"
-        },
-        {
-          "name": "G. Torralba Elipe"
-        },
-        {
-          "name": "E. Trentin"
-        },
-        {
-          "name": "A. Ulla"
-        },
-        {
-          "name": "E. Utrilla"
-        },
-        {
-          "name": "A. Vallenari"
-        },
-        {
-          "name": "J. Zorec"
+          "name": "S. Randich"
         }
       ],
-      "score": 0.3
+      "score": 5.0
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -1889,7 +1700,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 8.4
+      "score": 7.9
     },
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -2002,7 +1813,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 24.0
+      "score": 23.5
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
