@@ -1,6 +1,144 @@
 {
-  "fetched_at": "2026-12-08T01:35:08.367374",
+  "fetched_at": "2026-12-08T23:17:51.591928",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.10755v1",
+      "title": "Dissecting the Gaia HR diagram III. The distribution of initial stellar rotational velocities in the Solar Neighbourhood",
+      "updated": "2026-12-07T10:10:09Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.10755v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.10755v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Gaia Data Release 3 recently provided measurements of line broadening, vbroad, for more than 3.5 million nearby stars, which were soon shown to be indicative of their spectroscopic projected rotational velocities, Vsini. In this work, we simultaneously fit the colour-absolute magnitude diagram from Gaia and its observed distribution of vbroad, for samples in the Solar vicinity covering several vertical slices at different heights from the Galactic Plane. The fitted models are based on the rotating star models from the PARSEC v2.0 suite. The method produces the best-fit distribution of initial rotational velocities, together with the star formation history of each vertical slice. Despite the many approximations involved and the limitations of the present vbroad data, our models indicate that the field population is largely dominated by slowly-rotating stars, with initial rotational velocities smaller than 0.3 times their break-up velocities. This finding, together with results from the recent literature, suggests that rapidly-rotating stars are less frequent in the general field of the Galaxy than in its star clusters. If this result is confirmed, it should prompt a re-discussion of present methods to calibrate the stellar models, which have so far indistinctly compared the same models to field stars and star clusters.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-07T10:10:09Z",
+      "arxiv:comment": "19 pages, resubmitted to MNRAS after adressing the referees' comments",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Leo Girardi"
+        },
+        {
+          "name": "Alessandro Mazzi"
+        },
+        {
+          "name": "Guglielmo Costa"
+        },
+        {
+          "name": "Alessandro Bressan"
+        },
+        {
+          "name": "Yang Chen"
+        },
+        {
+          "name": "Chi Thanh Nguyen"
+        },
+        {
+          "name": "Giada Pastorelli"
+        },
+        {
+          "name": "Michele Trabucchi"
+        },
+        {
+          "name": "Guglielmo Volpato"
+        },
+        {
+          "name": "Simone Zaggia"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.08338v1",
+      "title": "Searching for the origin of the runaway star HD 254577 in the supernova remnant IC 443",
+      "updated": "2026-12-04T21:43:49Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.08338v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.08338v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Runaway stars originate through dynamical ejection from a dense cluster (Dynamical Ejection Scenario, DES) or binary disruption by a Supernova (Binary Supernova Scenario, BSS). HD 254577 is a massive runaway star (B0.5II) on the eastern rim of IC 443, proposed as the pre-supernova (SN) binary companion to the progenitor of the remnant and the neutron star (NS) CXOU J061705.3+222127.\n  We systematically test both scenarios for HD 254577 to identify its ejection mechanism, constrain the explosion site of IC 443, and derive independent estimates of the progenitor and runaway star masses.\n  We performed Monte Carlo traceback simulations of HD 254577 against 60 Gaia-based open cluster candidates. We derived ages for kinematically plausible candidates via isochrone fitting on color-magnitude diagrams (CMDs) and spectroscopy of their members. We also performed separate tracebacks for the HD 254577--NS pair and for the NS relative to the geometric center of IC 443. We determined the age of the stellar group at the inferred explosion site through isochrone fitting on CMDs, and we derived a current mass estimate for HD 254577 from multi-band photometry.\n  Only the stellar open cluster OC 0310 is found to be eligible for a close encounter, yet its age of $\\sim$16 Myr and its short flight-time rule out a DES origin. The HD 254577--NS pair is consistent with BSS and flight-times of 10--30 kyr match the age of IC 443, while the NS does not trace back to the geometric center. The stellar group at the explosion site has an age of 10--16 Myr, suggesting a zero-age main-sequence progenitor mass of 13.6--19.3 $M_{\\odot}$. The current mass of HD 254577 is found to be 6.0--14.4 $M_{\\odot}$.\n  A DES origin for HD 254577 appears unlikely. The BSS tracebacks, the off-centered NS trajectory, and the stellar group age together strongly support a BSS origin in IC 443.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.HE",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-04T21:43:49Z",
+      "arxiv:comment": "17 pages, 7 figures, 8 tables. Submitted to Astronomy & Astrophysics",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Sai Nathin Aruna Ravi"
+        },
+        {
+          "name": "Baha Dinçel"
+        },
+        {
+          "name": "Ralph Neuhäuser"
+        },
+        {
+          "name": "Markus Mugrauer"
+        },
+        {
+          "name": "Sinan K. Yerli"
+        },
+        {
+          "name": "Aşkın Ankay"
+        },
+        {
+          "name": "Kai-Uwe Michel"
+        },
+        {
+          "name": "Günay Paylı"
+        },
+        {
+          "name": "Mariya Jory"
+        },
+        {
+          "name": "Sirja Dorn"
+        }
+      ],
+      "score": 3.2
+    },
     {
       "id": "http://arxiv.org/abs/2612.07296v1",
       "title": "Revisiting the nature of two giants with undepleted lithium abundances in the open cluster Trumpler 20",
@@ -84,7 +222,7 @@
           "name": "S. Randich"
         }
       ],
-      "score": 4.5
+      "score": 4.0
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -127,7 +265,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 5.5
+      "score": 5.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1514,7 +1652,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 33.5
+      "score": 33.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -1578,7 +1716,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 5.5
+      "score": 5.0
     },
     {
       "id": "http://arxiv.org/abs/2611.40599v1",
@@ -1627,7 +1765,7 @@
           "name": "Rainer Spurzem"
         }
       ],
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
@@ -1700,7 +1838,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 7.9
+      "score": 7.4
     },
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -1761,7 +1899,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -1813,7 +1951,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 23.5
+      "score": 23.0
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
@@ -1873,7 +2011,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     }
   ]
 }
