@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T23:17:51.591928",
+  "fetched_at": "2026-12-09T10:24:52.041076",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.10755v1",
@@ -66,7 +66,7 @@
           "name": "Simone Zaggia"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.08338v1",
@@ -1716,7 +1716,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 5.0
+      "score": 4.5
     },
     {
       "id": "http://arxiv.org/abs/2611.40599v1",
@@ -1765,7 +1765,7 @@
           "name": "Rainer Spurzem"
         }
       ],
-      "score": 2.0
+      "score": 1.5
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
@@ -1838,7 +1838,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 7.4
+      "score": 6.9
     },
     {
       "id": "http://arxiv.org/abs/2611.29413v1",
@@ -1951,7 +1951,7 @@
           "name": "Kun Wang"
         }
       ],
-      "score": 23.0
+      "score": 22.5
     },
     {
       "id": "http://arxiv.org/abs/2611.27680v1",
