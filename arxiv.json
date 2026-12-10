@@ -1,6 +1,121 @@
 {
-  "fetched_at": "2026-12-09T10:24:52.041076",
+  "fetched_at": "2026-12-10T02:38:42.203788",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.13833v1",
+      "title": "Dusty and Over-Pressured: High Radiation Pressures in Young, Massive Star Clusters in NGC 3256",
+      "updated": "2026-12-08T19:00:11Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.13833v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.13833v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Stellar feedback (e.g., radiation, stellar winds, photo-ionization, supernovae) sets star formation efficiencies, drives cloud dispersal, shapes cluster evolution, and is highly dependent on the local environment. We present the first cluster-scale measurements of all major modes of pre-supernova stellar feedback in $\\sim$1300 young, massive star clusters in NGC 3256, the closest merging luminous infrared galaxy (LIRG). Using a combination of VLT/MUSE, HST, JWST/NIRCam, JWST/MIRI, and ALMA data, we measure the strength of stellar feedback (ultraviolet, infrared, ionizing radiation pressures, ionized gas pressure, stellar wind pressure) across NGC 3256, and compare to feedback measurements in normal star forming galaxies from the PHANGS sample. While ionized gas pressure is the dominant feedback mechanism in normal galaxies, radiation pressure dominates over ionized gas pressure in NGC 3256 (accounting for $\\gtrsim50\\%$ of the total pre-supernova feedback budget). Despite $\\sim100\\times$ higher local interstellar medium (ISM) pressures in NGC 3256 compared to PHANGS, most star clusters in NGC 3256 still appear over-pressured by about a factor of three relative to the confining ISM pressures, suggesting that pre-supernova feedback is critical for driving HII region expansion even in dense starburst environments. Only clusters in the densest regions (within $\\sim1$ kpc of either nucleus and along the overlap region, $Σ_{\\rm Mol}\\gtrsim500\\,M_\\odot\\rm\\,pc^{-2}$) appear confined by the dense ISM.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-08T19:00:11Z",
+      "arxiv:comment": "13 pages, 4 figures, 1 table, accepted for publication in ApJL",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Debosmita Pathak"
+        },
+        {
+          "name": "Lee Armus"
+        },
+        {
+          "name": "Sean T. Linden"
+        },
+        {
+          "name": "Adam K. Leroy"
+        },
+        {
+          "name": "Laura Lenkić"
+        },
+        {
+          "name": "Thomas Lai"
+        },
+        {
+          "name": "Vivian U"
+        },
+        {
+          "name": "Ashley. T. Barnes"
+        },
+        {
+          "name": "Kirsten L. Larson"
+        },
+        {
+          "name": "Karin M. Sandstrom"
+        },
+        {
+          "name": "Yiqing Song"
+        },
+        {
+          "name": "Todd A. Thompson"
+        },
+        {
+          "name": "L. Barcos-Muñoz"
+        },
+        {
+          "name": "Thomas Bohn"
+        },
+        {
+          "name": "V. Charmandaris"
+        },
+        {
+          "name": "Tanio Díaz-Santos"
+        },
+        {
+          "name": "Aaron S. Evans"
+        },
+        {
+          "name": "Kara N. Green"
+        },
+        {
+          "name": "Hanae Inami"
+        },
+        {
+          "name": "Makoto A. Johnstone"
+        },
+        {
+          "name": "Cristina Maria Lofaro"
+        },
+        {
+          "name": "Laura A. Lopez"
+        },
+        {
+          "name": "Jaya Nagarajan-Swenson"
+        },
+        {
+          "name": "Claudio Ricci"
+        },
+        {
+          "name": "María Sánchez-García"
+        },
+        {
+          "name": "Jiayi Sun"
+        },
+        {
+          "name": "N. Torres-Albá"
+        },
+        {
+          "name": "Paul P. van der Werf"
+        }
+      ],
+      "score": 4.5
+    },
     {
       "id": "http://arxiv.org/abs/2612.10755v1",
       "title": "Dissecting the Gaia HR diagram III. The distribution of initial stellar rotational velocities in the Solar Neighbourhood",
@@ -137,7 +252,7 @@
           "name": "Sirja Dorn"
         }
       ],
-      "score": 3.2
+      "score": 2.7
     },
     {
       "id": "http://arxiv.org/abs/2612.07296v1",
@@ -222,7 +337,7 @@
           "name": "S. Randich"
         }
       ],
-      "score": 4.0
+      "score": 3.5
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -265,7 +380,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 5.0
+      "score": 4.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1652,7 +1767,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 33.0
+      "score": 32.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -1899,7 +2014,7 @@
           "name": "A. Ahmed"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2611.29181v1",
@@ -2011,7 +2126,7 @@
           "name": "Hugues Sana"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     }
   ]
 }
