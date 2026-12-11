@@ -1,6 +1,122 @@
 {
-  "fetched_at": "2026-12-10T02:38:42.203788",
+  "fetched_at": "2026-12-11T05:32:17.905512",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.17300v1",
+      "title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
+      "updated": "2026-12-10T18:53:21Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.17300v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.17300v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Faint concentrations of stars in imaging surveys can be Milky Way satellites, chance alignments, or unrelated stellar populations. We use Gaia DR4 astrometry to test 160 satellite candidates from a search of DESI Legacy Imaging Surveys DR11. Around each candidate we count Gaia sources whose parallaxes and proper motions are compatible with its distance, and find the largest group sharing a proper motion. A candidate passes if, for each count, at most two of 300 nearby apertures match or exceed its count. Of 96 known satellites and star clusters recovered by the search, 59 pass; 11 of 2,303 held-out imaging peaks outside the masks around known systems pass (0.48%). Eight candidates pass, where the control samples predict fewer than one. Three Gaia detections trace other populations: a group of background quasars, sources likely associated with NGC 1395, and a young Magellanic Bridge association. Two are recent discoveries: Virgo IV, found by our search and spectroscopically confirmed in a companion Letter, and Draco III, independently reported by UNIONS. Three are new: a dwarf-galaxy candidate at 81 kpc (M_V = -3.1, r_h = 54 pc) whose co-moving group includes three blue horizontal-branch candidates, a marginal dwarf-galaxy candidate at 68 kpc (M_V = -2.3, r_h = 27 pc), and a faint star cluster candidate at 10-14 kpc (M_V = +0.9, r_h = 2.3 pc). Five of the eight also pass in Gaia DR3, and both new dwarf-galaxy candidates pass only in DR4. For most candidates that fail, imaging predicts too few members brighter than G = 21 to stand out above the local field.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-10T18:53:21Z",
+      "arxiv:comment": "16 pages, 3 figures, 2 tables; data tables in the ancillary files",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": {
+        "name": "Risa H. Wechsler",
+        "arxiv:affiliation": "KIPAC, Stanford & SLAC"
+      },
+      "score": 3.8
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.17017v1",
+      "title": "Star cluster initial mass functions and mass fractions above $z\\approx 1$",
+      "updated": "2026-12-10T16:13:00Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.17017v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.17017v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Motivated by a growing set of candidate star cluster masses at high-z from observations, we investigate the interpretability of the low-mass slope and upper truncation mass of the Schechter-type initial star cluster mass function, as well as the mass- and redshift dependence of the star cluster mass fraction. For the analysis, we employ a custom version of the semi-analytic galaxy formation model L-Galaxies, which tracks the formation and evolution of massive star clusters in a cosmological volume. Star clusters initially form with a Schechter-like initial mass function with a fiducial low-mass slope $α_ξ = -2$ and an upper truncation $m_{t}$ that depends on the physical state of the local interstellar medium. Markov Chain Monte Carlo fits to young cluster populations in disc-dominated galaxies recover $α_ξ$ with a scatter of $\\sim 0.3$ at all redshifts. The characteristics of the interstellar medium vary both within and between galaxies, causing $m_{t}$ to vary by up to $\\mathcal{O}(10^5)$, which cluster fits cannot recover. Both fit parameters are highly degenerate; stacking cluster masses from galaxies of the same stellar mass may improve the accuracy of $α_ξ$ but constraints on $m_{t}$ remain uninformative. Similar to previous numerical work, the star cluster mass fraction as a function of halo mass has a redshift-independent peak around while the peak location shifts as a function of stellar mass due to an evolving galaxy stellar-to-halo mass function. With respect to stellar mass, the star cluster mass fraction agrees with observations at $z \\lesssim 2$ and significantly underpredicts them at higher redshifts.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-10T16:13:00Z",
+      "arxiv:comment": "Submitted to A&A. The abstract has been abridged to meet arXiv requirements",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Nils Hoyer"
+        },
+        {
+          "name": "Chervin F. P. Laporte"
+        }
+      ],
+      "score": 14.2
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.16527v1",
+      "title": "Anisotropic escape of ultraviolet radiation from young star clusters in the local Universe",
+      "updated": "2026-12-10T10:50:26Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.16527v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.16527v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "The fraction of Lyman continuum and far-ultraviolet photons that escape cluster-forming regions is poorly constrained. Even in the local Universe, observations find escape fractions ranging from 0% to 100%, with large survey-to-survey and cluster-to-cluster variations. Using Torch cluster formation simulations that couple magnetohydrodynamics to stellar dynamics, star formation, stellar evolution, and stellar feedback, we investigate the far-ultraviolet and Lyman continuum escape fractions of clusters with properties typical of the local Universe. We develop a ray-tracing scheme that follows the contributions of each massive star to the cluster's escape fraction. We calculate the escape fraction for each line of sight and the sky-averaged escape fraction. We find that the escape fraction increases while the clusters are star-forming. Radiation first escapes through localised channels while most of the sky is opaque. At late times, this trend is inverted, leaving a few opaque regions while the sky-averaged escape fraction is high. We measure the anisotropy of the escaping radiation with several independent methods, based on the variation between lines of sight, the power spectrum of the escape fraction map, and the genus statistic comparing the number of optically-thick and optically-thin regions. We find that accounting for protostellar jet feedback increases the small-scale anisotropy of the radiation escape. When the radiative feedback budget is dominated by one source, the anisotropy is dominated by a dipole component. Differences in stochastic massive star formation and the location of individual massive stars within a cluster can result in a large cluster-to-cluster scatter in escape fractions.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-10T10:50:26Z",
+      "arxiv:comment": "20 pages, 19 figures, submitted to MNRAS",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Claude Cournoyer-Cloutier"
+        },
+        {
+          "name": "Sabrina M. Appel"
+        },
+        {
+          "name": "Donglin Wu"
+        },
+        {
+          "name": "Seok-Jun Chang"
+        },
+        {
+          "name": "Silvia Almada Monter"
+        }
+      ],
+      "score": 3.0
+    },
     {
       "id": "http://arxiv.org/abs/2612.13833v1",
       "title": "Dusty and Over-Pressured: High Radiation Pressures in Young, Massive Star Clusters in NGC 3256",
@@ -114,7 +230,7 @@
           "name": "Paul P. van der Werf"
         }
       ],
-      "score": 4.5
+      "score": 4.0
     },
     {
       "id": "http://arxiv.org/abs/2612.10755v1",
@@ -181,7 +297,7 @@
           "name": "Simone Zaggia"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2612.08338v1",
@@ -252,20 +368,20 @@
           "name": "Sirja Dorn"
         }
       ],
-      "score": 2.7
+      "score": 2.2
     },
     {
-      "id": "http://arxiv.org/abs/2612.07296v1",
+      "id": "http://arxiv.org/abs/2612.07296v2",
       "title": "Revisiting the nature of two giants with undepleted lithium abundances in the open cluster Trumpler 20",
-      "updated": "2026-12-04T11:11:32Z",
+      "updated": "2026-12-09T08:38:36Z",
       "link": [
         {
-          "@href": "https://arxiv.org/abs/2612.07296v1",
+          "@href": "https://arxiv.org/abs/2612.07296v2",
           "@rel": "alternate",
           "@type": "text/html"
         },
         {
-          "@href": "https://arxiv.org/pdf/2612.07296v1",
+          "@href": "https://arxiv.org/pdf/2612.07296v2",
           "@rel": "related",
           "@type": "application/pdf",
           "@title": "pdf"
@@ -337,7 +453,7 @@
           "name": "S. Randich"
         }
       ],
-      "score": 3.5
+      "score": 3.0
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -380,7 +496,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 4.5
+      "score": 4.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1767,7 +1883,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 32.5
+      "score": 32.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -1831,7 +1947,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 4.5
+      "score": 4.0
     },
     {
       "id": "http://arxiv.org/abs/2611.40599v1",
@@ -1880,7 +1996,7 @@
           "name": "Rainer Spurzem"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
@@ -1953,180 +2069,7 @@
           "name": "Chengyuan Li"
         }
       ],
-      "score": 6.9
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.29413v1",
-      "title": "Integrated Study of NGC 1662, NGC 1778, NGC 2422, and NGC 2437 Open Clusters: from Stellar Parameters to Orbital Trajectories Utilizing Gaia DR3 Archive",
-      "updated": "2026-11-22T11:33:58Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.29413v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.29413v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "We present a comprehensive photometric, astrometric, and dynamical study of four Galactic open clusters, NGC 1662, NGC 1778, NGC 2422, and NGC 2437, using Gaia DR3 data. Probable cluster members were identified through astrometric and photometric criteria. Radial density profiles were modelled with a King-type surface-density distribution to derive structural parameters. Mean parallaxes and proper motions yielded astrometric distances of 410 +/- 12 pc (NGC 1662), 1761 +/- 335 pc (NGC 1778), 477 +/- 18 pc (NGC 2422), and 1681 +/- 172 pc (NGC 2437). Fundamental astrophysical parameters were estimated through Bayesian isochrone fitting using PARSEC evolutionary models within an MCMC framework. The resulting ages (log(t/yr)) are 8.91 (-0.33/+0.24), 8.20 (-0.11/+0.18), 7.80 (-0.11/+0.06), and 8.56 (-0.34/+0.27), respectively. Luminosity functions were transformed into present-day mass functions using an isochrone-based mass-luminosity relation. The derived mass-function slopes are broadly consistent, within uncertainties, with the classical Salpeter form. Mean systemic radial velocities from Gaia DR3 and complementary spectroscopic surveys enabled the determination of Galactic space velocities (U, V, W) in the Local Standard of Rest frame. Backward orbital integrations over 3 Gyr were performed using galpy with the MWPotential2014 Galactic potential. The resulting orbits are nearly circular (e <= 0.106), with limited vertical excursions (Z_max < 0.3 kpc), consistent with thin-disc kinematics. Inferred birth radii suggest possible outward radial displacement for NGC 2422, NGC 2437, and NGC 1778, and inward displacement for NGC 1662. Overall, all four clusters appear to have evolved within relatively stable Galactic disc orbits.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-22T11:33:58Z",
-      "arxiv:comment": "25 pages, 16 figures, 7 tables. Accepted for publication in Advances in Space Research",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "R. Canbay"
-        },
-        {
-          "name": "W. H. Elsanhoury"
-        },
-        {
-          "name": "D. C. Çınar"
-        },
-        {
-          "name": "S. Taşdemir"
-        },
-        {
-          "name": "A. Haroon"
-        },
-        {
-          "name": "M. S. Alenazi"
-        },
-        {
-          "name": "M. I. Elashiry"
-        },
-        {
-          "name": "A. Ahmed"
-        }
-      ],
-      "score": 0.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.29181v1",
-      "title": "Identifying Distant and Highly Reddened Star Clusters: 486 Open Clusters and Candidates in the Dusty Galactic Disk",
-      "updated": "2026-11-22T03:20:01Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.29181v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.29181v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "The Gaia mission has transformed the census of Galactic star clusters. Most discoveries were based on Gaia DR2 and EDR3, and the rate of new large cluster catalogues has declined since 2023. The distant and dusty part of the disk is still poorly sampled because optical data are strongly affected by extinction. We search for star clusters in the Galactic disk using Gaia DR3 astrometry and photometry, together with 2MASS near-infrared photometry. We scan trial cluster centers in Galactic position, proper motion, and parallax space, assign a Bayesian membership probability to each star, construct a relative density map, and use DBSCAN solely to separate neighboring peaks. We identify 486 clusters and candidates with astrometric quality comparable to that of previously reported clusters. Of these, 450 have no literature counterpart, while 36 are known clusters that were not recovered in earlier Gaia cluster searches. The median distance is 6.9 kpc, and 39% of the objects lie beyond 8 kpc. The median extinction is Av = 5.10 mag, and 16% of the objects have Av > 8mag. The new objects fill a sparsely sampled region of the distance--extinction plane. Their distribution reveals the north--south displacement of the Galactic warp, and high-latitude objects are on average farther, older, and less extincted. Gaia DR3 still offers room for distant, dust-obscured clusters, and this sample provides a baseline for Gaia DR4. All cluster parameters, member star information, spatial distribution maps, and color-magnitude diagrams can be downloaded from https://zenodo.org/records/24431850.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-22T03:20:01Z",
-      "arxiv:comment": "The 486 new cluster data can be downloaded from https://zenodo.org/records/24431850",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Zhihong He"
-        },
-        {
-          "name": "Xiaoping Wang"
-        },
-        {
-          "name": "Qian Cui"
-        },
-        {
-          "name": "Yangping Luo"
-        },
-        {
-          "name": "Kun Wang"
-        }
-      ],
-      "score": 22.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.27680v1",
-      "title": "Characterisation of B-type stars in four young Galactic open clusters. II. Photometric variability with TESS and identification of pulsating stars",
-      "updated": "2026-11-20T14:52:05Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.27680v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.27680v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Pulsations and binarity are important properties of massive stars and influence their structure and evolution. Young open clusters are ideal laboratories to study massive stars, since they are mostly coeval and chemically homogeneous. We analyse 82 B-type stars in the Galactic open clusters $h$ and $χ$ Persei, NGC 457, NGC 581, and NGC 1960, which have ages between 15 and 30 Myr. We extract light curves using both simple aperture photometry and a point-spread-function-based method that minimises contamination from crowded fields in full-frame images from the Transiting Exoplanet Survey Satellite (TESS) mission. We successfully extract light curves for 63 stars. The majority have photometric variability caused by pulsations, showing how pulsations are a common property of young B-type stars in clusters. We classify stars into different pulsator types based on their spectral type and frequency spectrum. The most common pulsator class are beta Cephei stars, with 29 stars in total, and we discover pulsation modes in almost all stars with a spectral type of B2 or earlier. All Be stars show pulsations, which supports the consensus of the ubiquity of pulsations in these stars. Finally, we confirm that the majority of early B-type stars are in binary systems, except for two pulsating Be stars and a star with rotational modulation. This indicates that pulsations do not significantly bias the spectroscopic detection of short-period binaries, except for Be stars where the spectroscopic radial velocity variability threshold should be higher than the typical value of 20 km s$^{-1}$.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-20T14:52:05Z",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "Federica Nardini"
-        },
-        {
-          "name": "Dominic M. Bowman"
-        },
-        {
-          "name": "Julia Bodensteiner"
-        },
-        {
-          "name": "Pieterjan Van Daele"
-        },
-        {
-          "name": "Laura J. A. Scott"
-        },
-        {
-          "name": "Keegan Thomson-Paressant"
-        },
-        {
-          "name": "Jan Henneco"
-        },
-        {
-          "name": "Hugues Sana"
-        }
-      ],
-      "score": 0.5
+      "score": 5.9
     }
   ]
 }
