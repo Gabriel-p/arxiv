@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T05:32:33.915509",
+  "fetched_at": "2026-12-13T04:03:54.994607",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.17300v1",
@@ -32,7 +32,7 @@
         "name": "Risa H. Wechsler",
         "arxiv:affiliation": "KIPAC, Stanford & SLAC"
       },
-      "score": 3.3
+      "score": 2.8
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -69,7 +69,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 13.7
+      "score": 13.2
     },
     {
       "id": "http://arxiv.org/abs/2612.16527v1",
@@ -115,7 +115,7 @@
           "name": "Silvia Almada Monter"
         }
       ],
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2612.13833v1",
@@ -230,7 +230,7 @@
           "name": "Paul P. van der Werf"
         }
       ],
-      "score": 3.5
+      "score": 3.0
     },
     {
       "id": "http://arxiv.org/abs/2612.08338v1",
@@ -301,7 +301,7 @@
           "name": "Sirja Dorn"
         }
       ],
-      "score": 1.7
+      "score": 1.2
     },
     {
       "id": "http://arxiv.org/abs/2612.07296v2",
@@ -386,7 +386,7 @@
           "name": "S. Randich"
         }
       ],
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -429,7 +429,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 3.5
+      "score": 3.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1816,7 +1816,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 31.5
+      "score": 31.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -1880,56 +1880,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 3.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.40599v1",
-      "title": "Evolution of star clusters: Combined effects of initial substructures, primordial binary systems, and initial bulk rotation",
-      "updated": "2026-11-30T07:22:35Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.40599v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.40599v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Star clusters form with bulk rotation, primordial binary stars, and internal substructure that typically dissolves on a short dynamical timescale. We investigate how these three initial properties interact as clusters evolve and which have the greatest influence on observed cluster properties. We present a Fokker-Planck method for generating rotating, substructured initial conditions and use NBODY6++GPU to simulate clusters with varying degrees of rotation and substructure and different primordial binary fractions. We compare the results qualitatively with observations from the open cluster database of Pang et al. (2022, 2023). Stronger rotation slows the merging of substructures, delays mass segregation, and favors disk- or bar-like shapes in the inner regions of clusters. Rotation and substructure jointly shape early mass loss. In rotating clusters, fewer stars escape early when initial substructure is more pronounced. The primordial binary fraction has little effect on substructure survival, but a higher fraction accelerates mass segregation in clusters with weak initial substructure and contributes to greater late-time mass loss in rapidly rotating clusters. Clusters with both strong initial rotation and pronounced substructure retain long-lived subclusters, indicating that this combination favors the persistence of hierarchical structure.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-11-30T07:22:35Z",
-      "arxiv:comment": "14 pages, 2 Figures, 1 Table, Accepted for pubblication in A&A on 25/11/2026",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Vahid Amiri"
-        },
-        {
-          "name": "Francesco Flammini Dotti"
-        },
-        {
-          "name": "Peter Berczik"
-        },
-        {
-          "name": "Xiaoying Pang"
-        },
-        {
-          "name": "Manuel Arca Sedda"
-        },
-        {
-          "name": "Rainer Spurzem"
-        }
-      ],
-      "score": 0.5
+      "score": 3.0
     },
     {
       "id": "http://arxiv.org/abs/2611.35565v1",
