@@ -1,6 +1,153 @@
 {
-  "fetched_at": "2026-12-14T03:30:07.749637",
+  "fetched_at": "2026-12-15T09:45:32.712505",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.22163v1",
+      "title": "Clustered Supernovae in a Two-Phase Interstellar Medium",
+      "updated": "2026-12-14T12:51:58Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.22163v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.22163v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Supernovae often explode in spatially and temporally clustered environments, producing superbubbles that evolve differently from isolated remnants. Using the GPU-accelerated Eulerian hydrodynamics code GAMER-2, we perform three-dimensional hydrodynamic simulations of superbubbles in a two-phase interstellar medium, focusing on the effects of the explosion interval and spatial distribution of explosion sites. Based on shell-formation scales from our single-supernova simulations, we derive piecewise fits for superbubble radial momentum and radius. The late-time evolution is well described by a momentum-driven model. We characterize its momentum growth using a dimensionless coefficient $A_{c}$, defined by $p_{bubble}/p_{sf}=A_{c}(t/t_{sf})$, where $p_{sf}$ is the radial momentum at shell formation and $t_{sf}$ is the shell-formation time. We find $A_{c}\\proptoΔt_{SN}^{0.14}$, indicating a weak increase with the absolute interval between supernovae, but no clear correlation with the tested measures of energy-injection continuity. Shorter intervals produce a more fragmented shell--bubble interface and stronger interface cooling, reducing the momentum contributed by each supernova. For explosion sites randomized within a radius $R_{rand}$, the superbubble radial momentum approximately converges to the colocated-injection result once $R_{bubble}\\gtrsim10R_{rand}$. This yields a convergence criterion relating the spatial extent of a stellar association to its number of supernovae and ambient density: $N_{SN}>1.9\\times10^{-6}(R_{rand}/1\\,{\\rm pc})^5n_0^{1.25}$. We also test the effect of thermal conduction on superbubble evolution. These tests show that efficient mixing reduces the sensitivity of superbubble dynamics to explicit conduction in a two-phase medium, whereas conduction substantially affects the final radial momentum in a single-phase medium.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.HE",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-14T12:51:58Z",
+      "arxiv:comment": "25 pages, 14 figures",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Mutian Zhang"
+        },
+        {
+          "name": "Yuri Oku"
+        },
+        {
+          "name": "Kentaro Nagamine"
+        }
+      ],
+      "score": 0.8
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.19454v1",
+      "title": "Photometric Survey of Variable Stars in the Open Clusters NGC 2506 and NGC 6709",
+      "updated": "2026-12-11T22:28:00Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.19454v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.19454v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "We present a long-term photometric and astrometric study of the open clusters NGC 2506 and NGC 6709 to identify variable stars in the cluster fields. Time-series CCD photometric data in the R band were analyzed to construct differential light curves for 2102 stars in NGC 2506 and 4441 stars in NGC 6709. NGC 2506 was monitored on 30 nights over a baseline of approximately 1028 days, while NGC 6709 was monitored on 12 nights over 584 days. Cluster membership was determined from Gaia DR3 astrometry using a parametric mixture model. Periodic variability was detected using Lomb-Scargle periodograms, yielding 64 variable stars in the field of NGC 2506 and 78 in the field of NGC 6709. Periods are reported for the first time for 40 variables in NGC 2506 and 69 variables in NGC 6709. The recovered periods span approximately 0.06 to 11.1 days for NGC 2506 and 0.07 to 11.6 days for NGC 6709. Among the 64 variables in NGC 2506, 48 are classified as cluster members, while 8 are cluster members among the 78 variables in NGC 6709. A single random-forest classifier trained on external survey labels, using nine features and predicting nine variability classes, provides physical types to these variable stars. We further assess the classification using spectroscopically determined effective temperatures and locations on the H-R diagram, finding that the majority of the assigned variability types through the random-forest classifier are consistent with the expected temperature ranges and instability regions.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-11T22:28:00Z",
+      "arxiv:comment": "28 pages, 9 tables, 6 figures, accepted for publication in AJ",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Yogesh C. Joshi"
+        },
+        {
+          "name": "Rittik Ram Bhattacharjee"
+        },
+        {
+          "name": "Jayanand Maurya"
+        },
+        {
+          "name": "Prasanta K. Nayak"
+        },
+        {
+          "name": "Aaditri Saraswat"
+        },
+        {
+          "name": "Yu Zhang"
+        }
+      ],
+      "score": 9.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.18904v1",
+      "title": "SCARF: Simulating clustered star formation in the early galaxies",
+      "updated": "2026-12-11T17:42:20Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.18904v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.18904v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "James Webb Space Telescope (JWST) observations of lensed galaxies at $z\\gtrsim5$ have revealed compact, star cluster-like systems that host majority of the total star formation. Understanding their origin requires simulations that connect cluster growth to the quickly evolving galactic environment. In this work, we present the Simulating Clustered stAR Formation (SCARF) project, a suite of cosmological zoom-in hydrodynamical simulations with a detailed sub-grid model for star cluster formation. The ten simulated galaxies reach stellar masses of $10^{9-10}\\,M_\\odot$ by $z=5$, typical of JWST galaxies at this epoch, covering morphologies from thin disks to giant clumps. Their star formation rates (SFRs) measured on a timescale of 100-Myr reproduce the nearly linear star-forming main sequence. However, the SFR measured over 10-Myr is highly bursty: the scatter rises from about 0.2 dex at $M_\\star=10^{10}\\,M_\\odot$ to about 1 dex at $M_\\star=10^8\\,M_\\odot$. This burstiness reflects the rapid formation of massive clusters (age spread $\\lesssim1$ Myr) and their strong feedback on the host galaxy interstellar medium. The resulting initial cluster mass function has a slope of $-2.13\\pm0.07$, similar to young clusters in the local Universe and the high-$z$ massive clusters. We find that the cluster formation efficiency rises with the SFR surface density and saturates at around $50\\%$, matching observations of both nearby and high-$z$ galaxies. These results suggest that the cluster-dominated star formation seen by JWST is a natural outcome of gas-rich environments in the early galaxies, not an exotic mode.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-11T17:42:20Z",
+      "arxiv:comment": "21 pages, 14 figures, 2 table, submitted to AAS journals. Comments welcome",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Yingtian Chen"
+        },
+        {
+          "name": "Oleg Y. Gnedin"
+        },
+        {
+          "name": "Hui Li"
+        },
+        {
+          "name": "Vadim A. Semenov"
+        },
+        {
+          "name": "Mark Gieles"
+        }
+      ],
+      "score": 2.3
+    },
     {
       "id": "http://arxiv.org/abs/2612.17300v1",
       "title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
@@ -32,7 +179,7 @@
         "name": "Risa H. Wechsler",
         "arxiv:affiliation": "KIPAC, Stanford & SLAC"
       },
-      "score": 2.3
+      "score": 1.8
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -69,7 +216,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 12.7
+      "score": 12.2
     },
     {
       "id": "http://arxiv.org/abs/2612.16527v1",
@@ -115,7 +262,7 @@
           "name": "Silvia Almada Monter"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.13833v1",
@@ -230,7 +377,7 @@
           "name": "Paul P. van der Werf"
         }
       ],
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2612.08338v1",
@@ -301,7 +448,7 @@
           "name": "Sirja Dorn"
         }
       ],
-      "score": 0.7
+      "score": 0.2
     },
     {
       "id": "http://arxiv.org/abs/2612.07296v2",
@@ -386,7 +533,7 @@
           "name": "S. Randich"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -429,7 +576,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1816,7 +1963,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 30.5
+      "score": 30.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -1880,80 +2027,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 2.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.35565v1",
-      "title": "First Discovery of a Hot Subdwarf B Variable Star in a Young Open Cluster",
-      "updated": "2026-11-26T05:20:34Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2611.35565v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2611.35565v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Hot subdwarf B (sdB) stars are core helium-burning objects on the extreme horizontal branch, yet their formation histories remain uncertain because field sdBs generally lack reliable ages. Cluster membership provides an independent age constraint, but observational constraints on sdB formation in young clusters remain limited. Here we report the first spectroscopically confirmed sdB star in a young open cluster (OC): G302 in NGC~2437. A systematic search of OCs using Gaia DR3 astrometry identifies G302 as a high-confidence member, supported by its consistent radial velocity (RV). Isochrone fitting yields a cluster age of $\\sim380$~Myr. Zwicky Transient Facility (ZTF) photometry reveals large-amplitude pulsations with a dominant period of $6.263$~min, while spectroscopy yields $T_{\\rm eff}=28\\,317\\pm708$~K and $\\log g=5.33\\pm0.10$. Using the cluster age as a constraint, we fit Modules for Experiments in Stellar Astrophysics (\\texttt{MESA}) models to the atmospheric parameters and estimate the progenitor mass of an sdB descended from an intermediate-mass star. In models where the envelope is stripped during the Hertzsprung gap, a $2.8$--$3.1\\,M_\\odot$ progenitor (best fit $2.9\\,M_\\odot$) ignites helium non-degenerately and evolves into a $0.41$--$0.45\\,M_\\odot$ sdB consistent with the observed parameters. The young cluster age, together with published binary population synthesis predictions, suggests that G302 most likely formed through the first stable Roche-lobe overflow (RLOF) channel. G302 provides an age-calibrated benchmark for testing sdB formation from intermediate-mass progenitors.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-11-26T05:20:34Z",
-      "arxiv:comment": "Accepted for publication in ApJL",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "Huahui Yan"
-        },
-        {
-          "name": "Ruijie He"
-        },
-        {
-          "name": "David R. Miller"
-        },
-        {
-          "name": "Shunyi Lan"
-        },
-        {
-          "name": "Xiaodian Chen"
-        },
-        {
-          "name": "Yang Huang"
-        },
-        {
-          "name": "Jingkun Zhao"
-        },
-        {
-          "name": "Peter Nemeth"
-        },
-        {
-          "name": "Chuanjie Zheng"
-        },
-        {
-          "name": "Yongkang Sun"
-        },
-        {
-          "name": "Xiangcun Meng"
-        },
-        {
-          "name": "Chengyuan Li"
-        }
-      ],
-      "score": 4.9
+      "score": 1.5
     }
   ]
 }
