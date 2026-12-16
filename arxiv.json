@@ -1,6 +1,257 @@
 {
-  "fetched_at": "2026-12-15T09:45:32.712505",
+  "fetched_at": "2026-12-16T05:42:52.394299",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.25067v1",
+      "title": "Optical Emission-Line Monitoring of the CGCG 077-102 Pair: Gas Dynamics and the AGN Spectral Imprint of NED02",
+      "updated": "2026-12-15T18:36:33Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.25067v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.25067v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "CGCG 077-102 NED02 is a Seyfert 1.5 galaxy near the core of the Abell 2063 cluster, 10.5 kpc in projection from the passive galaxy NED01 and offset by 650 km s$^{-1}$ in line-of-sight velocity. We analyze an archival DESI spectrum of NED02 alongside 13 nights of MISTRAL spectroscopy from the Observatoire de Haute-Provence spanning 147 days in 2024. In the DESI spectrum, each narrow line has a core blueshifted by 35 km s$^{-1}$ relative to the stars and a second component blueshifted by 220 km s$^{-1}$. Relative to the stars, [O III] $λ$5007 has a median velocity of $-$115 km s$^{-1}$ and a width $W_{80}\\approx$ 470-490 km s$^{-1}$. Both components fall in the Seyfert region of all three BPT diagrams. Compared to the core, the blueshifted gas is more reddened ($E(B-V)=0.55\\pm0.16$ vs. $0.18\\pm0.06$), more highly ionized ($\\log U\\approx-2.7$ vs. $-3.3$) and less dense ($n_e\\approx100$ vs. 650 cm$^{-3}$). Its fiducial ionized mass outflow rate is $\\approx$2 $M_\\odot$ yr$^{-1}$ (0.06-12 $M_\\odot$ yr$^{-1}$ across plausible radii, densities and velocities). Broad H$α$ in the DESI spectrum yields a virial black-hole mass of $\\log(M_{\\rm BH}/M_\\odot)=6.86\\pm0.5$ and an Eddington ratio of $0.05^{+0.12}_{-0.04}$ (6.50 and $0.12^{+0.27}_{-0.08}$ with an older calibration). Because a night-to-night factor affects the MISTRAL line fluxes but not NED01's continuum, we normalize each line flux by [O III] $λ$5007 in the same NED02 spectrum. Broad H$α$/[O III] then scatters by 23% rms, matching narrow-line ratios that cannot vary (23-24%). We detect no broad-line variability (95% upper limit of 32% on the intrinsic rms), and our sampling cannot measure the $\\approx$7 light-day lag predicted by the radius-luminosity relation.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-15T18:36:33Z",
+      "arxiv:comment": "32 pages, 12 figures, 5 tables. Submitted to the Journal of High Energy Astrophysics",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "J. T. Harry"
+        },
+        {
+          "name": "M. P. Ulmer"
+        },
+        {
+          "name": "C. Adami"
+        }
+      ],
+      "score": 50.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.24892v1",
+      "title": "Stellar Rotation in Open Clusters: Exploring Rotational Properties in 20 Clusters with Different Ages and Metallicities",
+      "updated": "2026-12-15T17:06:12Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.24892v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.24892v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Open clusters (OCs) provide powerful benchmarks for investigating stellar rotation and its dependence on both age and chemical composition. In this study, we present a systematic analysis of the rotational properties of 20 OCs spanning a wide range of ages (~4 Myr to 2.5 Gyr) and metallicities ($-0.47 \\le \\mathrm{[Fe/H]} \\le +0.14$ dex). This analysis combines spectroscopic projected rotational velocities ($v \\sin i$; Gold Group, 834 stars) with equatorial velocities ($V_{\\mathrm{eq}}$; Silver Group, 993 stars) derived from photometric rotation periods ($P_{\\mathrm{rot}}$). Cross-validation against four benchmark clusters having both diagnostics (Blanco 1, the Hyades, the Pleiades, and Praesepe) confirms that the photometric $V_{\\mathrm{eq}}$ scale is statistically consistent with spectroscopic $v \\sin i$ measurements once geometric $\\sin i$ projection ($\\langle \\sin i \\rangle = π/4$) and observational uncertainties are accounted for. Across the sample, stellar age is the dominant parameter governing rotational evolution: the broad velocity dispersion observed in young clusters (~5-20 Myr) progressively converges onto tight, mass-dependent slow-rotator sequences by intermediate and older ages (~0.1-2.5 Gyr). Using a fixed-color regression and Monte Carlo uncertainty analysis of F/G dwarfs ($0.75 \\le (G_{\\mathrm{BP}} - G_{\\mathrm{RP}})_0 \\le 1.05$ mag), we find no dependence of the observed stellar rotational properties on metallicity within the uncertainties. Thus, within the metallicity baseline and ~0.1 dex abundance uncertainties of the current cluster sample, age-dependent magnetic braking and structural transitions across the Kraft break dominate over any detectable secondary metallicity trend.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-15T17:06:12Z",
+      "arxiv:comment": "25 pages, 9 figures, 7 tables",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Ahmet Usta"
+        },
+        {
+          "name": "Cenk Kayhan"
+        },
+        {
+          "name": "Inci Akkaya-Oralhan"
+        }
+      ],
+      "score": 15.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.24882v1",
+      "title": "XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps",
+      "updated": "2026-12-15T16:59:27Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.24882v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.24882v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "OB stars live fast and furiously, shape galaxy evolution, trace star formation, and usually experience binary interaction. We present XPOB3, a catalog of OB-type stars in the Galactic Disk, built from Gaia DR3 XP spectrophotometry, parallaxes and 3D dust maps. We derive extinction, intrinsic brightness, color and distance, with data-driven templates. We calibrate and validate $T_{\\rm eff}$ empirically with SDSS-V, LAMOST and IACOB. We also estimate mass, age, and luminosity from single-star isochrones, but we flag binary star candidates, although OB binaries are difficult to detect with XP. Relative to SDSS-V, we are 95% pure and 96% complete above 12 kK, with disagreement concentrated at the definitional 10 kK boundary. Our catalog contains 1,035,489 OB-type stars, $\\sim$16$\\times$ bigger than the largest spectroscopic sample of Galactic OB stars to date, reaches $G=17.65$ and inherits the Gaia selection function. We provide highlights for the wide range of science our catalog will enable, from massive star evolution, to disk flaring, to star formation and supernova rates, to nearby OB associations. Binary-stripped helium stars more massive than 1.6 $M_\\odot$ should be bright enough to enter the catalog, so XPOB3 is the parent sample for a future search for Galactic stripped stars. Parameters for all 6,791,798 fitted stars are publicly available (doi:10.5281/zenodo.25023736; code: https://github.com/AlexanderLaroche/XPOB3), and we will apply our method to Gaia DR4.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-15T16:59:27Z",
+      "arxiv:comment": "30 pages, 19 figures, 6 tables. Catalog: https://doi.org/10.5281/zenodo.25023736",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Alexander Laroche"
+        },
+        {
+          "name": "Joshua S. Speagle"
+        },
+        {
+          "name": "Maria R. Drout"
+        }
+      ],
+      "score": 0.8
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.24618v1",
+      "title": "Massive Star Cluster Formation Triggered by Gas Collisions in Low-Metallicity, Strong FUV Environments",
+      "updated": "2026-12-15T15:00:10Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.24618v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.24618v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Recent JWST observations have begun to reveal young massive cluster (YMC) formation sites in the early Universe, yet their formation mechanisms remain poorly understood. We use three-dimensional magnetohydrodynamic simulations to investigate how metallicity and the far-ultraviolet (FUV) radiation field affect our previously proposed YMC formation scenario triggered by fast HI gas collisions. We find that small clumps generated through thermal instability in the post-shock layer grow into larger cluster-forming clouds through gravitational accumulation. This evolutionary sequence remains largely unchanged across the parameter range explored. When radiative cooling is sufficiently efficient, the characteristic cluster mass is primarily regulated by magnetic-field amplification until the magnetic pressure becomes comparable to the upstream ram pressure, whereas metallicity and the FUV radiation field play only secondary roles. This finding is broadly consistent with the observed positive correlation between the ram pressure of colliding gas flows and cluster mass in nearby galaxies. Simple analytic arguments further suggest that high-pressure environments favorable for massive cluster formation are more readily achieved in the early Universe through cold accretion and galaxy collisions, consistent with YMCs recently identified by JWST.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-15T15:00:10Z",
+      "arxiv:comment": "23 pages, 16 figures, 2 table, Accepted for publication in ApJ",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Ryunosuke Maeda"
+        },
+        {
+          "name": "Kazuyuki Omukai"
+        },
+        {
+          "name": "Tsuyoshi Inoue"
+        },
+        {
+          "name": "Woong-Tae Kim"
+        }
+      ],
+      "score": 4.6
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.23291v1",
+      "title": "EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1",
+      "updated": "2026-12-14T20:32:34Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.23291v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.23291v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Westerlund 1 is one of the most studied supermassive star clusters in the Milky Way. Because of its location in the Galactic plane, it suffers from high and patchy extinction, which must be characterized to constrain its fundamental parameters. In this paper, the tenth of the Extended Westerlund 1 and 2 Open Clusters Survey (EWOCS) series, we present JWST/NIRCam narrowband observations of Westerlund 1 to characterize the 3D distribution of the interstellar medium along the line of sight. From the [F150W]-[F200W] color of the stellar content we derived an extinction map, and we used the [F444W]-[F466N] color to search for CO ice absorption. Applying Gaussian mixture models and the Bayesian information criterion to the [F277W]-[F444W] vs. [F150W]-[F200W] color-color diagram, we divided the sources into populations with similar $A_V$ and, from their spatial distributions, reconstructed the stratification of the interstellar medium along the line of sight. The medium appears highly inhomogeneous, with a west-to-east extinction gradient across the field. The extinction of Westerlund 1 is $A_V \\simeq 10$ mag, with members spanning $A_V \\simeq 9$-12 mag. We identify three regions with $A_V > 20$ mag that also show photometric evidence of CO ice absorption. One of them, covered by JWST/MIRI images, coincides with a dark cloud-like structure consistent with being located in the environment of the cluster. This suggests the presence of a cold molecular cloud with an estimated mass of 5-11 $M_\\odot$, for which we find photometric evidence consistent with CO ice absorption in the environment of Westerlund 1.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-14T20:32:34Z",
+      "arxiv:comment": "15 pages, 20 figures, 1 table. Accepted for publication in A&A",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "V. Cusimano"
+        },
+        {
+          "name": "M. G. Guarcello"
+        },
+        {
+          "name": "V. Almendros-Abad"
+        },
+        {
+          "name": "A. Ginsburg"
+        },
+        {
+          "name": "C. Argiroffi"
+        },
+        {
+          "name": "M. Andersen"
+        },
+        {
+          "name": "A. Bayo"
+        },
+        {
+          "name": "R. Bonito"
+        },
+        {
+          "name": "K. Mužić"
+        },
+        {
+          "name": "C. Ordenes-Huanca"
+        },
+        {
+          "name": "E. Sabbi"
+        },
+        {
+          "name": "S. Sciortino"
+        },
+        {
+          "name": "A. S. Tramuto"
+        }
+      ],
+      "score": 5.5
+    },
     {
       "id": "http://arxiv.org/abs/2612.22163v1",
       "title": "Clustered Supernovae in a Two-Phase Interstellar Medium",
@@ -45,7 +296,7 @@
           "name": "Kentaro Nagamine"
         }
       ],
-      "score": 0.8
+      "score": 0.3
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -100,7 +351,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 9.5
+      "score": 9.0
     },
     {
       "id": "http://arxiv.org/abs/2612.18904v1",
@@ -146,7 +397,7 @@
           "name": "Mark Gieles"
         }
       ],
-      "score": 2.3
+      "score": 1.8
     },
     {
       "id": "http://arxiv.org/abs/2612.17300v1",
@@ -179,7 +430,7 @@
         "name": "Risa H. Wechsler",
         "arxiv:affiliation": "KIPAC, Stanford & SLAC"
       },
-      "score": 1.8
+      "score": 1.3
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -216,7 +467,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 12.2
+      "score": 11.7
     },
     {
       "id": "http://arxiv.org/abs/2612.16527v1",
@@ -262,7 +513,7 @@
           "name": "Silvia Almada Monter"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2612.13833v1",
@@ -377,78 +628,7 @@
           "name": "Paul P. van der Werf"
         }
       ],
-      "score": 2.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.08338v1",
-      "title": "Searching for the origin of the runaway star HD 254577 in the supernova remnant IC 443",
-      "updated": "2026-12-04T21:43:49Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.08338v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.08338v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Runaway stars originate through dynamical ejection from a dense cluster (Dynamical Ejection Scenario, DES) or binary disruption by a Supernova (Binary Supernova Scenario, BSS). HD 254577 is a massive runaway star (B0.5II) on the eastern rim of IC 443, proposed as the pre-supernova (SN) binary companion to the progenitor of the remnant and the neutron star (NS) CXOU J061705.3+222127.\n  We systematically test both scenarios for HD 254577 to identify its ejection mechanism, constrain the explosion site of IC 443, and derive independent estimates of the progenitor and runaway star masses.\n  We performed Monte Carlo traceback simulations of HD 254577 against 60 Gaia-based open cluster candidates. We derived ages for kinematically plausible candidates via isochrone fitting on color-magnitude diagrams (CMDs) and spectroscopy of their members. We also performed separate tracebacks for the HD 254577--NS pair and for the NS relative to the geometric center of IC 443. We determined the age of the stellar group at the inferred explosion site through isochrone fitting on CMDs, and we derived a current mass estimate for HD 254577 from multi-band photometry.\n  Only the stellar open cluster OC 0310 is found to be eligible for a close encounter, yet its age of $\\sim$16 Myr and its short flight-time rule out a DES origin. The HD 254577--NS pair is consistent with BSS and flight-times of 10--30 kyr match the age of IC 443, while the NS does not trace back to the geometric center. The stellar group at the explosion site has an age of 10--16 Myr, suggesting a zero-age main-sequence progenitor mass of 13.6--19.3 $M_{\\odot}$. The current mass of HD 254577 is found to be 6.0--14.4 $M_{\\odot}$.\n  A DES origin for HD 254577 appears unlikely. The BSS tracebacks, the off-centered NS trajectory, and the stellar group age together strongly support a BSS origin in IC 443.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.HE",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-04T21:43:49Z",
-      "arxiv:comment": "17 pages, 7 figures, 8 tables. Submitted to Astronomy & Astrophysics",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "Sai Nathin Aruna Ravi"
-        },
-        {
-          "name": "Baha Dinçel"
-        },
-        {
-          "name": "Ralph Neuhäuser"
-        },
-        {
-          "name": "Markus Mugrauer"
-        },
-        {
-          "name": "Sinan K. Yerli"
-        },
-        {
-          "name": "Aşkın Ankay"
-        },
-        {
-          "name": "Kai-Uwe Michel"
-        },
-        {
-          "name": "Günay Paylı"
-        },
-        {
-          "name": "Mariya Jory"
-        },
-        {
-          "name": "Sirja Dorn"
-        }
-      ],
-      "score": 0.2
+      "score": 1.5
     },
     {
       "id": "http://arxiv.org/abs/2612.07296v2",
@@ -533,7 +713,7 @@
           "name": "S. Randich"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -576,7 +756,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 2.0
+      "score": 1.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1963,7 +2143,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 30.0
+      "score": 29.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
