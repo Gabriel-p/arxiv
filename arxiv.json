@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T05:42:52.394299",
+  "fetched_at": "2026-12-16T20:53:44.604227",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -39,7 +39,7 @@
           "name": "C. Adami"
         }
       ],
-      "score": 50.0
+      "score": 49.5
     },
     {
       "id": "http://arxiv.org/abs/2612.24892v1",
@@ -85,7 +85,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 15.5
+      "score": 15.0
     },
     {
       "id": "http://arxiv.org/abs/2612.24882v1",
@@ -131,7 +131,7 @@
           "name": "Maria R. Drout"
         }
       ],
-      "score": 0.8
+      "score": 0.3
     },
     {
       "id": "http://arxiv.org/abs/2612.24618v1",
@@ -174,7 +174,7 @@
           "name": "Woong-Tae Kim"
         }
       ],
-      "score": 4.6
+      "score": 4.1
     },
     {
       "id": "http://arxiv.org/abs/2612.23291v1",
@@ -250,53 +250,7 @@
           "name": "A. S. Tramuto"
         }
       ],
-      "score": 5.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.22163v1",
-      "title": "Clustered Supernovae in a Two-Phase Interstellar Medium",
-      "updated": "2026-12-14T12:51:58Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.22163v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.22163v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Supernovae often explode in spatially and temporally clustered environments, producing superbubbles that evolve differently from isolated remnants. Using the GPU-accelerated Eulerian hydrodynamics code GAMER-2, we perform three-dimensional hydrodynamic simulations of superbubbles in a two-phase interstellar medium, focusing on the effects of the explosion interval and spatial distribution of explosion sites. Based on shell-formation scales from our single-supernova simulations, we derive piecewise fits for superbubble radial momentum and radius. The late-time evolution is well described by a momentum-driven model. We characterize its momentum growth using a dimensionless coefficient $A_{c}$, defined by $p_{bubble}/p_{sf}=A_{c}(t/t_{sf})$, where $p_{sf}$ is the radial momentum at shell formation and $t_{sf}$ is the shell-formation time. We find $A_{c}\\proptoΔt_{SN}^{0.14}$, indicating a weak increase with the absolute interval between supernovae, but no clear correlation with the tested measures of energy-injection continuity. Shorter intervals produce a more fragmented shell--bubble interface and stronger interface cooling, reducing the momentum contributed by each supernova. For explosion sites randomized within a radius $R_{rand}$, the superbubble radial momentum approximately converges to the colocated-injection result once $R_{bubble}\\gtrsim10R_{rand}$. This yields a convergence criterion relating the spatial extent of a stellar association to its number of supernovae and ambient density: $N_{SN}>1.9\\times10^{-6}(R_{rand}/1\\,{\\rm pc})^5n_0^{1.25}$. We also test the effect of thermal conduction on superbubble evolution. These tests show that efficient mixing reduces the sensitivity of superbubble dynamics to explicit conduction in a two-phase medium, whereas conduction substantially affects the final radial momentum in a single-phase medium.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.HE",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-14T12:51:58Z",
-      "arxiv:comment": "25 pages, 14 figures",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Mutian Zhang"
-        },
-        {
-          "name": "Yuri Oku"
-        },
-        {
-          "name": "Kentaro Nagamine"
-        }
-      ],
-      "score": 0.3
+      "score": 5.0
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -397,7 +351,7 @@
           "name": "Mark Gieles"
         }
       ],
-      "score": 1.8
+      "score": 1.3
     },
     {
       "id": "http://arxiv.org/abs/2612.17300v1",
@@ -430,7 +384,7 @@
         "name": "Risa H. Wechsler",
         "arxiv:affiliation": "KIPAC, Stanford & SLAC"
       },
-      "score": 1.3
+      "score": 0.8
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -467,53 +421,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 11.7
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.16527v1",
-      "title": "Anisotropic escape of ultraviolet radiation from young star clusters in the local Universe",
-      "updated": "2026-12-10T10:50:26Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.16527v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.16527v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "The fraction of Lyman continuum and far-ultraviolet photons that escape cluster-forming regions is poorly constrained. Even in the local Universe, observations find escape fractions ranging from 0% to 100%, with large survey-to-survey and cluster-to-cluster variations. Using Torch cluster formation simulations that couple magnetohydrodynamics to stellar dynamics, star formation, stellar evolution, and stellar feedback, we investigate the far-ultraviolet and Lyman continuum escape fractions of clusters with properties typical of the local Universe. We develop a ray-tracing scheme that follows the contributions of each massive star to the cluster's escape fraction. We calculate the escape fraction for each line of sight and the sky-averaged escape fraction. We find that the escape fraction increases while the clusters are star-forming. Radiation first escapes through localised channels while most of the sky is opaque. At late times, this trend is inverted, leaving a few opaque regions while the sky-averaged escape fraction is high. We measure the anisotropy of the escaping radiation with several independent methods, based on the variation between lines of sight, the power spectrum of the escape fraction map, and the genus statistic comparing the number of optically-thick and optically-thin regions. We find that accounting for protostellar jet feedback increases the small-scale anisotropy of the radiation escape. When the radiative feedback budget is dominated by one source, the anisotropy is dominated by a dipole component. Differences in stochastic massive star formation and the location of individual massive stars within a cluster can result in a large cluster-to-cluster scatter in escape fractions.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-12-10T10:50:26Z",
-      "arxiv:comment": "20 pages, 19 figures, submitted to MNRAS",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Claude Cournoyer-Cloutier"
-        },
-        {
-          "name": "Sabrina M. Appel"
-        },
-        {
-          "name": "Donglin Wu"
-        },
-        {
-          "name": "Seok-Jun Chang"
-        },
-        {
-          "name": "Silvia Almada Monter"
-        }
-      ],
-      "score": 0.5
+      "score": 11.2
     },
     {
       "id": "http://arxiv.org/abs/2612.13833v1",
@@ -628,92 +536,7 @@
           "name": "Paul P. van der Werf"
         }
       ],
-      "score": 1.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.07296v2",
-      "title": "Revisiting the nature of two giants with undepleted lithium abundances in the open cluster Trumpler 20",
-      "updated": "2026-12-09T08:38:36Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.07296v2",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.07296v2",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "[abridged] A previous study of Li in 38 giants of Trumpler 20 found that most are Li-depleted with A(Li) <= 0.77 dex. Two giants stood out with A(Li) ~ 1.20-1.30 dex: one in the luminosity bump and one close to the red clump (RC). Our aim is to clarify the nature of these stars and understand why only 2 of 38 stars with a similar mass, composition, and evolutionary stage show a relatively high photospheric Li abundance. We performed a differential analysis of the giants with high Li against cluster stars of a similar evolutionary stage with depleted Li. We determined the abundances of C and N and the 12C/13C ratio to study their internal mixing history. We searched for signs of magnetic activity in the Ca H&K lines and of infrared excess in their spectral energy distributions. The giants with high Li show no signs of extra mixing. They have higher 12C/13C ratios than the Li-poor giants, but with values exceeding model predictions for the first dredge-up. All four stars show similarly weak to moderate chromospheric activity, suggesting that magnetic fields are likely not connected to the mixing differences. The abundance of Li in Li-depleted giants suggests stronger effects of rotation-induced mixing than their C/N and 12C/13C ratios. Since only Li-depleted stars have a clear infrared excess, their Li depletion may result from thermohaline mixing triggered by the accretion of planetary material. The C/N ratios of the giants near the RC suggest that they have not completed the 1st dredge-up and are still on the 1st ascent of the RGB. We suggest that the apparent dual clump in Tr20 is due to a mixture of 1st-ascent giants and some true RC giants. The high 12C/13C ratios in the stars with high Li require further dedicated modelling to be understood. An extension of our analysis to all giants in the cluster would make it a key benchmark for testing stellar evolution models.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-04T11:11:32Z",
-      "arxiv:comment": "Accepted for publication in A&A",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "R. Smiljanic"
-        },
-        {
-          "name": "S. Özdemir"
-        },
-        {
-          "name": "J. E. Martínez Fernández"
-        },
-        {
-          "name": "A. Drazdauskas"
-        },
-        {
-          "name": "A. Frasca"
-        },
-        {
-          "name": "Š. Mikolaitis"
-        },
-        {
-          "name": "M. Ambrosch"
-        },
-        {
-          "name": "C. Viscasillas Vázquez"
-        },
-        {
-          "name": "B. Bale"
-        },
-        {
-          "name": "B. Ćurjurić"
-        },
-        {
-          "name": "V. Bagdonas"
-        },
-        {
-          "name": "H. Ernandes"
-        },
-        {
-          "name": "G. Tautvaišienė"
-        },
-        {
-          "name": "A. Bragaglia"
-        },
-        {
-          "name": "L. Magrini"
-        },
-        {
-          "name": "S. Randich"
-        }
-      ],
-      "score": 0.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.04173v1",
@@ -756,7 +579,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -2143,7 +1966,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 29.5
+      "score": 29.0
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -2207,7 +2030,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     }
   ]
 }
