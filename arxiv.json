@@ -1,6 +1,170 @@
 {
-  "fetched_at": "2026-12-16T20:53:44.604227",
+  "fetched_at": "2026-12-17T17:46:52.663526",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.26153v1",
+      "title": "The spatio-temporal architecture of young stars across the Local Bubble: A statistical 3D analysis",
+      "updated": "2026-12-16T08:43:14Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.26153v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.26153v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Whether recent star formation near the Sun was triggered by the expansion of the Local Bubble (LB), or originated in pre-existing clouds later modulated by the bubble, remains debated. We investigate the spatio-temporal architecture of young stars across the LB and test whether it is consistent with star formation triggered in situ as the expanding LB sweeps up and compresses shell gas. We analyse over 190000 candidate young stars from Gaia EDR3, classifying 676 clusters by their internal age distributions into a young (YP) and an intermediate-age (IAP) population. For the YP (134 clusters, 98254 stars), we infer interior, shell and outside LB membership from a dust-based model via Monte Carlo propagation of distance and shell-boundary uncertainties, perform directional hotspot analyses relative to complete spatial randomness, and compare age distributions across regions. The clusters separate into two statistically distinct age components with different spatial configurations. The YP is non-uniform with respect to the LB geometry: 96.29+/-0.14% of interior and 95.12+/-0.35% of shell stars lie within a few stable hotspot sectors. Stars inside the LB are older than those outside by 3.5-4.5 Myr in median age; the shell population is intermediate and spans a broad age range. Stars just outside the shell are significantly younger than those just inside it. The broad shell age distribution, combined with the present-day kinematics of the LB and its commonly adopted age, disfavours star formation triggered along the expanding shell as the primary origin of today's young population. Our results favour a scenario in which the LB is superimposed on a broader, pre-existing hierarchy of star-forming structures, while possibly triggering localised star formation at its boundary, as in Taurus or Ophiuchus. A definitive test requires the kinematics of the shell population across its full age range.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "stat.AP",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-16T08:43:14Z",
+      "arxiv:comment": "Accepted for publication in A&A. 27 pages, 17 figures, 10 tables",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Marco Tarantino"
+        },
+        {
+          "name": "Loredana Prisinzano"
+        },
+        {
+          "name": "Radu S. Stoica"
+        },
+        {
+          "name": "Nicoletta D'Angelo"
+        },
+        {
+          "name": "Francesco Damiani"
+        },
+        {
+          "name": "Salvatore Sciortino"
+        },
+        {
+          "name": "Giada Adelfio"
+        }
+      ],
+      "score": 19.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.25917v1",
+      "title": "Evidence of large-scale coherence of the phase spiral in Gaia DR4",
+      "updated": "2026-12-16T05:20:08Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.25917v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.25917v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "The Gaia phase spiral in the vertical phase space of Milky Way disc stars, encodes the disc's perturbation history and vertical potential. Previous studies of its spatial variation have been limited by the coverage and precision of earlier data releases. Using Gaia DR4 and a phase spiral fitting algorithm, we map the phase spiral's amplitude, orientation and scale factor across guiding radii of 2-12 $\\mathrm{kpc}$, the widest range to date. The amplitude map reveals three coherent ridges at guiding radii $R_g \\approx 6$, $8$ and $10$ $\\mathrm{kpc}$, with the outermost ridge spanning $\\sim 8$ $\\mathrm{kpc}$ in arc length. The two outer ridges appear to coincide with the moving groups, potentially linking them to the phase spiral. The phase-spiral orientation field varies smoothly and approximately linearly in both guiding radius $R_g$ and conjugate azimuthal angle $θ_φ$, with a radial gradient of $40 \\, \\mathrm{deg}/\\mathrm{kpc}$ to $50 \\, \\mathrm{deg}/\\mathrm{kpc}$. A phase discontinuity near $R_g \\approx 7 \\, \\mathrm{kpc}$ divides the disc into kinematically distinct populations. Winding times inferred from the ridge separations are $0.6 \\, \\mathrm{Gyr}$ to $1 \\, \\mathrm{Gyr}$, broadly consistent with the penultimate pericentre passage of the Sagittarius dwarf when it was a sufficiently massive perturber ($\\sim 10^{10}\\,\\mathrm{M}_\\odot$). Four independent amplitude measurement methods yield broadly consistent maps. In the Solar neighbourhood, a spiral in mean stellar mass was observed approximately following the spiral seen in number density. The results suggest that the phase spiral is a large-scale, coherent feature of the Milky Way disc, favouring a dominant large-scale perturbation over purely localised excitation mechanisms.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-16T05:20:08Z",
+      "arxiv:comment": "36 pages (including 16 pages of appendices), 31 figures (17 in the main text and 14 in the appendices). Submitted to MNRAS",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Pavadol Yamsiri"
+        },
+        {
+          "name": "Alejandra Recio-Blanco"
+        },
+        {
+          "name": "Thor Tepper-Garcia"
+        },
+        {
+          "name": "Joss Bland-Hawthorn"
+        },
+        {
+          "name": "Pedro A. Palicio"
+        },
+        {
+          "name": "Dennis Stello"
+        },
+        {
+          "name": "Marc Hon"
+        }
+      ],
+      "score": 0.1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.25416v1",
+      "title": "When Do Star Clusters Become the Field?",
+      "updated": "2026-12-15T19:58:57Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.25416v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.25416v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Star clusters and associations provide precise stellar ages, which anchor our understanding of how young stars and planets evolve. However, these groups disperse, and the fraction of stars that remain in clusters at a given age has not been measured directly. Existing estimates rely on counts of clusters, because a star-by-star measurement requires ages for stars with no known group, which membership cannot provide. Here, we measure the fraction of stars in bound clusters and known associations as a function of age, using empirical color-magnitude diagram and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey. We find that about 20% of stars lie inside bound open clusters at 5-10 Myr, 6% at 15-150 Myr, and about 1% by 500-900 Myr. Membership in cataloged associations lasts longer but also declines: nearly all stars belong to an association at 10 Myr, about half at 30 Myr, and 20-30% at 100 Myr. Stars outside bound clusters spread out quickly, and by about 100 Myr their positions and velocities are similar to those of field stars. The field is therefore built early, with four in five stars already outside a bound cluster at 10 Myr. Beyond a few tens of megayears, most stars cannot be connected to their birth association, so studies limited to spatiokinematic members, including searches for young planets, miss most stars of those ages. We release our empirical age code, our selection corrections, and ages for every star in the catalog.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.EP",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-15T19:58:57Z",
+      "arxiv:comment": "Submitted to AAS Journals",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Andrew W. Boyle"
+        },
+        {
+          "name": "Luke G. Bouma"
+        },
+        {
+          "name": "Andrew W. Mann"
+        }
+      ],
+      "score": 5.5
+    },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
       "title": "Optical Emission-Line Monitoring of the CGCG 077-102 Pair: Gas Dynamics and the AGN Spectral Imprint of NED02",
@@ -85,53 +249,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 15.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.24882v1",
-      "title": "XPOB3: A catalog of 1 million OB stars in the Galactic Disk from Gaia DR3 XP spectrophotometry and 3D dust maps",
-      "updated": "2026-12-15T16:59:27Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.24882v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.24882v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "OB stars live fast and furiously, shape galaxy evolution, trace star formation, and usually experience binary interaction. We present XPOB3, a catalog of OB-type stars in the Galactic Disk, built from Gaia DR3 XP spectrophotometry, parallaxes and 3D dust maps. We derive extinction, intrinsic brightness, color and distance, with data-driven templates. We calibrate and validate $T_{\\rm eff}$ empirically with SDSS-V, LAMOST and IACOB. We also estimate mass, age, and luminosity from single-star isochrones, but we flag binary star candidates, although OB binaries are difficult to detect with XP. Relative to SDSS-V, we are 95% pure and 96% complete above 12 kK, with disagreement concentrated at the definitional 10 kK boundary. Our catalog contains 1,035,489 OB-type stars, $\\sim$16$\\times$ bigger than the largest spectroscopic sample of Galactic OB stars to date, reaches $G=17.65$ and inherits the Gaia selection function. We provide highlights for the wide range of science our catalog will enable, from massive star evolution, to disk flaring, to star formation and supernova rates, to nearby OB associations. Binary-stripped helium stars more massive than 1.6 $M_\\odot$ should be bright enough to enter the catalog, so XPOB3 is the parent sample for a future search for Galactic stripped stars. Parameters for all 6,791,798 fitted stars are publicly available (doi:10.5281/zenodo.25023736; code: https://github.com/AlexanderLaroche/XPOB3), and we will apply our method to Gaia DR4.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-15T16:59:27Z",
-      "arxiv:comment": "30 pages, 19 figures, 6 tables. Catalog: https://doi.org/10.5281/zenodo.25023736",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Alexander Laroche"
-        },
-        {
-          "name": "Joshua S. Speagle"
-        },
-        {
-          "name": "Maria R. Drout"
-        }
-      ],
-      "score": 0.3
+      "score": 14.5
     },
     {
       "id": "http://arxiv.org/abs/2612.24618v1",
@@ -174,7 +292,7 @@
           "name": "Woong-Tae Kim"
         }
       ],
-      "score": 4.1
+      "score": 3.6
     },
     {
       "id": "http://arxiv.org/abs/2612.23291v1",
@@ -305,7 +423,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 9.0
+      "score": 8.5
     },
     {
       "id": "http://arxiv.org/abs/2612.18904v1",
@@ -351,7 +469,7 @@
           "name": "Mark Gieles"
         }
       ],
-      "score": 1.3
+      "score": 0.8
     },
     {
       "id": "http://arxiv.org/abs/2612.17300v1",
@@ -421,7 +539,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 11.2
+      "score": 10.7
     },
     {
       "id": "http://arxiv.org/abs/2612.13833v1",
@@ -579,7 +697,7 @@
         "name": "Seliz Koç"
       },
       "arxiv:doi": "10.1002/asna.70183",
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1966,7 +2084,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 29.0
+      "score": 28.5
     },
     {
       "id": "http://arxiv.org/abs/2612.03333v1",
@@ -2030,7 +2148,7 @@
           "name": "Mohit Singh Bisht"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     }
   ]
 }
