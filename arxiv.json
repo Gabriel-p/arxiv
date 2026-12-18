@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T04:38:47.051583",
+  "fetched_at": "2026-12-18T17:30:28.252440",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -61,59 +61,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 19.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.25917v1",
-      "title": "Evidence of large-scale coherence of the phase spiral in Gaia DR4",
-      "updated": "2026-12-16T05:20:08Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.25917v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.25917v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "The Gaia phase spiral in the vertical phase space of Milky Way disc stars, encodes the disc's perturbation history and vertical potential. Previous studies of its spatial variation have been limited by the coverage and precision of earlier data releases. Using Gaia DR4 and a phase spiral fitting algorithm, we map the phase spiral's amplitude, orientation and scale factor across guiding radii of 2-12 $\\mathrm{kpc}$, the widest range to date. The amplitude map reveals three coherent ridges at guiding radii $R_g \\approx 6$, $8$ and $10$ $\\mathrm{kpc}$, with the outermost ridge spanning $\\sim 8$ $\\mathrm{kpc}$ in arc length. The two outer ridges appear to coincide with the moving groups, potentially linking them to the phase spiral. The phase-spiral orientation field varies smoothly and approximately linearly in both guiding radius $R_g$ and conjugate azimuthal angle $θ_φ$, with a radial gradient of $40 \\, \\mathrm{deg}/\\mathrm{kpc}$ to $50 \\, \\mathrm{deg}/\\mathrm{kpc}$. A phase discontinuity near $R_g \\approx 7 \\, \\mathrm{kpc}$ divides the disc into kinematically distinct populations. Winding times inferred from the ridge separations are $0.6 \\, \\mathrm{Gyr}$ to $1 \\, \\mathrm{Gyr}$, broadly consistent with the penultimate pericentre passage of the Sagittarius dwarf when it was a sufficiently massive perturber ($\\sim 10^{10}\\,\\mathrm{M}_\\odot$). Four independent amplitude measurement methods yield broadly consistent maps. In the Solar neighbourhood, a spiral in mean stellar mass was observed approximately following the spiral seen in number density. The results suggest that the phase spiral is a large-scale, coherent feature of the Milky Way disc, favouring a dominant large-scale perturbation over purely localised excitation mechanisms.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-12-16T05:20:08Z",
-      "arxiv:comment": "36 pages (including 16 pages of appendices), 31 figures (17 in the main text and 14 in the appendices). Submitted to MNRAS",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Pavadol Yamsiri"
-        },
-        {
-          "name": "Alejandra Recio-Blanco"
-        },
-        {
-          "name": "Thor Tepper-Garcia"
-        },
-        {
-          "name": "Joss Bland-Hawthorn"
-        },
-        {
-          "name": "Pedro A. Palicio"
-        },
-        {
-          "name": "Dennis Stello"
-        },
-        {
-          "name": "Marc Hon"
-        }
-      ],
-      "score": 0.1
+      "score": 19.0
     },
     {
       "id": "http://arxiv.org/abs/2612.25416v1",
@@ -249,7 +197,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 14.5
+      "score": 14.0
     },
     {
       "id": "http://arxiv.org/abs/2612.24618v1",
@@ -292,7 +240,7 @@
           "name": "Woong-Tae Kim"
         }
       ],
-      "score": 3.6
+      "score": 3.1
     },
     {
       "id": "http://arxiv.org/abs/2612.23291v1",
@@ -539,7 +487,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 10.7
+      "score": 10.2
     },
     {
       "id": "http://arxiv.org/abs/2612.13833v1",
@@ -654,49 +602,6 @@
           "name": "Paul P. van der Werf"
         }
       ],
-      "score": 0.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.04173v1",
-      "title": "Homogeneous Analysis of the Most Distant Old Open Cluster Berkeley 29",
-      "updated": "2026-12-02T17:02:38Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.04173v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.04173v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        },
-        {
-          "@rel": "related",
-          "@href": "https://doi.org/10.1002/asna.70183",
-          "@title": "doi"
-        }
-      ],
-      "summary": "In this study, we investigate the remarkably distant open cluster Berkeley 29 and present a comprehensive astrophysical and kinematic analysis utilizing the high-precision \\textit{Gaia} DR3 database. By applying the five-dimensional \\textsc{UPMASK} clustering algorithm to the astrometric subspace, we isolate a high-purity sample of 135 stellar members ($P \\ge 0.75$) within a structural limiting radius of $r_{\\rm lim} = 8.25 \\pm 0.43\\,\\text{arcmin}$. The systemic proper motion of the cluster is tightly constrained to $(μ_α\\cosδ, μ_δ) = (0.166 \\pm 0.030, -1.050 \\pm 0.027)\\,\\text{mas\\,yr}^{-1}$. Through rigorous \\textsc{PARSEC} isochrone fits to the observed \\textit{Gaia} colour--magnitude diagram, the fundamental parameters of the system are determined, yielding a colour excess of $E(G_{\\rm BP}-G_{\\rm RP}) = 0.153 \\pm 0.046\\,\\text{mag}$, a sub-solar metallicity-aligned age of $t = 3300 \\pm 200\\,\\text{Myr}$, and an extreme heliocentric distance of $d = 14086 \\pm 588\\,\\text{pc}$. Three-dimensional backward orbital integration within the \\texttt{MWPotential2014} framework---anchored by a weighted mean heliocentric radial velocity of $\\langle V_r \\rangle = 25.49 \\pm 0.24\\,\\text{km\\,s}^{-1}$---reveals that Berkeley 29 traces a highly eccentric ($e = 0.247$) cross-boundary boxy orbit, achieving a remarkable maximum vertical extension of $Z_{\\rm max} = 2.22\\,\\text{kpc}$. Residing at an unprecedented present-day Galactocentric radius of $R_{\\rm gc} = 21.70\\,\\text{kpc}$, our findings confirm that Berkeley 29 exhibits prominent thick disc-like orbital dynamics, solidifying its status as one of the most remote surviving stellar aggregates at the absolute periphery of the Milky Way.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-02T17:02:38Z",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": {
-        "name": "Seliz Koç"
-      },
-      "arxiv:doi": "10.1002/asna.70183",
       "score": 0.5
     },
     {
@@ -2084,71 +1989,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 28.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.03333v1",
-      "title": "Internal Dynamics and Galactic Environment of the Intermediate-age Open Clusters NGC 2192 and Trumpler 12",
-      "updated": "2026-12-02T07:41:58Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.03333v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.03333v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "We present a Gaia DR3 analysis of the intermediate-age open clusters NGC~2192 and Trumpler~12, located in distinct Galactic environments. Our methodology integrates probabilistic membership determination, Bayesian Markov Chain Monte Carlo (MCMC) isochrone fitting, structural characterization, Gaia XP cross-validation, binary identification, and Galactic orbit integration to examine cluster properties and evolutionary histories. We identify 674 high-probability members in NGC~2192 and 2089 in Trumpler~12. Bayesian analysis yields ages of $\\log(t/{\\rm yr}) = 9.08^{+0.12}_{-0.12}$ for NGC~2192 and $8.98^{+0.19}_{-0.16}$ for Trumpler~12, with heliocentric distances of $3615^{+70}_{-90}$ pc and $2990^{+210}_{-200}$ pc, respectively. Gaia XP estimates of extinction, metallicity, and distance broadly agree with the MCMC results. Both clusters show distinct structural characteristics and binary fractions of $0.410\\pm0.019$ and $0.398\\pm0.011$, respectively. Their mass functions exhibit radial variations with flatter slopes toward the centers, consistent with mass segregation. Orbit integration indicates low-eccentricity disk orbits in different environments: NGC~2192 resides in the outer disk, while Trumpler~12 orbits near the solar neighborhood. Inferred birth radii are $11.91\\pm0.66$ kpc for NGC~2192 and $8.04\\pm0.23$ kpc for Trumpler~12; these depend on the adopted Galactic potential and should not be interpreted as direct measurements of radial migration. Both clusters have evolved over multiple relaxation times, showing that internal dynamics shaped their stellar distributions. These findings demonstrate how homogeneous Gaia data combined with Bayesian, structural, and orbital analyses elucidate the interplay between internal dynamical evolution and the Galactic environment.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-02T07:41:58Z",
-      "arxiv:comment": "28 pages, 13 figures, 6 table. Accepted for publication in The Astronomical Journal(AJ)",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "D. Bisht"
-        },
-        {
-          "name": "Ing-Guey Jiang"
-        },
-        {
-          "name": "Deniz Cennet Çınar"
-        },
-        {
-          "name": "Seval Taşdemir"
-        },
-        {
-          "name": "K. Belwal"
-        },
-        {
-          "name": "Selçuk Bilir"
-        },
-        {
-          "name": "Alok Durgapal"
-        },
-        {
-          "name": "A. Raj"
-        },
-        {
-          "name": "Mohit Singh Bisht"
-        }
-      ],
-      "score": 0.5
+      "score": 28.0
     }
   ]
 }
