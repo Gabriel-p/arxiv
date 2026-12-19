@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T17:30:28.252440",
+  "fetched_at": "2026-12-19T16:43:57.672883",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -61,7 +61,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 19.0
+      "score": 18.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25416v1",
@@ -111,7 +111,7 @@
           "name": "Andrew W. Mann"
         }
       ],
-      "score": 5.0
+      "score": 4.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -151,7 +151,7 @@
           "name": "C. Adami"
         }
       ],
-      "score": 49.0
+      "score": 48.5
     },
     {
       "id": "http://arxiv.org/abs/2612.24892v1",
@@ -240,7 +240,7 @@
           "name": "Woong-Tae Kim"
         }
       ],
-      "score": 3.1
+      "score": 2.6
     },
     {
       "id": "http://arxiv.org/abs/2612.23291v1",
@@ -316,7 +316,7 @@
           "name": "A. S. Tramuto"
         }
       ],
-      "score": 4.5
+      "score": 4.0
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -371,7 +371,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 8.0
+      "score": 7.5
     },
     {
       "id": "http://arxiv.org/abs/2612.18904v1",
@@ -417,39 +417,6 @@
           "name": "Mark Gieles"
         }
       ],
-      "score": 0.8
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.17300v1",
-      "title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
-      "updated": "2026-12-10T18:53:21Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.17300v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.17300v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Faint concentrations of stars in imaging surveys can be Milky Way satellites, chance alignments, or unrelated stellar populations. We use Gaia DR4 astrometry to test 160 satellite candidates from a search of DESI Legacy Imaging Surveys DR11. Around each candidate we count Gaia sources whose parallaxes and proper motions are compatible with its distance, and find the largest group sharing a proper motion. A candidate passes if, for each count, at most two of 300 nearby apertures match or exceed its count. Of 96 known satellites and star clusters recovered by the search, 59 pass; 11 of 2,303 held-out imaging peaks outside the masks around known systems pass (0.48%). Eight candidates pass, where the control samples predict fewer than one. Three Gaia detections trace other populations: a group of background quasars, sources likely associated with NGC 1395, and a young Magellanic Bridge association. Two are recent discoveries: Virgo IV, found by our search and spectroscopically confirmed in a companion Letter, and Draco III, independently reported by UNIONS. Three are new: a dwarf-galaxy candidate at 81 kpc (M_V = -3.1, r_h = 54 pc) whose co-moving group includes three blue horizontal-branch candidates, a marginal dwarf-galaxy candidate at 68 kpc (M_V = -2.3, r_h = 27 pc), and a faint star cluster candidate at 10-14 kpc (M_V = +0.9, r_h = 2.3 pc). Five of the eight also pass in Gaia DR3, and both new dwarf-galaxy candidates pass only in DR4. For most candidates that fail, imaging predicts too few members brighter than G = 21 to stand out above the local field.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-12-10T18:53:21Z",
-      "arxiv:comment": "16 pages, 3 figures, 2 tables; data tables in the ancillary files",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": {
-        "name": "Risa H. Wechsler",
-        "arxiv:affiliation": "KIPAC, Stanford & SLAC"
-      },
       "score": 0.3
     },
     {
@@ -487,122 +454,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 10.2
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13833v1",
-      "title": "Dusty and Over-Pressured: High Radiation Pressures in Young, Massive Star Clusters in NGC 3256",
-      "updated": "2026-12-08T19:00:11Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.13833v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.13833v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Stellar feedback (e.g., radiation, stellar winds, photo-ionization, supernovae) sets star formation efficiencies, drives cloud dispersal, shapes cluster evolution, and is highly dependent on the local environment. We present the first cluster-scale measurements of all major modes of pre-supernova stellar feedback in $\\sim$1300 young, massive star clusters in NGC 3256, the closest merging luminous infrared galaxy (LIRG). Using a combination of VLT/MUSE, HST, JWST/NIRCam, JWST/MIRI, and ALMA data, we measure the strength of stellar feedback (ultraviolet, infrared, ionizing radiation pressures, ionized gas pressure, stellar wind pressure) across NGC 3256, and compare to feedback measurements in normal star forming galaxies from the PHANGS sample. While ionized gas pressure is the dominant feedback mechanism in normal galaxies, radiation pressure dominates over ionized gas pressure in NGC 3256 (accounting for $\\gtrsim50\\%$ of the total pre-supernova feedback budget). Despite $\\sim100\\times$ higher local interstellar medium (ISM) pressures in NGC 3256 compared to PHANGS, most star clusters in NGC 3256 still appear over-pressured by about a factor of three relative to the confining ISM pressures, suggesting that pre-supernova feedback is critical for driving HII region expansion even in dense starburst environments. Only clusters in the densest regions (within $\\sim1$ kpc of either nucleus and along the overlap region, $Σ_{\\rm Mol}\\gtrsim500\\,M_\\odot\\rm\\,pc^{-2}$) appear confined by the dense ISM.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-12-08T19:00:11Z",
-      "arxiv:comment": "13 pages, 4 figures, 1 table, accepted for publication in ApJL",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Debosmita Pathak"
-        },
-        {
-          "name": "Lee Armus"
-        },
-        {
-          "name": "Sean T. Linden"
-        },
-        {
-          "name": "Adam K. Leroy"
-        },
-        {
-          "name": "Laura Lenkić"
-        },
-        {
-          "name": "Thomas Lai"
-        },
-        {
-          "name": "Vivian U"
-        },
-        {
-          "name": "Ashley. T. Barnes"
-        },
-        {
-          "name": "Kirsten L. Larson"
-        },
-        {
-          "name": "Karin M. Sandstrom"
-        },
-        {
-          "name": "Yiqing Song"
-        },
-        {
-          "name": "Todd A. Thompson"
-        },
-        {
-          "name": "L. Barcos-Muñoz"
-        },
-        {
-          "name": "Thomas Bohn"
-        },
-        {
-          "name": "V. Charmandaris"
-        },
-        {
-          "name": "Tanio Díaz-Santos"
-        },
-        {
-          "name": "Aaron S. Evans"
-        },
-        {
-          "name": "Kara N. Green"
-        },
-        {
-          "name": "Hanae Inami"
-        },
-        {
-          "name": "Makoto A. Johnstone"
-        },
-        {
-          "name": "Cristina Maria Lofaro"
-        },
-        {
-          "name": "Laura A. Lopez"
-        },
-        {
-          "name": "Jaya Nagarajan-Swenson"
-        },
-        {
-          "name": "Claudio Ricci"
-        },
-        {
-          "name": "María Sánchez-García"
-        },
-        {
-          "name": "Jiayi Sun"
-        },
-        {
-          "name": "N. Torres-Albá"
-        },
-        {
-          "name": "Paul P. van der Werf"
-        }
-      ],
-      "score": 0.5
+      "score": 9.7
     },
     {
       "id": "http://arxiv.org/abs/2612.03738v1",
@@ -1989,7 +1841,7 @@
           "name": "A. Župić"
         }
       ],
-      "score": 28.0
+      "score": 27.5
     }
   ]
 }
