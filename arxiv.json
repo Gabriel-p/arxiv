@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T18:56:33.900097",
+  "fetched_at": "2026-12-23T05:22:14.736923",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.31764v1",
@@ -37,7 +37,7 @@
       "author": {
         "name": "James R. A. Davenport"
       },
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2612.30241v1",
@@ -208,7 +208,7 @@
           "name": "Andrew W. Mann"
         }
       ],
-      "score": 3.0
+      "score": 2.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -413,7 +413,7 @@
           "name": "A. S. Tramuto"
         }
       ],
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -468,7 +468,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 6.0
+      "score": 5.5
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
