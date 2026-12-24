@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T05:31:26.169275",
+  "fetched_at": "2026-12-24T18:28:03.567853",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
@@ -78,7 +78,7 @@
           "name": "Efrem Maconi"
         }
       ],
-      "score": 30.0
+      "score": 29.5
     },
     {
       "id": "http://arxiv.org/abs/2612.31764v1",
@@ -175,7 +175,416 @@
           "name": "Chuanjie Zheng"
         }
       ],
-      "score": 49.5
+      "score": 49.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.26153v1",
+      "title": "The spatio-temporal architecture of young stars across the Local Bubble: A statistical 3D analysis",
+      "updated": "2026-12-16T08:43:14Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.26153v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.26153v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Whether recent star formation near the Sun was triggered by the expansion of the Local Bubble (LB), or originated in pre-existing clouds later modulated by the bubble, remains debated. We investigate the spatio-temporal architecture of young stars across the LB and test whether it is consistent with star formation triggered in situ as the expanding LB sweeps up and compresses shell gas. We analyse over 190000 candidate young stars from Gaia EDR3, classifying 676 clusters by their internal age distributions into a young (YP) and an intermediate-age (IAP) population. For the YP (134 clusters, 98254 stars), we infer interior, shell and outside LB membership from a dust-based model via Monte Carlo propagation of distance and shell-boundary uncertainties, perform directional hotspot analyses relative to complete spatial randomness, and compare age distributions across regions. The clusters separate into two statistically distinct age components with different spatial configurations. The YP is non-uniform with respect to the LB geometry: 96.29+/-0.14% of interior and 95.12+/-0.35% of shell stars lie within a few stable hotspot sectors. Stars inside the LB are older than those outside by 3.5-4.5 Myr in median age; the shell population is intermediate and spans a broad age range. Stars just outside the shell are significantly younger than those just inside it. The broad shell age distribution, combined with the present-day kinematics of the LB and its commonly adopted age, disfavours star formation triggered along the expanding shell as the primary origin of today's young population. Our results favour a scenario in which the LB is superimposed on a broader, pre-existing hierarchy of star-forming structures, while possibly triggering localised star formation at its boundary, as in Taurus or Ophiuchus. A definitive test requires the kinematics of the shell population across its full age range.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "stat.AP",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-16T08:43:14Z",
+      "arxiv:comment": "Accepted for publication in A&A. 27 pages, 17 figures, 10 tables",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Marco Tarantino"
+        },
+        {
+          "name": "Loredana Prisinzano"
+        },
+        {
+          "name": "Radu S. Stoica"
+        },
+        {
+          "name": "Nicoletta D'Angelo"
+        },
+        {
+          "name": "Francesco Damiani"
+        },
+        {
+          "name": "Salvatore Sciortino"
+        },
+        {
+          "name": "Giada Adelfio"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.25416v1",
+      "title": "When Do Star Clusters Become the Field?",
+      "updated": "2026-12-15T19:58:57Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.25416v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.25416v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Star clusters and associations provide precise stellar ages, which anchor our understanding of how young stars and planets evolve. However, these groups disperse, and the fraction of stars that remain in clusters at a given age has not been measured directly. Existing estimates rely on counts of clusters, because a star-by-star measurement requires ages for stars with no known group, which membership cannot provide. Here, we measure the fraction of stars in bound clusters and known associations as a function of age, using empirical color-magnitude diagram and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey. We find that about 20% of stars lie inside bound open clusters at 5-10 Myr, 6% at 15-150 Myr, and about 1% by 500-900 Myr. Membership in cataloged associations lasts longer but also declines: nearly all stars belong to an association at 10 Myr, about half at 30 Myr, and 20-30% at 100 Myr. Stars outside bound clusters spread out quickly, and by about 100 Myr their positions and velocities are similar to those of field stars. The field is therefore built early, with four in five stars already outside a bound cluster at 10 Myr. Beyond a few tens of megayears, most stars cannot be connected to their birth association, so studies limited to spatiokinematic members, including searches for young planets, miss most stars of those ages. We release our empirical age code, our selection corrections, and ages for every star in the catalog.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.EP",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-15T19:58:57Z",
+      "arxiv:comment": "Submitted to AAS Journals",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Andrew W. Boyle"
+        },
+        {
+          "name": "Luke G. Bouma"
+        },
+        {
+          "name": "Andrew W. Mann"
+        }
+      ],
+      "score": 2.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.25067v1",
+      "title": "Optical Emission-Line Monitoring of the CGCG 077-102 Pair: Gas Dynamics and the AGN Spectral Imprint of NED02",
+      "updated": "2026-12-15T18:36:33Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.25067v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.25067v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "CGCG 077-102 NED02 is a Seyfert 1.5 galaxy near the core of the Abell 2063 cluster, 10.5 kpc in projection from the passive galaxy NED01 and offset by 650 km s$^{-1}$ in line-of-sight velocity. We analyze an archival DESI spectrum of NED02 alongside 13 nights of MISTRAL spectroscopy from the Observatoire de Haute-Provence spanning 147 days in 2024. In the DESI spectrum, each narrow line has a core blueshifted by 35 km s$^{-1}$ relative to the stars and a second component blueshifted by 220 km s$^{-1}$. Relative to the stars, [O III] $λ$5007 has a median velocity of $-$115 km s$^{-1}$ and a width $W_{80}\\approx$ 470-490 km s$^{-1}$. Both components fall in the Seyfert region of all three BPT diagrams. Compared to the core, the blueshifted gas is more reddened ($E(B-V)=0.55\\pm0.16$ vs. $0.18\\pm0.06$), more highly ionized ($\\log U\\approx-2.7$ vs. $-3.3$) and less dense ($n_e\\approx100$ vs. 650 cm$^{-3}$). Its fiducial ionized mass outflow rate is $\\approx$2 $M_\\odot$ yr$^{-1}$ (0.06-12 $M_\\odot$ yr$^{-1}$ across plausible radii, densities and velocities). Broad H$α$ in the DESI spectrum yields a virial black-hole mass of $\\log(M_{\\rm BH}/M_\\odot)=6.86\\pm0.5$ and an Eddington ratio of $0.05^{+0.12}_{-0.04}$ (6.50 and $0.12^{+0.27}_{-0.08}$ with an older calibration). Because a night-to-night factor affects the MISTRAL line fluxes but not NED01's continuum, we normalize each line flux by [O III] $λ$5007 in the same NED02 spectrum. Broad H$α$/[O III] then scatters by 23% rms, matching narrow-line ratios that cannot vary (23-24%). We detect no broad-line variability (95% upper limit of 32% on the intrinsic rms), and our sampling cannot measure the $\\approx$7 light-day lag predicted by the radius-luminosity relation.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-15T18:36:33Z",
+      "arxiv:comment": "32 pages, 12 figures, 5 tables. Submitted to the Journal of High Energy Astrophysics",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "J. T. Harry"
+        },
+        {
+          "name": "M. P. Ulmer"
+        },
+        {
+          "name": "C. Adami"
+        }
+      ],
+      "score": 46.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.24892v1",
+      "title": "Stellar Rotation in Open Clusters: Exploring Rotational Properties in 20 Clusters with Different Ages and Metallicities",
+      "updated": "2026-12-15T17:06:12Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.24892v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.24892v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Open clusters (OCs) provide powerful benchmarks for investigating stellar rotation and its dependence on both age and chemical composition. In this study, we present a systematic analysis of the rotational properties of 20 OCs spanning a wide range of ages (~4 Myr to 2.5 Gyr) and metallicities ($-0.47 \\le \\mathrm{[Fe/H]} \\le +0.14$ dex). This analysis combines spectroscopic projected rotational velocities ($v \\sin i$; Gold Group, 834 stars) with equatorial velocities ($V_{\\mathrm{eq}}$; Silver Group, 993 stars) derived from photometric rotation periods ($P_{\\mathrm{rot}}$). Cross-validation against four benchmark clusters having both diagnostics (Blanco 1, the Hyades, the Pleiades, and Praesepe) confirms that the photometric $V_{\\mathrm{eq}}$ scale is statistically consistent with spectroscopic $v \\sin i$ measurements once geometric $\\sin i$ projection ($\\langle \\sin i \\rangle = π/4$) and observational uncertainties are accounted for. Across the sample, stellar age is the dominant parameter governing rotational evolution: the broad velocity dispersion observed in young clusters (~5-20 Myr) progressively converges onto tight, mass-dependent slow-rotator sequences by intermediate and older ages (~0.1-2.5 Gyr). Using a fixed-color regression and Monte Carlo uncertainty analysis of F/G dwarfs ($0.75 \\le (G_{\\mathrm{BP}} - G_{\\mathrm{RP}})_0 \\le 1.05$ mag), we find no dependence of the observed stellar rotational properties on metallicity within the uncertainties. Thus, within the metallicity baseline and ~0.1 dex abundance uncertainties of the current cluster sample, age-dependent magnetic braking and structural transitions across the Kraft break dominate over any detectable secondary metallicity trend.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-15T17:06:12Z",
+      "arxiv:comment": "25 pages, 9 figures, 7 tables",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Ahmet Usta"
+        },
+        {
+          "name": "Cenk Kayhan"
+        },
+        {
+          "name": "Inci Akkaya-Oralhan"
+        }
+      ],
+      "score": 11.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.24618v1",
+      "title": "Massive Star Cluster Formation Triggered by Gas Collisions in Low-Metallicity, Strong FUV Environments",
+      "updated": "2026-12-15T15:00:10Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.24618v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.24618v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Recent JWST observations have begun to reveal young massive cluster (YMC) formation sites in the early Universe, yet their formation mechanisms remain poorly understood. We use three-dimensional magnetohydrodynamic simulations to investigate how metallicity and the far-ultraviolet (FUV) radiation field affect our previously proposed YMC formation scenario triggered by fast HI gas collisions. We find that small clumps generated through thermal instability in the post-shock layer grow into larger cluster-forming clouds through gravitational accumulation. This evolutionary sequence remains largely unchanged across the parameter range explored. When radiative cooling is sufficiently efficient, the characteristic cluster mass is primarily regulated by magnetic-field amplification until the magnetic pressure becomes comparable to the upstream ram pressure, whereas metallicity and the FUV radiation field play only secondary roles. This finding is broadly consistent with the observed positive correlation between the ram pressure of colliding gas flows and cluster mass in nearby galaxies. Simple analytic arguments further suggest that high-pressure environments favorable for massive cluster formation are more readily achieved in the early Universe through cold accretion and galaxy collisions, consistent with YMCs recently identified by JWST.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-15T15:00:10Z",
+      "arxiv:comment": "23 pages, 16 figures, 2 table, Accepted for publication in ApJ",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Ryunosuke Maeda"
+        },
+        {
+          "name": "Kazuyuki Omukai"
+        },
+        {
+          "name": "Tsuyoshi Inoue"
+        },
+        {
+          "name": "Woong-Tae Kim"
+        }
+      ],
+      "score": 0.1
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.23291v1",
+      "title": "EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1",
+      "updated": "2026-12-14T20:32:34Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.23291v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.23291v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Westerlund 1 is one of the most studied supermassive star clusters in the Milky Way. Because of its location in the Galactic plane, it suffers from high and patchy extinction, which must be characterized to constrain its fundamental parameters. In this paper, the tenth of the Extended Westerlund 1 and 2 Open Clusters Survey (EWOCS) series, we present JWST/NIRCam narrowband observations of Westerlund 1 to characterize the 3D distribution of the interstellar medium along the line of sight. From the [F150W]-[F200W] color of the stellar content we derived an extinction map, and we used the [F444W]-[F466N] color to search for CO ice absorption. Applying Gaussian mixture models and the Bayesian information criterion to the [F277W]-[F444W] vs. [F150W]-[F200W] color-color diagram, we divided the sources into populations with similar $A_V$ and, from their spatial distributions, reconstructed the stratification of the interstellar medium along the line of sight. The medium appears highly inhomogeneous, with a west-to-east extinction gradient across the field. The extinction of Westerlund 1 is $A_V \\simeq 10$ mag, with members spanning $A_V \\simeq 9$-12 mag. We identify three regions with $A_V > 20$ mag that also show photometric evidence of CO ice absorption. One of them, covered by JWST/MIRI images, coincides with a dark cloud-like structure consistent with being located in the environment of the cluster. This suggests the presence of a cold molecular cloud with an estimated mass of 5-11 $M_\\odot$, for which we find photometric evidence consistent with CO ice absorption in the environment of Westerlund 1.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-14T20:32:34Z",
+      "arxiv:comment": "15 pages, 20 figures, 1 table. Accepted for publication in A&A",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "V. Cusimano"
+        },
+        {
+          "name": "M. G. Guarcello"
+        },
+        {
+          "name": "V. Almendros-Abad"
+        },
+        {
+          "name": "A. Ginsburg"
+        },
+        {
+          "name": "C. Argiroffi"
+        },
+        {
+          "name": "M. Andersen"
+        },
+        {
+          "name": "A. Bayo"
+        },
+        {
+          "name": "R. Bonito"
+        },
+        {
+          "name": "K. Mužić"
+        },
+        {
+          "name": "C. Ordenes-Huanca"
+        },
+        {
+          "name": "E. Sabbi"
+        },
+        {
+          "name": "S. Sciortino"
+        },
+        {
+          "name": "A. S. Tramuto"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.19454v1",
+      "title": "Photometric Survey of Variable Stars in the Open Clusters NGC 2506 and NGC 6709",
+      "updated": "2026-12-11T22:28:00Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.19454v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.19454v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "We present a long-term photometric and astrometric study of the open clusters NGC 2506 and NGC 6709 to identify variable stars in the cluster fields. Time-series CCD photometric data in the R band were analyzed to construct differential light curves for 2102 stars in NGC 2506 and 4441 stars in NGC 6709. NGC 2506 was monitored on 30 nights over a baseline of approximately 1028 days, while NGC 6709 was monitored on 12 nights over 584 days. Cluster membership was determined from Gaia DR3 astrometry using a parametric mixture model. Periodic variability was detected using Lomb-Scargle periodograms, yielding 64 variable stars in the field of NGC 2506 and 78 in the field of NGC 6709. Periods are reported for the first time for 40 variables in NGC 2506 and 69 variables in NGC 6709. The recovered periods span approximately 0.06 to 11.1 days for NGC 2506 and 0.07 to 11.6 days for NGC 6709. Among the 64 variables in NGC 2506, 48 are classified as cluster members, while 8 are cluster members among the 78 variables in NGC 6709. A single random-forest classifier trained on external survey labels, using nine features and predicting nine variability classes, provides physical types to these variable stars. We further assess the classification using spectroscopically determined effective temperatures and locations on the H-R diagram, finding that the majority of the assigned variability types through the random-forest classifier are consistent with the expected temperature ranges and instability regions.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-11T22:28:00Z",
+      "arxiv:comment": "28 pages, 9 tables, 6 figures, accepted for publication in AJ",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Yogesh C. Joshi"
+        },
+        {
+          "name": "Rittik Ram Bhattacharjee"
+        },
+        {
+          "name": "Jayanand Maurya"
+        },
+        {
+          "name": "Prasanta K. Nayak"
+        },
+        {
+          "name": "Aaditri Saraswat"
+        },
+        {
+          "name": "Yu Zhang"
+        }
+      ],
+      "score": 5.0
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.17017v1",
+      "title": "Star cluster initial mass functions and mass fractions above $z\\approx 1$",
+      "updated": "2026-12-10T16:13:00Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.17017v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.17017v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Motivated by a growing set of candidate star cluster masses at high-z from observations, we investigate the interpretability of the low-mass slope and upper truncation mass of the Schechter-type initial star cluster mass function, as well as the mass- and redshift dependence of the star cluster mass fraction. For the analysis, we employ a custom version of the semi-analytic galaxy formation model L-Galaxies, which tracks the formation and evolution of massive star clusters in a cosmological volume. Star clusters initially form with a Schechter-like initial mass function with a fiducial low-mass slope $α_ξ = -2$ and an upper truncation $m_{t}$ that depends on the physical state of the local interstellar medium. Markov Chain Monte Carlo fits to young cluster populations in disc-dominated galaxies recover $α_ξ$ with a scatter of $\\sim 0.3$ at all redshifts. The characteristics of the interstellar medium vary both within and between galaxies, causing $m_{t}$ to vary by up to $\\mathcal{O}(10^5)$, which cluster fits cannot recover. Both fit parameters are highly degenerate; stacking cluster masses from galaxies of the same stellar mass may improve the accuracy of $α_ξ$ but constraints on $m_{t}$ remain uninformative. Similar to previous numerical work, the star cluster mass fraction as a function of halo mass has a redshift-independent peak around while the peak location shifts as a function of stellar mass due to an evolving galaxy stellar-to-halo mass function. With respect to stellar mass, the star cluster mass fraction agrees with observations at $z \\lesssim 2$ and significantly underpredicts them at higher redshifts.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-10T16:13:00Z",
+      "arxiv:comment": "Submitted to A&A. The abstract has been abridged to meet arXiv requirements",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Nils Hoyer"
+        },
+        {
+          "name": "Chervin F. P. Laporte"
+        }
+      ],
+      "score": 7.2
     }
   ]
 }
