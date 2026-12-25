@@ -1,6 +1,161 @@
 {
-  "fetched_at": "2026-12-24T18:28:03.567853",
+  "fetched_at": "2026-12-25T18:30:01.040622",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.41002v1",
+      "title": "The SpecCLIP Catalog III: Stellar Ages from Isochrone Fitting",
+      "updated": "2026-12-24T13:53:15Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.41002v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.41002v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "Large and reliable stellar age catalogs are essential for tracing the evolution of the Milky Way. The availability of Gaia XP spectra provides a unique opportunity to extend stellar age measurements to unprecedented sample sizes. We present one of the largest stellar age catalogs to date, comprising approximately 360 million stars from the Gaia DR4 XP SpecCLIP catalog. Combining the metallicity, reddening, and distance estimates from SpecCLIP with Gaia photometry, we derive intrinsic colors and absolute magnitudes and estimate stellar ages through Bayesian isochrone fitting. We further define a recommended sample of approximately 10 million main-sequence turn-off and subgiant stars, for which isochrone fitting yields the most reliable age estimates. The typical relative age uncertainty for this sample is approximately 17\\%. We validate these ages using stellar age samples from previous studies, open clusters, and wide binaries, finding good agreement with reference ages and good consistency between binary components. An initial examination of the age-metallicity distribution of our recommended sample reveals a bimodal structure in the thin disk that may be linked to radial migration, as well as a localized overdensity that may be the signature of a starburst triggered by a disk passage of the Sagittarius dwarf spheroidal galaxy. In addition to stellar ages, the same isochrone-fitting framework provides estimates of initial stellar masses and radii, as well as surface gravities. These complementary stellar parameters broaden the applicability of the catalog to studies of stellar populations and stellar evolution.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-24T13:53:15Z",
+      "arxiv:comment": "17 pages, 9 figures, 1 table. To be submitted to an AAS journal. Comments welcome",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Qikang Feng"
+        },
+        {
+          "name": "Yang Huang"
+        },
+        {
+          "name": "Hao Wu"
+        },
+        {
+          "name": "Bowen Zhang"
+        },
+        {
+          "name": "Hongrui Gu"
+        },
+        {
+          "name": "Chuanjie Zheng"
+        },
+        {
+          "name": "Xiaosheng Zhao"
+        },
+        {
+          "name": "Shenglan Sun"
+        },
+        {
+          "name": "Payel Das"
+        },
+        {
+          "name": "Shunhong Deng"
+        },
+        {
+          "name": "Sihan Lu"
+        },
+        {
+          "name": "Meng Guo"
+        },
+        {
+          "name": "Yan Luo"
+        },
+        {
+          "name": "Timothy C. Beers"
+        },
+        {
+          "name": "Huawei Zhang"
+        }
+      ],
+      "score": 1.5
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.41000v1",
+      "title": "The SpecCLIP Gaia DR4 Catalog I: Model Adaptation, Stellar Atmospheric Parameters, and Chemical Abundances",
+      "updated": "2026-12-24T13:52:51Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.41000v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.41000v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "We present a catalog of stellar atmospheric parameters, chemical abundances, and interstellar extinction for over 1.45 billion stars in Gaia Data Release 4, derived from Gaia XP spectra using SpecCLIP. We validate the derived parameters against independent reference data sets and demonstrate the scientific utility of the catalog. Comparisons with GALAH yield scatters of 116 K, 0.138 dex, 0.073 dex, 0.066 dex, and 0.083 dex in Teff, log g, [Fe/H], [alpha/Fe], and [C/Fe], respectively. Further validation using ultra-wide binaries and Galactic star clusters, together with comparisons against metallicity estimates from the Pristine survey, supports the reliability of the SpecCLIP metallicity estimates across a broad range of stellar parameters, extending down to about -3.5 dex. The XP-based reddening estimates also achieve a precision generally better than 0.02~mag in E(BP-RP) for stars with high signal-to-noise XP spectra. Comparisons with dedicated [C/Fe] estimation methods suggest that SpecCLIP provides reliable carbon abundance estimates and effectively identifies carbon-enhanced metal-poor stars. We further establish empirical relations that characterize the uncertainties in Teff, logg, and [Fe/H] as a function of the mean signal-to-noise ratio of the XP spectra. This catalog provides an unprecedented resource for detailed studies of the structure, formation, and evolution of the Milky Way.",
+      "category": [
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-24T13:52:51Z",
+      "arxiv:comment": "25 pages, 16 figures, 6 tables. To be submitted to an AAS journal. Comments welcome. The catalog is available through the project website https://nadc.china-vo.org/data/specclip/",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": [
+        {
+          "name": "Hongrui Gu"
+        },
+        {
+          "name": "Bowen Zhang"
+        },
+        {
+          "name": "Yang Huang"
+        },
+        {
+          "name": "Chuanjie Zheng"
+        },
+        {
+          "name": "Xiaosheng Zhao"
+        },
+        {
+          "name": "Shunhong Deng"
+        },
+        {
+          "name": "Qikang Feng"
+        },
+        {
+          "name": "Shenglan Sun"
+        },
+        {
+          "name": "Ruizheng Jiang"
+        },
+        {
+          "name": "Dongwei Fan"
+        },
+        {
+          "name": "Yangming Lin"
+        },
+        {
+          "name": "Timothy C. Beers"
+        },
+        {
+          "name": "Kai Xiao"
+        },
+        {
+          "name": "Jifeng Liu"
+        }
+      ],
+      "score": 0.5
+    },
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
       "title": "The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4",
@@ -78,7 +233,7 @@
           "name": "Efrem Maconi"
         }
       ],
-      "score": 29.5
+      "score": 29.0
     },
     {
       "id": "http://arxiv.org/abs/2612.31764v1",
@@ -116,7 +271,7 @@
       "author": {
         "name": "James R. A. Davenport"
       },
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.30241v1",
@@ -175,7 +330,7 @@
           "name": "Chuanjie Zheng"
         }
       ],
-      "score": 49.0
+      "score": 48.5
     },
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -237,7 +392,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 16.0
+      "score": 15.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25416v1",
@@ -287,7 +442,7 @@
           "name": "Andrew W. Mann"
         }
       ],
-      "score": 2.0
+      "score": 1.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -327,7 +482,7 @@
           "name": "C. Adami"
         }
       ],
-      "score": 46.0
+      "score": 45.5
     },
     {
       "id": "http://arxiv.org/abs/2612.24892v1",
@@ -373,50 +528,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 11.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.24618v1",
-      "title": "Massive Star Cluster Formation Triggered by Gas Collisions in Low-Metallicity, Strong FUV Environments",
-      "updated": "2026-12-15T15:00:10Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.24618v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.24618v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Recent JWST observations have begun to reveal young massive cluster (YMC) formation sites in the early Universe, yet their formation mechanisms remain poorly understood. We use three-dimensional magnetohydrodynamic simulations to investigate how metallicity and the far-ultraviolet (FUV) radiation field affect our previously proposed YMC formation scenario triggered by fast HI gas collisions. We find that small clumps generated through thermal instability in the post-shock layer grow into larger cluster-forming clouds through gravitational accumulation. This evolutionary sequence remains largely unchanged across the parameter range explored. When radiative cooling is sufficiently efficient, the characteristic cluster mass is primarily regulated by magnetic-field amplification until the magnetic pressure becomes comparable to the upstream ram pressure, whereas metallicity and the FUV radiation field play only secondary roles. This finding is broadly consistent with the observed positive correlation between the ram pressure of colliding gas flows and cluster mass in nearby galaxies. Simple analytic arguments further suggest that high-pressure environments favorable for massive cluster formation are more readily achieved in the early Universe through cold accretion and galaxy collisions, consistent with YMCs recently identified by JWST.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-12-15T15:00:10Z",
-      "arxiv:comment": "23 pages, 16 figures, 2 table, Accepted for publication in ApJ",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Ryunosuke Maeda"
-        },
-        {
-          "name": "Kazuyuki Omukai"
-        },
-        {
-          "name": "Tsuyoshi Inoue"
-        },
-        {
-          "name": "Woong-Tae Kim"
-        }
-      ],
-      "score": 0.1
+      "score": 10.5
     },
     {
       "id": "http://arxiv.org/abs/2612.23291v1",
@@ -492,7 +604,7 @@
           "name": "A. S. Tramuto"
         }
       ],
-      "score": 1.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -547,7 +659,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 5.0
+      "score": 4.5
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -584,7 +696,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 7.2
+      "score": 6.7
     }
   ]
 }
