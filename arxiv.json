@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T05:11:11.783127",
+  "fetched_at": "2026-12-26T17:29:32.094171",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.41002v1",
@@ -75,86 +75,7 @@
           "name": "Huawei Zhang"
         }
       ],
-      "score": 1.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.41000v1",
-      "title": "The SpecCLIP Gaia DR4 Catalog I: Model Adaptation, Stellar Atmospheric Parameters, and Chemical Abundances",
-      "updated": "2026-12-24T13:52:51Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.41000v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.41000v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "We present a catalog of stellar atmospheric parameters, chemical abundances, and interstellar extinction for over 1.45 billion stars in Gaia Data Release 4, derived from Gaia XP spectra using SpecCLIP. We validate the derived parameters against independent reference data sets and demonstrate the scientific utility of the catalog. Comparisons with GALAH yield scatters of 116 K, 0.138 dex, 0.073 dex, 0.066 dex, and 0.083 dex in Teff, log g, [Fe/H], [alpha/Fe], and [C/Fe], respectively. Further validation using ultra-wide binaries and Galactic star clusters, together with comparisons against metallicity estimates from the Pristine survey, supports the reliability of the SpecCLIP metallicity estimates across a broad range of stellar parameters, extending down to about -3.5 dex. The XP-based reddening estimates also achieve a precision generally better than 0.02~mag in E(BP-RP) for stars with high signal-to-noise XP spectra. Comparisons with dedicated [C/Fe] estimation methods suggest that SpecCLIP provides reliable carbon abundance estimates and effectively identifies carbon-enhanced metal-poor stars. We further establish empirical relations that characterize the uncertainties in Teff, logg, and [Fe/H] as a function of the mean signal-to-noise ratio of the XP spectra. This catalog provides an unprecedented resource for detailed studies of the structure, formation, and evolution of the Milky Way.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-24T13:52:51Z",
-      "arxiv:comment": "25 pages, 16 figures, 6 tables. To be submitted to an AAS journal. Comments welcome. The catalog is available through the project website https://nadc.china-vo.org/data/specclip/",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Hongrui Gu"
-        },
-        {
-          "name": "Bowen Zhang"
-        },
-        {
-          "name": "Yang Huang"
-        },
-        {
-          "name": "Chuanjie Zheng"
-        },
-        {
-          "name": "Xiaosheng Zhao"
-        },
-        {
-          "name": "Shunhong Deng"
-        },
-        {
-          "name": "Qikang Feng"
-        },
-        {
-          "name": "Shenglan Sun"
-        },
-        {
-          "name": "Ruizheng Jiang"
-        },
-        {
-          "name": "Dongwei Fan"
-        },
-        {
-          "name": "Yangming Lin"
-        },
-        {
-          "name": "Timothy C. Beers"
-        },
-        {
-          "name": "Kai Xiao"
-        },
-        {
-          "name": "Jifeng Liu"
-        }
-      ],
-      "score": 0.5
+      "score": 1.0
     },
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
@@ -233,7 +154,7 @@
           "name": "Efrem Maconi"
         }
       ],
-      "score": 29.0
+      "score": 28.5
     },
     {
       "id": "http://arxiv.org/abs/2612.31764v1",
@@ -330,7 +251,7 @@
           "name": "Chuanjie Zheng"
         }
       ],
-      "score": 48.5
+      "score": 48.0
     },
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -392,7 +313,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 15.5
+      "score": 15.0
     },
     {
       "id": "http://arxiv.org/abs/2612.25416v1",
@@ -528,7 +449,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 10.5
+      "score": 10.0
     },
     {
       "id": "http://arxiv.org/abs/2612.23291v1",
@@ -696,7 +617,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 6.7
+      "score": 6.2
     }
   ]
 }
