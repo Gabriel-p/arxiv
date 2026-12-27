@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T17:29:32.094171",
+  "fetched_at": "2026-12-27T17:53:15.944971",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.41002v1",
@@ -75,7 +75,7 @@
           "name": "Huawei Zhang"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
@@ -154,45 +154,7 @@
           "name": "Efrem Maconi"
         }
       ],
-      "score": 28.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.31764v1",
-      "title": "The Gaia DR4 View of the Field Star Rotation Gap",
-      "updated": "2026-12-18T23:53:57Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.31764v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.31764v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Surface rotation via starspot modulations contains information about the ages of stars, since stars have long been thought to steadily lose angular momentum over time. The field of \"gyrochronology\", calibrated through benchmark open clusters, has revealed this spin-down evolution is not constant over time. Here we explore a sample of rotation periods for 1.6 million field stars within 500 pc of the Sun from Gaia DR4. The enigmatic long-period gap, first seen in Kepler data, is recovered in remarkable detail. For stars crossing this gap, we find a weak decline in their starspot amplitudes. A new phenomenological gyrochronology model is presented, which includes a stall-and-resume prescription to account for the gap. Importantly, this model can both describe the well studied open cluster rotation tracks, and broadly reproduce the field star distribution.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-18T23:53:57Z",
-      "arxiv:comment": "5 figures, AAS Journals Submitted",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": {
-        "name": "James R. A. Davenport"
-      },
-      "score": 0.5
+      "score": 28.0
     },
     {
       "id": "http://arxiv.org/abs/2612.30241v1",
@@ -251,7 +213,7 @@
           "name": "Chuanjie Zheng"
         }
       ],
-      "score": 48.0
+      "score": 47.5
     },
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -313,7 +275,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 15.0
+      "score": 14.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25416v1",
@@ -363,7 +325,7 @@
           "name": "Andrew W. Mann"
         }
       ],
-      "score": 1.0
+      "score": 0.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -403,7 +365,7 @@
           "name": "C. Adami"
         }
       ],
-      "score": 45.0
+      "score": 44.5
     },
     {
       "id": "http://arxiv.org/abs/2612.24892v1",
@@ -449,83 +411,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 10.0
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.23291v1",
-      "title": "EWOCS-X: Interstellar extinction and photometric evidence of CO ice in the direction of the supermassive star cluster Westerlund 1",
-      "updated": "2026-12-14T20:32:34Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.23291v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.23291v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Westerlund 1 is one of the most studied supermassive star clusters in the Milky Way. Because of its location in the Galactic plane, it suffers from high and patchy extinction, which must be characterized to constrain its fundamental parameters. In this paper, the tenth of the Extended Westerlund 1 and 2 Open Clusters Survey (EWOCS) series, we present JWST/NIRCam narrowband observations of Westerlund 1 to characterize the 3D distribution of the interstellar medium along the line of sight. From the [F150W]-[F200W] color of the stellar content we derived an extinction map, and we used the [F444W]-[F466N] color to search for CO ice absorption. Applying Gaussian mixture models and the Bayesian information criterion to the [F277W]-[F444W] vs. [F150W]-[F200W] color-color diagram, we divided the sources into populations with similar $A_V$ and, from their spatial distributions, reconstructed the stratification of the interstellar medium along the line of sight. The medium appears highly inhomogeneous, with a west-to-east extinction gradient across the field. The extinction of Westerlund 1 is $A_V \\simeq 10$ mag, with members spanning $A_V \\simeq 9$-12 mag. We identify three regions with $A_V > 20$ mag that also show photometric evidence of CO ice absorption. One of them, covered by JWST/MIRI images, coincides with a dark cloud-like structure consistent with being located in the environment of the cluster. This suggests the presence of a cold molecular cloud with an estimated mass of 5-11 $M_\\odot$, for which we find photometric evidence consistent with CO ice absorption in the environment of Westerlund 1.",
-      "category": [
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-14T20:32:34Z",
-      "arxiv:comment": "15 pages, 20 figures, 1 table. Accepted for publication in A&A",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "V. Cusimano"
-        },
-        {
-          "name": "M. G. Guarcello"
-        },
-        {
-          "name": "V. Almendros-Abad"
-        },
-        {
-          "name": "A. Ginsburg"
-        },
-        {
-          "name": "C. Argiroffi"
-        },
-        {
-          "name": "M. Andersen"
-        },
-        {
-          "name": "A. Bayo"
-        },
-        {
-          "name": "R. Bonito"
-        },
-        {
-          "name": "K. Mužić"
-        },
-        {
-          "name": "C. Ordenes-Huanca"
-        },
-        {
-          "name": "E. Sabbi"
-        },
-        {
-          "name": "S. Sciortino"
-        },
-        {
-          "name": "A. S. Tramuto"
-        }
-      ],
-      "score": 0.5
+      "score": 9.5
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -580,7 +466,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 4.0
+      "score": 3.5
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -617,7 +503,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 6.2
+      "score": 5.7
     }
   ]
 }
