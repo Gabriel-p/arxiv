@@ -1,82 +1,6 @@
 {
-  "fetched_at": "2026-12-27T17:53:15.944971",
+  "fetched_at": "2026-12-28T22:08:28.609015",
   "entries": [
-    {
-      "id": "http://arxiv.org/abs/2612.41002v1",
-      "title": "The SpecCLIP Catalog III: Stellar Ages from Isochrone Fitting",
-      "updated": "2026-12-24T13:53:15Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.41002v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.41002v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Large and reliable stellar age catalogs are essential for tracing the evolution of the Milky Way. The availability of Gaia XP spectra provides a unique opportunity to extend stellar age measurements to unprecedented sample sizes. We present one of the largest stellar age catalogs to date, comprising approximately 360 million stars from the Gaia DR4 XP SpecCLIP catalog. Combining the metallicity, reddening, and distance estimates from SpecCLIP with Gaia photometry, we derive intrinsic colors and absolute magnitudes and estimate stellar ages through Bayesian isochrone fitting. We further define a recommended sample of approximately 10 million main-sequence turn-off and subgiant stars, for which isochrone fitting yields the most reliable age estimates. The typical relative age uncertainty for this sample is approximately 17\\%. We validate these ages using stellar age samples from previous studies, open clusters, and wide binaries, finding good agreement with reference ages and good consistency between binary components. An initial examination of the age-metallicity distribution of our recommended sample reveals a bimodal structure in the thin disk that may be linked to radial migration, as well as a localized overdensity that may be the signature of a starburst triggered by a disk passage of the Sagittarius dwarf spheroidal galaxy. In addition to stellar ages, the same isochrone-fitting framework provides estimates of initial stellar masses and radii, as well as surface gravities. These complementary stellar parameters broaden the applicability of the catalog to studies of stellar populations and stellar evolution.",
-      "category": {
-        "@term": "astro-ph.GA",
-        "@scheme": "http://arxiv.org/schemas/atom"
-      },
-      "published": "2026-12-24T13:53:15Z",
-      "arxiv:comment": "17 pages, 9 figures, 1 table. To be submitted to an AAS journal. Comments welcome",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.GA"
-      },
-      "author": [
-        {
-          "name": "Qikang Feng"
-        },
-        {
-          "name": "Yang Huang"
-        },
-        {
-          "name": "Hao Wu"
-        },
-        {
-          "name": "Bowen Zhang"
-        },
-        {
-          "name": "Hongrui Gu"
-        },
-        {
-          "name": "Chuanjie Zheng"
-        },
-        {
-          "name": "Xiaosheng Zhao"
-        },
-        {
-          "name": "Shenglan Sun"
-        },
-        {
-          "name": "Payel Das"
-        },
-        {
-          "name": "Shunhong Deng"
-        },
-        {
-          "name": "Sihan Lu"
-        },
-        {
-          "name": "Meng Guo"
-        },
-        {
-          "name": "Yan Luo"
-        },
-        {
-          "name": "Timothy C. Beers"
-        },
-        {
-          "name": "Huawei Zhang"
-        }
-      ],
-      "score": 0.5
-    },
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
       "title": "The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4",
@@ -154,7 +78,7 @@
           "name": "Efrem Maconi"
         }
       ],
-      "score": 28.0
+      "score": 27.5
     },
     {
       "id": "http://arxiv.org/abs/2612.30241v1",
@@ -213,7 +137,7 @@
           "name": "Chuanjie Zheng"
         }
       ],
-      "score": 47.5
+      "score": 47.0
     },
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -275,57 +199,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 14.5
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.25416v1",
-      "title": "When Do Star Clusters Become the Field?",
-      "updated": "2026-12-15T19:58:57Z",
-      "link": [
-        {
-          "@href": "https://arxiv.org/abs/2612.25416v1",
-          "@rel": "alternate",
-          "@type": "text/html"
-        },
-        {
-          "@href": "https://arxiv.org/pdf/2612.25416v1",
-          "@rel": "related",
-          "@type": "application/pdf",
-          "@title": "pdf"
-        }
-      ],
-      "summary": "Star clusters and associations provide precise stellar ages, which anchor our understanding of how young stars and planets evolve. However, these groups disperse, and the fraction of stars that remain in clusters at a given age has not been measured directly. Existing estimates rely on counts of clusters, because a star-by-star measurement requires ages for stars with no known group, which membership cannot provide. Here, we measure the fraction of stars in bound clusters and known associations as a function of age, using empirical color-magnitude diagram and rotation ages for 541,336 stars within 500 pc from the TESS All-Sky Rotation Survey. We find that about 20% of stars lie inside bound open clusters at 5-10 Myr, 6% at 15-150 Myr, and about 1% by 500-900 Myr. Membership in cataloged associations lasts longer but also declines: nearly all stars belong to an association at 10 Myr, about half at 30 Myr, and 20-30% at 100 Myr. Stars outside bound clusters spread out quickly, and by about 100 Myr their positions and velocities are similar to those of field stars. The field is therefore built early, with four in five stars already outside a bound cluster at 10 Myr. Beyond a few tens of megayears, most stars cannot be connected to their birth association, so studies limited to spatiokinematic members, including searches for young planets, miss most stars of those ages. We release our empirical age code, our selection corrections, and ages for every star in the catalog.",
-      "category": [
-        {
-          "@term": "astro-ph.SR",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.EP",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        },
-        {
-          "@term": "astro-ph.GA",
-          "@scheme": "http://arxiv.org/schemas/atom"
-        }
-      ],
-      "published": "2026-12-15T19:58:57Z",
-      "arxiv:comment": "Submitted to AAS Journals",
-      "arxiv:primary_category": {
-        "@term": "astro-ph.SR"
-      },
-      "author": [
-        {
-          "name": "Andrew W. Boyle"
-        },
-        {
-          "name": "Luke G. Bouma"
-        },
-        {
-          "name": "Andrew W. Mann"
-        }
-      ],
-      "score": 0.5
+      "score": 14.0
     },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -365,7 +239,7 @@
           "name": "C. Adami"
         }
       ],
-      "score": 44.5
+      "score": 43.5
     },
     {
       "id": "http://arxiv.org/abs/2612.24892v1",
@@ -411,7 +285,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 9.5
+      "score": 9.0
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -466,7 +340,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 3.5
+      "score": 3.0
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -503,7 +377,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 5.7
+      "score": 5.2
     }
   ]
 }
