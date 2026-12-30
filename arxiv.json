@@ -1,6 +1,61 @@
 {
-  "fetched_at": "2026-12-29T19:44:49.439934",
+  "fetched_at": "2026-12-30T05:35:11.378743",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.45433v1",
+      "title": "Revisiting V375 Cep and NGC 7142 in the Gaia Era: An Eclipsing Binary and Its Open Cluster Environment",
+      "updated": "2026-12-28T19:00:31Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.45433v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.45433v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "We present a comprehensive analysis of the detached eclipsing binary V375 Cep and its host open cluster NGC 7142 by combining photometric, spectroscopic, astrometric, chemical, and evolutionary constraints. For the first time, the spectra of the two components of V375 Cep are disentangled and analyzed independently. We derive masses of $1.294^{+0.020}_{-0.018}$ and $0.873^{+0.015}_{-0.013}\\,M_\\odot$, radii of $1.628^{+0.016}_{-0.018}$ and $0.895^{+0.031}_{-0.020}\\,R_\\odot$, effective temperatures of $6060^{+157}_{-62}$ and $5072^{+197}_{-43}$ K, and metallicities of $[{\\rm Fe/H}]=+0.19^{+0.11}_{-0.02}$ and $+0.22^{+0.08}_{-0.06}$ dex for the primary and secondary, respectively. MESA binary evolution models indicate an age of $3.3\\pm0.1$ Gyr and predict that the primary will fill its Roche lobe in about 1.2 Gyr, initiating future mass transfer. For NGC 7142, the MCMC analysis of \\textit{Gaia} DR3 photometry using PARSEC isochrones yields a distance of $2467^{+205}_{-100}$ pc, an age of $3.3^{+0.7}_{-0.4}$ Gyr, and a mildly super-solar metallicity of [Fe/H]$=+0.19^{+0.06}_{-0.07}$ dex. We identify eight BSS candidates and obtain a photometric binary fraction of $0.390\\pm0.023$ for systems with $q\\geq0.5$. The close agreement between V375 Cep and NGC 7142 in astrometry, systemic velocity, kinematics, Galactic orbital properties, age, reddening, and metallicity strongly supports cluster membership. The detailed abundance pattern of the primary is also broadly consistent with published cluster abundances, although element-dependent differences remain. These results establish V375 Cep as a well-characterized benchmark for testing stellar and binary evolution in the controlled environment of an intermediate-age open cluster.",
+      "category": [
+        {
+          "@term": "astro-ph.SR",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        },
+        {
+          "@term": "astro-ph.GA",
+          "@scheme": "http://arxiv.org/schemas/atom"
+        }
+      ],
+      "published": "2026-12-28T19:00:31Z",
+      "arxiv:comment": "Accepted for publication in The Astronomical Journal. 35 pages, 20 figures, and 9 tables",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.SR"
+      },
+      "author": [
+        {
+          "name": "Gökhan Yücel"
+        },
+        {
+          "name": "Eric L. Sandquist"
+        },
+        {
+          "name": "Remziye Canbay"
+        },
+        {
+          "name": "Matthew Shetrone"
+        },
+        {
+          "name": "Volkan Bakış"
+        },
+        {
+          "name": "Selçuk Bilir"
+        }
+      ],
+      "score": 10.5
+    },
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
       "title": "The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4",
@@ -340,7 +395,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 2.5
+      "score": 2.0
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
