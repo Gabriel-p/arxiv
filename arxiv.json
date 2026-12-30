@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T05:35:11.378743",
+  "fetched_at": "2026-12-30T19:12:40.221436",
   "entries": [
     {
       "id": "http://arxiv.org/abs/2612.45433v1",
@@ -54,7 +54,7 @@
           "name": "Selçuk Bilir"
         }
       ],
-      "score": 10.5
+      "score": 10.0
     },
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
@@ -133,7 +133,7 @@
           "name": "Efrem Maconi"
         }
       ],
-      "score": 27.0
+      "score": 26.5
     },
     {
       "id": "http://arxiv.org/abs/2612.30241v1",
@@ -192,7 +192,7 @@
           "name": "Chuanjie Zheng"
         }
       ],
-      "score": 46.5
+      "score": 46.0
     },
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -254,7 +254,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 13.5
+      "score": 13.0
     },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -294,7 +294,7 @@
           "name": "C. Adami"
         }
       ],
-      "score": 43.0
+      "score": 42.5
     },
     {
       "id": "http://arxiv.org/abs/2612.24892v1",
@@ -340,7 +340,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 8.5
+      "score": 8.0
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -432,7 +432,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 4.7
+      "score": 4.2
     }
   ]
 }
