@@ -1,6 +1,38 @@
 {
-  "fetched_at": "2026-12-30T19:12:40.221436",
+  "fetched_at": "2026-12-31T19:39:07.922807",
   "entries": [
+    {
+      "id": "http://arxiv.org/abs/2612.47223v1",
+      "title": "Local Kinematics of the Galactic Disk from Open Clusters in Gaia DR3",
+      "updated": "2026-12-29T19:00:00Z",
+      "link": [
+        {
+          "@href": "https://arxiv.org/abs/2612.47223v1",
+          "@rel": "alternate",
+          "@type": "text/html"
+        },
+        {
+          "@href": "https://arxiv.org/pdf/2612.47223v1",
+          "@rel": "related",
+          "@type": "application/pdf",
+          "@title": "pdf"
+        }
+      ],
+      "summary": "We investigate the kinematic structure of the Galactic disk in the solar neighbourhood using Gaia Data Release 3 (Gaia DR3) observations of 422 open clusters (OCs) initially selected within 1.1 kpc. Cluster membership was determined with UPMASK, and cluster-level astrometric and astrophysical parameters were derived from member stars. Space velocity components ($U,V,W$) were computed for 375 OCs with isochrone distances $d\\leq1$ kpc using galpy. We estimate the classical Oort constants for cumulative age-selected subsamples and the solar motion relative to the Local Standard of Rest (LSR) from Gaussian fits to the corrected cluster velocity distributions. The observed total velocity dispersion increases across the adopted age bins, and an empirical age--velocity dispersion relation (AVR) is presented. The results provide local kinematic estimates within the adopted model and sample selection.",
+      "category": {
+        "@term": "astro-ph.GA",
+        "@scheme": "http://arxiv.org/schemas/atom"
+      },
+      "published": "2026-12-29T19:00:00Z",
+      "arxiv:comment": "14 pages, 10 figures (including appendices)",
+      "arxiv:primary_category": {
+        "@term": "astro-ph.GA"
+      },
+      "author": {
+        "name": "Seval Taşdemir"
+      },
+      "score": 18.0
+    },
     {
       "id": "http://arxiv.org/abs/2612.45433v1",
       "title": "Revisiting V375 Cep and NGC 7142 in the Gaia Era: An Eclipsing Binary and Its Open Cluster Environment",
@@ -54,7 +86,7 @@
           "name": "Selçuk Bilir"
         }
       ],
-      "score": 10.0
+      "score": 9.5
     },
     {
       "id": "http://arxiv.org/abs/2612.39517v1",
@@ -133,7 +165,7 @@
           "name": "Efrem Maconi"
         }
       ],
-      "score": 26.5
+      "score": 26.0
     },
     {
       "id": "http://arxiv.org/abs/2612.30241v1",
@@ -192,7 +224,7 @@
           "name": "Chuanjie Zheng"
         }
       ],
-      "score": 46.0
+      "score": 45.5
     },
     {
       "id": "http://arxiv.org/abs/2612.26153v1",
@@ -254,7 +286,7 @@
           "name": "Giada Adelfio"
         }
       ],
-      "score": 13.0
+      "score": 12.5
     },
     {
       "id": "http://arxiv.org/abs/2612.25067v1",
@@ -294,7 +326,7 @@
           "name": "C. Adami"
         }
       ],
-      "score": 42.5
+      "score": 42.0
     },
     {
       "id": "http://arxiv.org/abs/2612.24892v1",
@@ -340,7 +372,7 @@
           "name": "Inci Akkaya-Oralhan"
         }
       ],
-      "score": 8.0
+      "score": 7.5
     },
     {
       "id": "http://arxiv.org/abs/2612.19454v1",
@@ -395,7 +427,7 @@
           "name": "Yu Zhang"
         }
       ],
-      "score": 2.0
+      "score": 1.5
     },
     {
       "id": "http://arxiv.org/abs/2612.17017v1",
@@ -432,7 +464,7 @@
           "name": "Chervin F. P. Laporte"
         }
       ],
-      "score": 4.2
+      "score": 3.7
     }
   ]
 }
